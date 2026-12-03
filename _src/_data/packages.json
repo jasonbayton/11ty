@@ -3220,18 +3220,6 @@
       }
     ]
   },
-  "com.google.android.apps.agentunderstander": {
-    "appName": "Agent Understander",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "Google",
-        "model": "Pixel 10 Pro",
-        "os": "37"
-      }
-    ]
-  },
   "com.hotwav.update": {
     "appName": "Aggiornamento firmware",
     "userFacing": false,
@@ -96570,6 +96558,18 @@
       }
     ]
   },
+  "com.google.android.overlay.safetyevaluator": {
+    "appName": "com.google.android.overlay.safetyevaluator",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
+      }
+    ]
+  },
   "com.google.android.overlay.searchlauncherconfig": {
     "appName": "com.google.android.overlay.searchlauncherconfig",
     "userFacing": false,
@@ -172000,6 +172000,18 @@
         "make": "samsung",
         "model": "SM-S931B",
         "os": "35"
+      }
+    ]
+  },
+  "com.google.android.apps.agentunderstander": {
+    "appName": "Gemini Understander",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
       }
     ]
   },
