@@ -1476,6 +1476,30 @@
       }
     ]
   },
+  "com.android.tv.frameworkpackagestubs": {
+    "appName": "Activity stub",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.chromecast.appstate": {
+    "appName": "ActivityMonitor",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.bbk.updater": {
     "appName": "Actualización del sistema",
     "userFacing": false,
@@ -1921,6 +1945,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -4670,6 +4699,18 @@
       }
     ]
   },
+  "com.google.android.apps.tv.dreamx": {
+    "appName": "Ambient Mode",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.theme.color.amethyst": {
     "appName": "Amethyst",
     "userFacing": false,
@@ -5029,6 +5070,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -7858,6 +7904,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -9757,6 +9808,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -11278,6 +11334,18 @@
       }
     ]
   },
+  "com.google.android.ext.adservices.api": {
+    "appName": "Android system",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "android": {
     "appName": "Android System",
     "userFacing": false,
@@ -11697,6 +11765,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -13510,6 +13583,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -14093,6 +14171,42 @@
       }
     ]
   },
+  "com.google.android.tv.axel": {
+    "appName": "Android TV Infrared Service",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.tv.axel.overlay.kirkwood": {
+    "appName": "Android TV Infrared Service Resources",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.tv.remote.service": {
+    "appName": "Android TV Remote Service",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "android.aosp.overlay": {
     "appName": "android.aosp.overlay",
     "userFacing": false,
@@ -14662,6 +14776,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -15214,6 +15333,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -15540,6 +15664,18 @@
       {
         "make": "TCL",
         "model": "T610K",
+        "os": "34"
+      }
+    ]
+  },
+  "android.chromecast": {
+    "appName": "android.chromecast",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
         "os": "34"
       }
     ]
@@ -24918,6 +25054,18 @@
       }
     ]
   },
+  "com.google.android.backdrop": {
+    "appName": "Backdrop",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.mediatek.duraspeed": {
     "appName": "Background APP management",
     "userFacing": true,
@@ -25938,6 +26086,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -29164,6 +29317,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "ASUS",
@@ -35523,6 +35681,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -40806,6 +40969,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -42164,6 +42332,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -45127,6 +45300,18 @@
       }
     ]
   },
+  "com.google.android.apps.education.cast2class": {
+    "appName": "Cast moderator",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.sec.android.CcInfo": {
     "appName": "CcInfo",
     "userFacing": false,
@@ -46822,6 +47007,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -48540,6 +48730,30 @@
         "make": "Google",
         "model": "brya",
         "os": "33"
+      }
+    ]
+  },
+  "com.google.android.chromecast.setupcustomization": {
+    "appName": "Chromecast Setup Customization",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.networkstack.chromecast": {
+    "appName": "ChromecastNetworkStackOverlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -52574,6 +52788,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -53273,6 +53492,18 @@
         "make": "Google",
         "model": "Pixel 7",
         "os": "33"
+      }
+    ]
+  },
+  "com.android.bluetooth.chromecast": {
+    "appName": "com.android.bluetooth.chromecast",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -56386,6 +56617,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -57301,6 +57537,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -59659,6 +59900,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -60509,6 +60755,18 @@
       }
     ]
   },
+  "com.android.networkstack.tethering.chromecast": {
+    "appName": "com.android.networkstack.tethering.chromecast",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.networkstack.tethering.emulator": {
     "appName": "com.android.networkstack.tethering.emulator",
     "userFacing": false,
@@ -61093,6 +61351,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -65158,6 +65421,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -66946,6 +67214,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "revoview",
@@ -70744,6 +71017,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -72452,6 +72730,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "revoview",
@@ -74887,6 +75170,102 @@
       }
     ]
   },
+  "com.android.tv.overlay.framework": {
+    "appName": "com.android.tv.overlay.framework",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.tv.overlay.framework.kirkwood": {
+    "appName": "com.android.tv.overlay.framework.kirkwood",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.tv.overlay.lps.disabled": {
+    "appName": "com.android.tv.overlay.lps.disabled",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.tv.overlay.settingsprovider": {
+    "appName": "com.android.tv.overlay.settingsprovider",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.tv.overlay.wifi.resources": {
+    "appName": "com.android.tv.overlay.wifi.resources",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.tv.settings.gms.resoverlay": {
+    "appName": "com.android.tv.settings.gms.resoverlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.tv.settings.google.resoverlay": {
+    "appName": "com.android.tv.settings.google.resoverlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.tv.settings.kirkwood.resoverlay": {
+    "appName": "com.android.tv.settings.kirkwood.resoverlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.unisoc.phone_hac.overlay": {
     "appName": "com.android.unisoc.phone_hac.overlay",
     "userFacing": false,
@@ -75419,6 +75798,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -76118,6 +76502,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -77586,6 +77975,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -81254,6 +81648,42 @@
       }
     ]
   },
+  "com.google.android.audioproxy": {
+    "appName": "com.google.android.audioproxy",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.audioproxy.overlay": {
+    "appName": "com.google.android.audioproxy.overlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.bluetooth.kirkwood": {
+    "appName": "com.google.android.bluetooth.kirkwood",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.google.android.cellbroadcast.overlay": {
     "appName": "com.google.android.cellbroadcast.overlay",
     "userFacing": false,
@@ -81456,6 +81886,54 @@
       }
     ]
   },
+  "com.google.android.chromecast.chromecastservice": {
+    "appName": "com.google.android.chromecast.chromecastservice.ChromecastService",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.chromecast.chromecastservice.kirkwood": {
+    "appName": "com.google.android.chromecast.chromecastservice.kirkwood",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.chromecast.chromecastservice.kirkwoodaudio": {
+    "appName": "com.google.android.chromecast.chromecastservice.kirkwoodaudio",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.chromecast.chromecastserviceoverlay": {
+    "appName": "com.google.android.chromecast.chromecastserviceoverlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.google.android.connectivity.resources.caimito": {
     "appName": "com.google.android.connectivity.resources.caimito",
     "userFacing": false,
@@ -81521,6 +81999,18 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      }
+    ]
+  },
+  "com.google.android.connectivity.resources.kirkwood": {
+    "appName": "com.google.android.connectivity.resources.kirkwood",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -82459,6 +82949,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -83779,6 +84274,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -84511,6 +85011,18 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      }
+    ]
+  },
+  "com.google.android.networkstack.tethering.kirkwood": {
+    "appName": "com.google.android.networkstack.tethering.kirkwood",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -90382,6 +90894,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "ASUS",
         "model": "ASUS Googlebook 14",
         "os": "37"
@@ -90430,6 +90947,18 @@
         "make": "Google",
         "model": "Pixel 7",
         "os": "33"
+      }
+    ]
+  },
+  "com.google.android.overlay.gtvssettingsprovider": {
+    "appName": "com.google.android.overlay.gtvssettingsprovider",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -96676,6 +97205,18 @@
       }
     ]
   },
+  "com.google.android.overlay.tvconfigx": {
+    "appName": "com.google.android.overlay.tvconfigx",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.google.android.overlay.udfpsoverlay": {
     "appName": "com.google.android.overlay.udfpsoverlay",
     "userFacing": false,
@@ -97327,6 +97868,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -98724,6 +99270,18 @@
       }
     ]
   },
+  "com.google.android.systemui.gtvoverlayx": {
+    "appName": "com.google.android.systemui.gtvoverlayx",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.google.android.systemui.overlay.glanceablehubconfig": {
     "appName": "com.google.android.systemui.overlay.glanceablehubconfig",
     "userFacing": false,
@@ -99212,6 +99770,90 @@
         "make": "Dell",
         "model": "XPS Googlebook",
         "os": "37"
+      }
+    ]
+  },
+  "com.google.android.tv.overlay.dfuservice": {
+    "appName": "com.google.android.tv.overlay.dfuservice",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.tv.overlay.networkstack": {
+    "appName": "com.google.android.tv.overlay.networkstack",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.tv.overlay.settingsprovider": {
+    "appName": "com.google.android.tv.overlay.settingsprovider",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.tv.remotecontrol.logging": {
+    "appName": "com.google.android.tv.remotecontrol.logging",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.tv.settings.energymodes.resoverlay": {
+    "appName": "com.google.android.tv.settings.energymodes.resoverlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.tvlauncher": {
+    "appName": "com.google.android.tvlauncher",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.tvrecommendations": {
+    "appName": "com.google.android.tvrecommendations",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -99770,6 +100412,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -100043,6 +100690,18 @@
         "make": "ASUS",
         "model": "ASUS Googlebook 14",
         "os": "37"
+      }
+    ]
+  },
+  "com.google.android.wifi.resources.kirkwood": {
+    "appName": "com.google.android.wifi.resources.kirkwood",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -100844,6 +101503,18 @@
         "make": "Google",
         "model": "Pixel 7",
         "os": "33"
+      }
+    ]
+  },
+  "com.google.tv.settings.chromecast": {
+    "appName": "com.google.tv.settings.chromecast",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -103017,6 +103688,18 @@
       {
         "make": "motorola",
         "model": "moto g24",
+        "os": "34"
+      }
+    ]
+  },
+  "com.mediatek.hdmicecframeworkresoverlay": {
+    "appName": "com.mediatek.hdmicecframeworkresoverlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
         "os": "34"
       }
     ]
@@ -124712,6 +125395,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -126480,6 +127168,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -130681,6 +131374,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -138813,6 +139511,18 @@
       }
     ]
   },
+  "android.autoinstalls.config.google.sabrina": {
+    "appName": "Device configuration",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "android.autoinstalls.config.Lenovo.TB7306": {
     "appName": "Device configuration",
     "userFacing": false,
@@ -141871,6 +142581,11 @@
         "make": "Google",
         "model": "Pixel 9a",
         "os": "37"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Xiaomi",
@@ -144974,6 +145689,18 @@
       }
     ]
   },
+  "com.dolby.android.audio.service": {
+    "appName": "DolbyAudioService",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.internal.display.cutout.emulation.double": {
     "appName": "Double cutout",
     "userFacing": false,
@@ -146335,6 +147062,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -150598,6 +151330,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -156463,6 +157200,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -166259,6 +167001,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -169320,15 +170067,15 @@
         "name": "Modifica album"
       },
       {
+        "locale": "en-gb",
+        "name": "Photo Edit"
+      },
+      {
         "locale": "th-th",
         "name": "แก้ไขรูปภาพ"
       },
       {
         "locale": "ja-jp",
-        "name": "Photo Edit"
-      },
-      {
-        "locale": "en-gb",
         "name": "Photo Edit"
       }
     ],
@@ -169352,6 +170099,11 @@
         "make": "DOOGEE",
         "model": "S41 Max",
         "os": "33"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "revoview",
@@ -171232,6 +171984,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -177295,6 +178052,18 @@
       }
     ]
   },
+  "com.google.android.katniss": {
+    "appName": "Google",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.google.android.gsf.login": {
     "appName": "Google Account Manager",
     "userFacing": false,
@@ -177604,6 +178373,11 @@
         "os": "33"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -177802,6 +178576,18 @@
         "make": "samsung",
         "model": "SM-S931B",
         "os": "35"
+      }
+    ]
+  },
+  "com.google.android.apps.mediashell": {
+    "appName": "Google Cast",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -180295,6 +181081,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -181051,6 +181842,11 @@
         "os": "34"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -181667,6 +182463,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -183057,6 +183858,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -184008,6 +184814,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -185142,6 +185953,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -185951,6 +186767,11 @@
         "os": "30"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -186229,6 +187050,18 @@
         "make": "motorola",
         "model": "ThinkPhone by motorola",
         "os": "35"
+      }
+    ]
+  },
+  "com.google.android.apps.tv.launcherx": {
+    "appName": "Google TV",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -188839,6 +189672,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -191805,6 +192643,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -194970,6 +195813,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -196225,6 +197073,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -198309,6 +199162,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -207793,6 +208651,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -210586,6 +211449,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -212551,6 +213419,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -223909,6 +224782,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -228223,6 +229101,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -232140,6 +233023,18 @@
         "make": "OnePlus",
         "model": "CPH2653",
         "os": "36"
+      }
+    ]
+  },
+  "com.mediatek.nfxservice": {
+    "appName": "NFXService",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -239902,6 +240797,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -240930,6 +241830,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -241921,6 +242826,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -244438,6 +245348,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -259723,6 +260638,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -265422,6 +266342,18 @@
       }
     ]
   },
+  "com.google.android.tv.dfuservice": {
+    "appName": "Remote Control Update Service",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.hihonor.remotepassword": {
     "appName": "RemotePassword",
     "userFacing": false,
@@ -265533,6 +266465,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "ASUS",
@@ -285073,6 +286010,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -285655,6 +286597,18 @@
         "make": "TCL",
         "model": "6025D_EEA",
         "os": "30"
+      }
+    ]
+  },
+  "com.android.tv.settings.kirkwood.securesettingsoverlay": {
+    "appName": "SecureSettingsOverlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -289913,6 +290867,18 @@
       }
     ]
   },
+  "com.android.tv.settings": {
+    "appName": "Settings",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.huaqin.lenovoprivacy": {
     "appName": "Settings",
     "userFacing": false,
@@ -290523,6 +291489,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -291617,6 +292588,11 @@
         "os": "30"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -292598,6 +293574,18 @@
         "make": "TCL",
         "model": "6165H",
         "os": "33"
+      }
+    ]
+  },
+  "com.google.android.tungsten.setupwraith": {
+    "appName": "Setup Wizard",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       }
     ]
   },
@@ -293591,6 +294579,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -305973,6 +306966,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -311114,6 +312112,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -314700,6 +315703,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -316394,6 +317402,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -317422,6 +318435,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -322413,6 +323431,11 @@
         "os": "36"
       },
       {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -325457,6 +326480,18 @@
       }
     ]
   },
+  "com.netflix.tokenmanager": {
+    "appName": "Token Manager",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.hct.tool": {
     "appName": "ToolBag",
     "userFacing": true,
@@ -327254,11 +328289,28 @@
       }
     ]
   },
+  "com.android.tv.feedbackconsent": {
+    "appName": "Tv Feedback Consent",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.providers.tv": {
     "appName": "TV Storage",
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
+      },
       {
         "make": "Dahua",
         "model": "MC480-U",
@@ -329085,6 +330137,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -334519,6 +335576,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -343214,6 +344276,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "Google",
+        "model": "Google TV Streamer",
+        "os": "34"
       },
       {
         "make": "LENOVO",
