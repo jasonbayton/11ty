@@ -391,6 +391,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -1536,6 +1541,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -4383,6 +4393,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -5074,6 +5089,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -6838,6 +6858,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -8496,6 +8521,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "TCL",
         "model": "9566X",
         "os": "35"
@@ -9472,6 +9502,18 @@
       }
     ]
   },
+  "com.google.android.xr.setupwizard": {
+    "appName": "Android Setup",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.google.android.ext.shared": {
     "appName": "Android Shared Library",
     "userFacing": false,
@@ -9810,6 +9852,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -11346,6 +11393,18 @@
       }
     ]
   },
+  "com.android.ext.adservices.api": {
+    "appName": "Android system",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "android": {
     "appName": "Android System",
     "userFacing": false,
@@ -11769,6 +11828,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -12383,6 +12447,11 @@
         "os": "33"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "TCL",
         "model": "9566X",
         "os": "35"
@@ -12774,6 +12843,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -13588,6 +13662,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -14203,6 +14282,18 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.apps.vr.bugbeacon": {
+    "appName": "Android XR Feedback",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       }
     ]
@@ -16114,6 +16205,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -16644,6 +16740,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -16807,6 +16908,11 @@
         "make": "Zebra Technologies",
         "model": "TC21",
         "os": "33"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Xiaomi",
@@ -20101,6 +20207,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -26093,6 +26204,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -28639,6 +28755,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -30220,6 +30341,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -31105,6 +31231,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -32147,6 +32278,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -34643,6 +34779,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -35683,6 +35824,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -40974,6 +41120,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -42911,6 +43062,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -47014,6 +47170,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -48100,6 +48261,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -50600,6 +50766,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -52793,6 +52964,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -53624,6 +53800,18 @@
         "make": "Sony",
         "model": "I3312",
         "os": "27"
+      }
+    ]
+  },
+  "com.android.camera.override": {
+    "appName": "com.android.camera.override",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -54537,6 +54725,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -55478,6 +55671,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -56622,6 +56820,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -57541,6 +57744,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -58650,6 +58858,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "TCL",
         "model": "9566X",
         "os": "35"
@@ -58781,6 +58994,11 @@
       {
         "make": "Elo Touch Solutions",
         "model": "15in-I-Series-5",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -59438,6 +59656,42 @@
       }
     ]
   },
+  "com.android.internal.niobe.connectivity.overlay": {
+    "appName": "com.android.internal.niobe.connectivity.overlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.internal.niobe.overlay": {
+    "appName": "com.android.internal.niobe.overlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.internal.niobe.vibration.overlay": {
+    "appName": "com.android.internal.niobe.vibration.overlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.internal.overlay.hsum.defaultconfig": {
     "appName": "com.android.internal.overlay.hsum.defaultconfig",
     "userFacing": false,
@@ -59902,6 +60156,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -60483,6 +60742,18 @@
       }
     ]
   },
+  "com.android.materialcompiler": {
+    "appName": "com.android.materialcompiler",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.microdroid.empty_payload": {
     "appName": "com.android.microdroid.empty_payload",
     "userFacing": false,
@@ -60542,6 +60813,11 @@
         "make": "OUKITEL",
         "model": "WP60",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -60715,6 +60991,11 @@
       {
         "make": "Elo Touch Solutions",
         "model": "15in-I-Series-5",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       }
     ]
@@ -61833,6 +62114,11 @@
         "make": "Zebra Technologies",
         "model": "TC21",
         "os": "33"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "TCL",
@@ -64477,6 +64763,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -65423,6 +65714,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -66392,6 +66688,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -68449,6 +68750,18 @@
       }
     ]
   },
+  "com.android.quicksearchbox.override": {
+    "appName": "com.android.quicksearchbox.override",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.safetycenter.resources.overlay": {
     "appName": "com.android.safetycenter.resources.overlay",
     "userFacing": false,
@@ -68626,6 +68939,11 @@
         "make": "Zebra Technologies",
         "model": "TC21",
         "os": "33"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "TCL",
@@ -69224,6 +69542,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -69881,6 +70204,18 @@
       }
     ]
   },
+  "com.android.settings.niobe.power.overlay": {
+    "appName": "com.android.settings.niobe.power.overlay",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.settings.os.overlay": {
     "appName": "com.android.settings.os.overlay",
     "userFacing": false,
@@ -69961,6 +70296,18 @@
         "make": "Google",
         "model": "Pixel 8a",
         "os": "35"
+      }
+    ]
+  },
+  "com.android.settings.overlay.aura": {
+    "appName": "com.android.settings.overlay.aura",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -70056,6 +70403,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -71022,6 +71374,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -71781,6 +72138,11 @@
         "os": "27"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "NUU",
         "model": "N5501L",
         "os": "27"
@@ -71919,6 +72281,18 @@
         "make": "LENOVO",
         "model": "Lenovo TB-J606L",
         "os": "30"
+      }
+    ]
+  },
+  "com.android.soundrecorder.override": {
+    "appName": "com.android.soundrecorder.override",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -72206,6 +72580,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -73829,6 +74208,11 @@
         "os": "31"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB132FU",
         "os": "34"
@@ -74036,6 +74420,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -74859,6 +75248,18 @@
       }
     ]
   },
+  "com.android.systemui.xr.rro.ost": {
+    "appName": "com.android.systemui.xr.rro.ost",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.android.systemui.yft.static": {
     "appName": "com.android.systemui.yft.static",
     "userFacing": false,
@@ -74939,6 +75340,18 @@
         "make": "Google",
         "model": "Pixel 10",
         "os": "36"
+      }
+    ]
+  },
+  "com.android.test.cpmtaskembed": {
+    "appName": "com.android.test.cpmtaskembed",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -75805,6 +76218,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -76506,6 +76924,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -77381,6 +77804,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -78224,6 +78652,11 @@
         "os": "33"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -79029,6 +79462,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -79223,6 +79661,18 @@
         "make": "motorola",
         "model": "ThinkPhone by motorola",
         "os": "35"
+      }
+    ]
+  },
+  "com.android.wifi.resources.overlay.niobe": {
+    "appName": "com.android.wifi.resources.overlay.niobe",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -80327,6 +80777,54 @@
       }
     ]
   },
+  "com.android.xr.geospatial.http": {
+    "appName": "com.android.xr.geospatial.http",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.xr.geospatial.keylessauth": {
+    "appName": "com.android.xr.geospatial.keylessauth",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.xr.geospatial.location": {
+    "appName": "com.android.xr.geospatial.location",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.android.xranchormanager": {
+    "appName": "com.android.xranchormanager",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.bcm.bluetooth.overlay": {
     "appName": "com.bcm.bluetooth.overlay",
     "userFacing": false,
@@ -81230,6 +81728,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -85923,6 +86426,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -86600,6 +87108,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -87924,6 +88437,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -88636,6 +89154,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -89671,6 +90194,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -99520,6 +100048,54 @@
       }
     ]
   },
+  "com.google.android.systemui.xr.rro.framework": {
+    "appName": "com.google.android.systemui.xr.rro.framework",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.systemui.xr.rro.materialxr": {
+    "appName": "com.google.android.systemui.xr.rro.materialxr",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.systemui.xr.rro.materialxr_ost": {
+    "appName": "com.google.android.systemui.xr.rro.materialxr_ost",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.systemui.xr.rro.qs": {
+    "appName": "com.google.android.systemui.xr.rro.qs",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.google.android.talkback.overlay": {
     "appName": "com.google.android.talkback.overlay",
     "userFacing": false,
@@ -100726,6 +101302,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -100796,6 +101377,18 @@
         "make": "Datalogic",
         "model": "Memor 35/35X",
         "os": "35"
+      }
+    ]
+  },
+  "com.google.android.wifi.resources.overlay.niobe": {
+    "appName": "com.google.android.wifi.resources.overlay.niobe",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -101000,6 +101593,30 @@
         "make": "Xiaomi",
         "model": "24117RN76O",
         "os": "36"
+      }
+    ]
+  },
+  "com.google.android.xr.avatar": {
+    "appName": "com.google.android.xr.avatar",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.xr.override_unwanted_apps": {
+    "appName": "com.google.android.xr.override_unwanted_apps",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -110376,6 +110993,11 @@
         "os": "33"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "HP",
         "model": "HP Googlebook 14",
         "os": "37"
@@ -110584,6 +111206,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
       {
         "make": "Zebra Technologies",
         "model": "KC50",
@@ -110988,6 +111615,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -111615,6 +112247,18 @@
         "make": "Fairphone",
         "model": "Fairphone 6",
         "os": "35"
+      }
+    ]
+  },
+  "com.qualcomm.qti.cne.tether.rro": {
+    "appName": "com.qualcomm.qti.cne.tether.rro",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -112312,6 +112956,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -112590,6 +113239,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -112672,6 +113326,18 @@
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
+      }
+    ]
+  },
+  "com.qualcomm.qti.sva.override": {
+    "appName": "com.qualcomm.qti.sva.override",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -113192,6 +113858,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -113376,6 +114047,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Zebra Technologies",
         "model": "KC50",
         "os": "33"
@@ -113516,6 +114192,11 @@
         "make": "samsung",
         "model": "SM-A528B",
         "os": "33"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -125400,6 +126081,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -126088,6 +126774,11 @@
         "make": "OUKITEL",
         "model": "WP60",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -127172,6 +127863,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -131381,6 +132077,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -133316,6 +134017,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -134483,6 +135189,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -135373,6 +136084,11 @@
       {
         "make": "motorola",
         "model": "moto g24",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -137006,6 +137722,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -137948,6 +138669,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -138667,6 +139393,18 @@
         "make": "TCL",
         "model": "6165H",
         "os": "33"
+      }
+    ]
+  },
+  "com.google.environments.deathvalley": {
+    "appName": "Desert Vista",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -139519,6 +140257,18 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      }
+    ]
+  },
+  "android.autoinstalls.config.google.aura": {
+    "appName": "Device configuration",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       }
     ]
@@ -140860,6 +141610,11 @@
         "make": "Google",
         "model": "Pixel 6",
         "os": "31"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Google",
@@ -142723,6 +143478,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -145242,6 +146002,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "ASUS",
         "model": "ASUS Googlebook 14",
         "os": "37"
@@ -146087,6 +146852,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -147066,6 +147836,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -148055,6 +148830,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -149413,6 +150193,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -151334,6 +152119,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -157207,6 +157997,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -162276,6 +163071,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -166287,6 +167087,18 @@
       }
     ]
   },
+  "com.google.android.apps.framescontroller": {
+    "appName": "Frames Controller",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "vendor.qti.frameworks.utils": {
     "appName": "FrameworksUtilsApp",
     "userFacing": false,
@@ -167003,6 +167815,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -171991,6 +172808,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -172574,6 +173396,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -172971,6 +173798,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -173909,6 +174741,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -174738,6 +175575,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -175433,6 +176275,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -176470,6 +177317,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -177514,6 +178366,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "NUU",
@@ -179265,6 +180122,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -180224,6 +181086,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -181083,6 +181950,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -182467,6 +183339,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -183860,6 +184737,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -185393,6 +186275,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -185955,6 +186842,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -186769,6 +187661,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -188693,6 +189590,18 @@
       }
     ]
   },
+  "com.google.android.xr.controller2": {
+    "appName": "Handheld Controller Manager",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.magiear.handsfree.assistant": {
     "appName": "Hands-Free Assistant",
     "userFacing": false,
@@ -190073,6 +190982,11 @@
       {
         "make": "Elo Touch Solutions",
         "model": "15in-I-Series-5",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -191894,6 +192808,11 @@
         "os": "28"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "NUU",
         "model": "N5501L",
         "os": "27"
@@ -192647,6 +193566,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -194107,6 +195031,18 @@
         "make": "SMT_HK",
         "model": "Helium Pro",
         "os": "31"
+      }
+    ]
+  },
+  "com.google.android.apps.immersiveviewxr": {
+    "appName": "Immersive View for Android XR",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -195818,6 +196754,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -196396,6 +197337,18 @@
         "make": "Google",
         "model": "Pixel 10",
         "os": "36"
+      }
+    ]
+  },
+  "com.google.xr.inputonboarding": {
+    "appName": "Input Onboarding",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -197077,6 +198030,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -198548,6 +199506,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -199166,6 +200129,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -204252,6 +205220,18 @@
       }
     ]
   },
+  "com.google.android.apps.vr.doppel": {
+    "appName": "Likeness",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.samsung.android.app.simplesharing": {
     "appName": "Link Sharing",
     "userFacing": false,
@@ -207704,6 +208684,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -210507,6 +211492,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -211451,6 +212441,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -214005,6 +215000,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -214582,6 +215582,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -215748,6 +216753,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "NUU",
@@ -221204,6 +222214,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "ASUS",
         "model": "ASUS Googlebook 14",
         "os": "37"
@@ -224787,6 +225802,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -226072,6 +227092,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -229638,6 +230663,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "TCL",
         "model": "9566X",
         "os": "35"
@@ -232311,6 +233341,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -233143,6 +234178,18 @@
       }
     ]
   },
+  "com.google.environments.glenncoe": {
+    "appName": "Northern Highlands",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.tct.smart.notes": {
     "appName": "Notas",
     "userFacing": false,
@@ -233512,6 +234559,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -234562,6 +235614,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -238763,6 +239820,18 @@
       }
     ]
   },
+  "com.android.openxr.broker": {
+    "appName": "OpenXR broker",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.opera.branding.news": {
     "appName": "Opera News Branding Provider",
     "userFacing": false,
@@ -240315,6 +241384,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -241835,6 +242909,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -242830,6 +243909,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -244128,6 +245212,30 @@
       }
     ]
   },
+  "com.google.android.apps.vr.charon": {
+    "appName": "PC Connect",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.apps.vr.charon.charon_platform": {
+    "appName": "PC Connect Platform",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.tct.pcmode": {
     "appName": "PC mode",
     "userFacing": false,
@@ -244851,6 +245959,11 @@
         "make": "Xiaomi",
         "model": "M2101K6G",
         "os": "33"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Zebra Technologies",
@@ -245920,6 +247033,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "TCL",
@@ -248914,6 +250032,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -249967,6 +251090,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -252403,6 +253531,11 @@
         "os": "30"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -253190,6 +254323,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "NUU",
@@ -254556,6 +255694,18 @@
         "make": "Lenovo",
         "model": "TB328FU",
         "os": "31"
+      }
+    ]
+  },
+  "com.google.android.apps.photosxr": {
+    "appName": "Photos XR view",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -257099,6 +258249,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -257681,6 +258836,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -258672,6 +259832,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -259522,6 +260687,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Unihertz",
@@ -260643,6 +261813,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -261744,6 +262919,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -262422,6 +263602,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -262638,6 +263823,11 @@
         "os": "33"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -262748,6 +263938,11 @@
         "make": "samsung",
         "model": "SM-A528B",
         "os": "33"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "Xiaomi",
@@ -262935,6 +264130,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -263202,6 +264402,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -266803,6 +268008,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -269732,6 +270942,11 @@
         "make": "Zebra Technologies",
         "model": "TC21",
         "os": "33"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "TCL",
@@ -282632,6 +283847,18 @@
       }
     ]
   },
+  "com.google.vr.sceneviewerxr": {
+    "appName": "Scene Viewer",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.mediatek.schpwronoff": {
     "appName": "Scheduled power on/off and restart",
     "userFacing": false,
@@ -283626,6 +284853,11 @@
       {
         "make": "motorola",
         "model": "moto g24",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -286012,6 +287244,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -290099,6 +291336,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -291496,6 +292738,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -292590,6 +293837,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -294191,6 +295443,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "ASUS",
         "model": "ASUS Googlebook 14",
         "os": "37"
@@ -294583,6 +295840,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -296548,6 +297810,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -298608,6 +299875,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Xiaomi",
         "model": "23124RA7EO",
         "os": "35"
@@ -299610,6 +300882,11 @@
     "userFacing": true,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
       {
         "make": "ASUS",
         "model": "ASUS Googlebook 14",
@@ -305836,6 +307113,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -306968,6 +308250,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -308828,6 +310115,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -312647,6 +313939,11 @@
         "os": "33"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "samsung",
         "model": "SM-G973U",
         "os": "31"
@@ -312896,6 +314193,11 @@
         "make": "samsung",
         "model": "SM-A528B",
         "os": "33"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -313215,6 +314517,18 @@
       {
         "make": "ANT DAO TECHNOLOGY LIMITED",
         "model": "B3",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.xr.systemonboarding": {
+    "appName": "System Onboarding",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       }
     ]
@@ -314728,6 +316042,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -315705,6 +317024,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -317005,6 +318329,11 @@
         "os": "33"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -317888,6 +319217,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -319411,6 +320745,11 @@
         "os": "33"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Xiaomi",
         "model": "23124RA7EO",
         "os": "35"
@@ -320807,6 +322146,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -324003,6 +325347,11 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "TCL",
@@ -327671,6 +329020,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
@@ -329370,6 +330724,11 @@
         "os": "35"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -330141,6 +331500,11 @@
       {
         "make": "Google",
         "model": "Google TV Streamer",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -335583,6 +336947,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -338210,6 +339579,11 @@
         "os": "36"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -340432,6 +341806,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -342082,6 +343461,30 @@
         "make": "OPPO",
         "model": "CPH2637",
         "os": "35"
+      }
+    ]
+  },
+  "com.google.android.apps.vr.wiredmirror": {
+    "appName": "Wired Mirroring",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
+  "com.google.android.apps.vr.wiredmirror.audio_control": {
+    "appName": "WiredMirror Audio Control",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -344283,6 +345686,11 @@
         "os": "34"
       },
       {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      },
+      {
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
@@ -345640,6 +347048,18 @@
       }
     ]
   },
+  "com.google.android.apps.vr.camera": {
+    "appName": "XR Camera",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.qualcomm.qti.xrwifi": {
     "appName": "XR Wifi Service",
     "userFacing": false,
@@ -345649,6 +347069,11 @@
         "make": "Fairphone",
         "model": "FP5",
         "os": "35"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
@@ -345745,6 +347170,11 @@
       {
         "make": "motorola",
         "model": "moto g34 5G",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -345849,6 +347279,18 @@
       }
     ]
   },
+  "com.google.xr.perceptiontelemetry": {
+    "appName": "XRPerceptionTelemetry",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.qualcomm.qti.xrvd.service": {
     "appName": "XRVD",
     "userFacing": false,
@@ -345877,6 +347319,11 @@
       {
         "make": "motorola",
         "model": "moto g34 5G",
+        "os": "34"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
         "os": "34"
       },
       {
@@ -347186,6 +348633,18 @@
       }
     ]
   },
+  "com.google.android.apps.youtube.xr": {
+    "appName": "YouTube",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
+      }
+    ]
+  },
   "com.google.android.apps.youtube.mango": {
     "appName": "YouTube Go",
     "userFacing": true,
@@ -347392,6 +348851,11 @@
         "make": "Google",
         "model": "sdk_gphone64_arm64",
         "os": "36"
+      },
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       },
       {
         "make": "LENOVO",
