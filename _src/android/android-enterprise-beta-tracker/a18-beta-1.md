@@ -15,18 +15,18 @@ eleventyNavigation:
 
 **Track:** A18 Beta | **Predecessor:** none (first A18 build) | **Cross-track predecessor:** [QPR2 Stable](/android/android-enterprise-beta-tracker/a17qpr2-stable/) | **Milestone:** 2027 stable
 
-Android 18 Beta 1 (API 38, codename Daifuku) is the largest enterprise surface change since the typed policy engine landed. Five headline areas: significantly expanded data leak prevention (DLP) with a new reporting surface, managed user creation APIs, EDR-class advanced security telemetry, policy engine v2 maturation with new handler types, and push-based security/network log streaming. The flag count jumped from 157 (QPR2 stable) to 198, with 50 new flags, 9 removed, 6 changed to runtime delegation, and 1 graduated.
+Android 18 Beta 1 (API 38, codename Daifuku) is the largest enterprise surface change since the typed policy engine landed. Five headline areas: restructured data leak prevention (DLP) with relocated reporting surface and new batch/screen-capture APIs, managed user creation APIs (server currently disabled), EDR-class advanced security telemetry data structures, policy engine v2 maturation with new handler types, and push-based security log streaming (network log callbacks pre-existed in QPR2). The flag count jumped from 157 (QPR2 stable) to 198, with 50 new flags, 9 removed, 6 changed to runtime delegation, and 1 graduated. Many new APIs have empty or throwing server bodies in this build.
 
 ### Data leak prevention (DLP) - expanded subsystem (provisional)
 
-The existing `android.app.admin.dataleakprevention` package (20 classes, 3 new in A18) gains batch operations and shared-storage awareness, alongside new OS-level data transfer controls:
+The existing `android.app.admin.dataleakprevention` package (restructured from 24 to 20 direct files) gains batch operations and shared-storage awareness. Server-side DLP set/get stubs remain empty in this build:
 
 - **`DataLeakPreventionManager`** (`@SystemApi`) with methods for content URI access checking, batch operations, and screen capture pre-checking
 - **Rule model:** `DataLeakPreventionRule` with source/destination matchers (app, shared storage, affiliation-state-aware), transfer action matching, and enforcement actions (ALLOWED, BLOCKED, REDACTED with priority-based resolution)
 - **UI handling modes:** silent, system-owned, or caller-owned DLP enforcement UI
-- **Reporting surface:** 23 new classes in `reporting.dataleakprevention` for detailed DLP event tracking - data transfer payloads, print/screen capture payloads, storage entity classification
+- **Reporting surface:** 23 classes in `reporting.dataleakprevention` (19 relocated from `dataleakprevention/reporting/`, 4 genuinely new: `PortableStorageEntity`, `SharedStorageEntity`, `PrintPayload`, `PrinterDestination`)
 
-The core DLP manager, rules, and URI checks were present in QPR2 stable. A18 adds batch checking, screen capture gating, and the full reporting surface. An `enableDataLeakPrevention` flag in the PermissionController APEX gates enforcement. EMMs currently implement DLP at the app layer; OS-level DLP enables enforcement at the content provider boundary across all apps without per-app SDK integration.
+The core DLP manager, rules, and URI checks were present in QPR2 stable. A18 adds batch checking, screen capture gating, and relocates the reporting surface. An `enableDataLeakPrevention` flag in the PermissionController APEX gates enforcement. EMMs currently implement DLP at the app layer; OS-level DLP would enable enforcement at the content provider boundary across all apps without per-app SDK integration. Server stubs indicate this remains provisional.
 
 ### Managed user creation API (provisional)
 
@@ -37,33 +37,33 @@ New `DevicePolicyManager.createManagedUser()` with `CreateManagedUserParams` bui
 - **Async:** returns via `OutcomeReceiver<UserHandle, ManagedUserCreationException>`
 - **Flags:** `createManagedUserApi` (gates the API), `createManagedSecondaryUser` (gates secondary user types) - both `false`
 
-Related: new `REQUIRED_APP_MULTIUSER_MANAGED_DEVICE` constant for intent filtering required multi-user apps. Programmatic managed user creation enables kiosk and shared-device scenarios where a DPC needs to create, configure, and tear down user sessions without manual setup wizard interaction.
+Related: new `REQUIRED_APP_MULTIUSER_MANAGED_DEVICE` constant for intent filtering required multi-user apps. The server body currently throws, so this is provisional in Beta 1. The existing `createAndManageUser()` already accepts a profile-owner component; this new API adds builder-pattern configuration with user type validation, admin extras, and async delivery.
 
 ### Advanced security telemetry (provisional)
 
 New `reporting.securitytelemetry` package (27 classes) delivering EDR-class event streams:
 
-- **Process events:** `ProcessExecEvent` (spawn lineage), `ProcessTerminateEvent`
+- **Process events:** `ProcessExecEvent` (immediate parent context), `ProcessTerminateEvent`
 - **Network events:** `NetworkFlowEvent` (flow attribution to processes), `NetworkSocketListenEvent`
-- **Agent events:** `AgentStartEvent` (TCB attestation), `AgentHeartbeatEvent`
+- **Agent events:** `AgentStartEvent` (TCB descriptors - TEE/StrongBox booleans, kernel version), `AgentHeartbeatEvent`
 - **Data model:** `Process` (abstract; `AppProcess`/`NativeProcess`), `NetworkFlow`, `Socket`, `ImageFile`, `TcbAttributes`
 
-Gated by `advancedSecurityTelemetryEnabled` (false, renamed from `advancedSecurityLoggingEnabled`). Process execution lineage, network flow attribution, and socket monitoring are capabilities that currently require privileged agents.
+Gated by `advancedSecurityTelemetryEnabled` (false, renamed from `advancedSecurityLoggingEnabled`). Process spawn context (immediate parent, not full ancestor chains), network flow attribution, and socket monitoring are capabilities that currently require privileged agents. All server-side registration bodies are empty stubs.
 
 ### Security log streaming (provisional)
 
 Two DPM methods (first seen in QPR3 Beta 3) supplement the batch-and-poll model with push-based delivery:
 
-- `setSecurityLogEventCallback(Executor, Consumer<List<SecurityLog.SecurityEvent>>)` - real-time security log callback
-- `clearSecurityLogEventCallback()` - remove callback
+- `setSecurityLogEventCallback(Executor, Consumer<List<SecurityLog.SecurityEvent>>)` - real-time security log callback (server body empty)
+- `clearSecurityLogEventCallback()` - remove callback (server body empty)
 
 Gated by `securityLogStreamingEnabled` (false). Network log streaming (`setNetworkLogEventsCallback`) was already added in QPR2 Beta 4.
 
-### Policy engine v2 - migration infrastructure removed
+### Policy engine v2 - migration trigger removed
 
-The old policy engine migration infrastructure is gone:
+The external migration trigger is gone, but `PolicyMigrator` remains active (startup migration calls persist in DPMS):
 
-- **`triggerDevicePolicyEngineMigration` removed** - migration infrastructure dropped; note `policyEngineV2` flag remains `false` in this build, so legacy fallbacks are still present
+- **`triggerDevicePolicyEngineMigration` removed** - external trigger dropped; `PolicyMigrator` still runs `migrateV1PoliciesToDevicePolicyEngineLocked()` and `migratePoliciesToPolicyEngineLocked()` at startup. `policyEngineV2` flag remains `false`, so legacy fallbacks are still present
 - **Old handlers deleted:** `EnumStoredAsBooleanPolicyHandler`, `EnumStoredAsGlobalAndLocalBooleanPolicyHandler`, `ListOfPackageIdentifierPolicyHandler`
 - **New handlers:** `SimplePolicyHandler` (for `SimplePolicyIdentifier`-based policies), `PackagePolicyHandler` (per-package storage)
 - **New infrastructure:** `FlagUnion` resolution mechanism, `PolicyValidator` framework (Integer, List, String, Enum validators), `ComplexTypeReaders`/`Writers`/`SerializerHelper`, `DevicePolicyRoleManager`, `KeyChainPolicyManager`
@@ -111,5 +111,5 @@ The old policy engine migration infrastructure is gone:
 
 - **ManagedProvisioning** (4,636 files) - `OBSERVE_ROLE_HOLDERS` permission, Material date picker components
 - **SettingsGoogle** (1,269 files) - `POSTURE_GUIDANCE` biometric, `LAUNCH_BONUS_TIME_PICKER`, `SET_BIOMETRIC_DIALOG_ADVANCED` permissions
-- **SystemUIGoogle** (971 files) - `ASSOCIATE_INPUT_DEVICE_TO_DISPLAY`, `SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE` permissions
+- **SystemUIGoogle** (971 files) - `ASSOCIATE_INPUT_DEVICE_TO_DISPLAY` permission (new); `SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE` and `AMBIENT_INDICATION` present in both builds (not new)
 - **SetupWizard** (110 files) - `POST_NOTIFICATIONS`, `NOTIFICATION_DURING_SETUP`, `REBOOT` permissions, new `SideloadWakeupReceiver`
