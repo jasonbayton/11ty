@@ -15,7 +15,7 @@ eleventyNavigation:
 
 **Track:** QPR2 Stable | **Predecessor:** [QPR1 Stable (CP3A.261005.005)](/android/android-enterprise-beta-tracker/a17qpr1-stable/) | **Next milestone:** QPR3 stable (March 2027)
 
-The second quarterly platform release for Android 17 ships to Pixel devices with the November 2026 security patch, arriving a month earlier than the typical December QPR cadence. This builds on four months of QPR2 beta development. The headline is the graduation of the `policyStreamlining` master flag - the foundation for AMAPI-aligned typed policy management is now enabled on stable builds for the first time. DLP expands into a full system service, network logging gains a streaming API, and 29 new feature flags bring the total to 157.
+The second quarterly platform release for Android 17 ships to Pixel devices with the November 2026 security patch, arriving a month earlier than the typical December QPR cadence. This builds on four months of QPR2 beta development. The headline is the graduation of the `policyStreamlining` master flag - the foundation for AMAPI-aligned typed policy management is now enabled on stable builds for the first time. DLP expands into a system service (framework surface present, server stubs not yet functional), network logging gains a streaming API surface, and 29 new feature flags bring the total to 157.
 
 ### Policy streamlining goes live (shipped)
 
@@ -28,27 +28,26 @@ Alongside the master flag, the policy engine has matured substantially:
 - The monolithic `Policies.java` metadata class has been replaced with eight per-namespace supplier classes using lazy loading
 - Four new policy namespaces arrive: CrossDevice, Security, SystemPolicies, and DeviceRadioState
 - The DeviceConnectivityManagement namespace is restructured into inner classes (Usb, MobileNetworks, Vpn, Wifi) for domain-specific grouping
-- Eleven new policy handlers cover developer options, content capture, Bluetooth sharing, Wi-Fi Direct, factory reset, easter eggs, memory tagging, and task continuity handoff
+- Five new policy handlers cover developer options, content capture, Wi-Fi Direct, memory tagging, and task continuity handoff; six existing handlers moved to new namespaces (Bluetooth sharing, USB data signaling, USB file transfer, VPN, factory reset, easter eggs)
 
 All 14 new policy streamlining sub-flags are provisional. The master gate is live, but individual policy areas still need their own flags to graduate before enforcement switches over.
 
 ### Data leak prevention becomes a system service (provisional)
 
-The DLP framework, which shipped as a skeleton in QPR1, expands with eight new classes to become a fully functional system service. The new `DataLeakPreventionManager` provides:
+The DLP framework, which shipped as a skeleton in QPR1, expands with new classes as a system service. The new `DataLeakPreventionManager` provides:
 
 - URI access checks with verdict-based enforcement (allow/block)
 - URI operation checks for content sharing
 - Print job DLP enforcement
-- Batch operations for checking multiple URIs at once
 - UI handling modes (silent, system-owned, caller-owned) for controlling how DLP blocks are presented
 
-New DPC-facing APIs `setDataLeakPreventionRules()` and `getDataLeakPreventionRules()` let admins define and retrieve DLP rules. The DLP event model has been enriched with timestamps, rule IDs, source/destination tracking, transfer actions, and enforcement verdicts.
+New DPC-facing APIs `setDataLeakPreventionRules()` and `getDataLeakPreventionRules()` are present in the client API, but the server implementations are stubs in this build (setter is empty, getter returns null). The DLP event model has been enriched with timestamps, rule IDs, source/destination tracking, transfer actions, and enforcement verdicts.
 
 This closely mirrors Chrome Enterprise's `DataLeakPreventionRulesList` capability for controlling clipboard, screenshot, printing, and file transfers. The Android implementation works by app rather than by URL, but the enforcement model (allow/block/redact with reporting) is the same.
 
 ### Network log streaming (provisional)
 
-A new real-time network log delivery API arrives alongside the existing batch polling model. `setNetworkLogEventCallback()` lets DPC apps receive network events as they occur through a callback, eliminating the latency of periodic batch retrieval. `clearNetworkLogEventCallback()` removes the callback. This is gated by `networkLogStreamingEnabled` (provisional).
+A network log streaming API surface arrives alongside the existing batch polling model. `setNetworkLogEventCallback()` and `clearNetworkLogEventCallback()` are present in the client API, but the server implementation is an empty stub in this build - `retrieveNetworkLogs()` batch retrieval remains the functional path. This is gated by `networkLogStreamingEnabled` (provisional, false).
 
 ### Eight graduated flags (shipped)
 
@@ -62,7 +61,9 @@ Eight flags move from provisional to shipped, confirming these features are now 
 - **`secureAdbRoleBypassing`** - secure ADB role bypass check
 - **`setTimeCoexistence`** - time-setting coexistence across multiple admins
 
-One additional flag ships already enabled: **`useRemoveUserWhenPossibleForWipeForegroundUser`** (`true` from first appearance in stable). This reworks foreground user wipe to use `removeUserWhenPossible()` with smart user-switching rather than a hardcoded switch to user 0.
+### New addition at true (1)
+
+**`useRemoveUserWhenPossibleForWipeForegroundUser`** - absent from QPR1, first appears in QPR2 already set to `true` (not a graduation from an earlier `false`). This reworks foreground user wipe to use `removeUserWhenPossible()` with smart user-switching rather than a hardcoded switch to user 0.
 
 ### 29 new feature flags (provisional)
 
@@ -78,13 +79,14 @@ The flag count grows from 128 (QPR1 stable) to 157. By category:
 
 ### New DPM methods
 
-Eight new methods on DevicePolicyManager:
+Nine new methods on DevicePolicyManager (one removed):
 
-- **Network logging** - `setNetworkLogEventCallback()` and `clearNetworkLogEventCallback()` for real-time delivery
-- **DLP** - `setDataLeakPreventionRules()` and `getDataLeakPreventionRules()` for admin-defined data leak prevention rules
-- **COPE** - `isOrganizationOwnedManagedProfileProvisioningSupported()` for checking COPE provisioning support
-- **eSIM** - `isOutgoingEsimTransferAllowed()` replaces the old `isOutgoingTransferAllowedForSubscription()`
-- **Security logging** - `reportUserLoginAttempt()` for recording login success/failure to the security log
+- **Network logging** - `setNetworkLogEventCallback()` and `clearNetworkLogEventCallback()` for streaming delivery (server stub empty in this build)
+- **DLP** - `setDataLeakPreventionRules()` and `getDataLeakPreventionRules()` for admin-defined data leak prevention rules (server stubs in this build)
+- **COPE** - `isOrganizationOwnedManagedProfileProvisioningSupported()` for checking COPE provisioning support (server throws `UnsupportedOperationException` in this build)
+- **eSIM** - `isOutgoingEsimTransferAllowed()` replaces the old `isOutgoingTransferAllowedForSubscription()` (removed)
+- **Security logging** - `reportUserLoginAttempt()` for recording login success/failure (server stub empty in this build)
+- **Policy subscriptions** - `addResolvedPerUserPolicyCallback()` and `removeResolvedPerUserPolicyCallback()` for subscribing to per-user policy changes
 
 ### Multi-user device management progress
 

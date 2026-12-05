@@ -35,7 +35,7 @@ New `WifiSsidRestriction` policy type with allowlist/denylist enforcement. Admin
 
 ### USB device access complex policy (provisional)
 
-Full `USB_DEVICE_ACCESS` complex-type policy with granular device matching: `vendorId` (0-65535), `productId` (0-65535), `classCode` (0-255). This allows fine-grained USB device allowlisting rather than the existing binary USB on/off approach. +354 lines in `DeviceConnectivityManagementPolicies.java`.
+Full `USB_DEVICE_ACCESS` complex-type policy with granular device matching: `vendorId` (-1 to 65535), `productId` (-1 to 65535), `classCode` (-1 to 255), `subclassCode` (-1 to 255), `protocolCode` (-1 to 255), where -1 means unspecified/wildcard. This allows fine-grained USB device allowlisting rather than the existing binary USB on/off approach. +354 lines in `DeviceConnectivityManagementPolicies.java`.
 
 ### Content safety fallback behaviour (provisional)
 
@@ -43,11 +43,11 @@ New `CONTENT_SAFETY_FALLBACK_BEHAVIOR` PolicyIdentifier with ALLOWED (2) / BLOCK
 
 ### Policy callback invoke-on-register pattern
 
-Policy callback registration methods renamed from `addResolved*PolicyCallback` to `addAndInvokeResolved*PolicyCallback` and now return a `PolicyValueTransport` containing the current value at registration time. This eliminates the race condition where a callback could miss the current policy value between registration and the first invocation. Both device-wide and per-user variants updated.
+Policy callback registration methods renamed from `addResolved*PolicyCallback` to `addAndInvokeResolved*PolicyCallback`. The binder layer now returns `PolicyValueTransport` containing the current value at registration time, eliminating a race condition. However, the server implementation (`StreamlinedPolicies`) unconditionally throws `UnsupportedOperationException` in this build - this is API scaffolding, not a functional feature yet.
 
 ### Network event type-safe parcelling
 
-`retrieveNetworkLogs()` return type changed from `List<NetworkEvent>` to `ParceledListSlice<NetworkEvent.ParcelWrapper>`. New inner class `NetworkEvent.ParcelWrapper` added for type-safe parcelling across process boundaries. `NetworkLoggingHandler` refactored for multi-callback invocation.
+The binder-layer `IDevicePolicyManager.retrieveNetworkLogs()` return type changed to `ParceledListSlice<NetworkEvent.ParcelWrapper>` (the public `DevicePolicyManager` API still returns `List<NetworkEvent>`, unwrapping internally). New inner class `NetworkEvent.ParcelWrapper` added for type-safe parcelling across the binder boundary. `NetworkLoggingHandler` refactored for multi-callback invocation.
 
 ### UserManager type extensibility
 
@@ -63,14 +63,14 @@ New `USER_BASE_TYPE_PROFILE` constant (`@SystemApi`), `getPossibleUserTypes(bool
 - **StreamlinedPolicies `Delegate` interface formalised** - six methods (`getDpcType`, `getEnforcingAdmin`, `getEnforcingAdminsForResolvedPolicy`, `getPermissionChecker`, `getProfileParentId`, `isProfileUser`) with `PolicyHandlerDelegate` wrapper routing through `DevicePolicyEngine`
 - **`ProvisioningErrorFormatter`** (120 lines) - structured provisioning error message generation
 - **`PrinterConfigurationsResolution`** (57 lines) and **`PrintingPolicies`** (177 lines) - printing policy infrastructure
-- **`PolicyDefinitionFactory`** (+98 lines) - new `CONTENT_SAFETY_APPS`, `GENERIC_CONTENT_SAFETY_APP`, `AUDIT_LOGGING` definitions
+- **`PolicyDefinitionFactory`** (+98 lines) - new `GENERIC_CONTENT_SAFETY_APP` definition and registrations for `USB_DEVICE_ACCESS`, `WIFI_SSID`, `PRINTER_CONFIGURATIONS` (`CONTENT_SAFETY_APPS` and `AUDIT_LOGGING` pre-existed)
 - **`ProvisioningPreconditionChecker`** (+136 lines) - `IncompatibleAccountsTracker` integration
 
 ### Other changes
 
 - **19 new flags** (all gated) including `disallowAdbSideloading`, `keyguardDisableQsTiles`, `multiUserPolicyEnabled`, `unifiedManagedDeviceApis`, `userTypePolicyEnabled`, `decoupleWifiEnterprise`, `enablePersonalContextWorkProfile`, `enableUserScopedResources`, `policyStreamliningPinnedLauncherItems`, `forceNewEsidCalculation`, `reapplyPermissionGrantOnPackageInstall`, `allowDedicatedTaskUserLogoutOnHsum`, `deviceManagementPrivacyDisclosure`
 - **2 flags removed** - `policyStreamliningBluetoothSharing` and `policyStreamliningScreenCaptureApi` (never graduated, deleted)
-- **5 new permissions** in PermissionController: printing, content safety fallback, pinned launcher items (manage + read), and physical SIM
-- **GooglePermissionController** gains `DeviceStateAppFunctionService` exported service and runtime reads for `decouple_wifi_enterprise` and `unified_managed_device_apis` flags
-- **ManagedProvisioning** gains `OBSERVE_ROLE_HOLDERS` permission and `DefaultUnprivilegedOnboardingTaskManager` task lifecycle
-- **NexusLauncherRelease** adds work profile UI strings (`home_missing_work_profile_support`, work profile education, scheduler intent) and quiet-mode layout
+- **4 new role-grant permissions** in GooglePermissionController's `roles.xml`: printing, content safety fallback, pinned launcher items (manage + read). `MANAGE_DEVICE_POLICY_PHYSICAL_SIM` pre-existed
+- **GooglePermissionController** `DeviceStateAppFunctionService` (pre-existing) gains an enabled-resource condition; `FeatureFlagsImpl` reads `decouple_wifi_enterprise` and `unified_managed_device_apis` flags from aconfig
+- **ManagedProvisioning** gains `OBSERVE_ROLE_HOLDERS` permission and `DefaultUnprivilegedOnboardingTaskManager` task lifecycle. `RoleGranter` signature updated (interface pre-existed)
+- **NexusLauncherRelease** adds work profile footer dimension resources. Note: `msg_disabled_by_admin`, work profile education strings and quiet-mode layout pre-existed; `home_missing_work_profile_support` belongs to GooglePermissionController

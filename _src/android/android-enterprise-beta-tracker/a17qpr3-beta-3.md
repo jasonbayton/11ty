@@ -15,61 +15,41 @@ eleventyNavigation:
 
 **Track:** QPR3 Beta | **Predecessor:** [QPR3 Beta 2](/android/android-enterprise-beta-tracker/a17qpr3-beta-2/) | **Milestone:** March 2027 stable
 
-QPR3 Beta 3 is the largest single-build enterprise surface delta this tracker has recorded. Three major subsystems land simultaneously: Data Leak Prevention with a complete rules and enforcement stack, Advanced Security Telemetry with XDR-style monitoring, and Policy Streamlining V2 with a generic API and 43 per-policy sub-flags. Seven flags flip to true, including the policy streamlining master gate.
+QPR3 Beta 3 is a modest same-track update. The main addition is a new `StreamlinedPolicies` server class that implements the generic set/get/resolve policy API backbone for the streamlining initiative. Three new DPM methods land for security log streaming and user logout reporting. Framework-level enterprise packages (DLP, telemetry, metadata, validator) are unchanged from Beta 2 - those subsystems landed in earlier QPR3 betas.
 
-### Policy streamlining master gate enabled
+### StreamlinedPolicies server backbone
 
-The `policyStreamlining` flag flips to `true`, activating the top-level gate for the AMAPI-aligned typed policy namespace. 43 per-policy sub-flags are added covering Bluetooth, camera, printing, Wi-Fi, ADB, USB, MTE, security logging, developer options, nearby streaming, and more. A new server-side `StreamlinedPolicies` class (~210 lines) implements the generic `setPolicy()`, `getPolicy()`, `getResolvedPerUserPolicy()`, and `subscribeToResolvedPerUserPolicy()` API backbone. All 43 per-policy sub-flags remain gated (return `false`), but the infrastructure is now live.
+New `StreamlinedPolicies.java` (210 lines) implements the generic `setPolicy()`, `getPolicy()`, `getResolvedPerUserPolicy()`, and `getResolvedDeviceWidePolicy()` API. Uses `PolicyHandlerFactory` to create handlers per policy identifier with permission checking via `handlerOrThrow`. Subscription callback methods (`addResolvedDeviceWidePolicyCallback` etc.) are present but unconditionally throw `UnsupportedOperationException` - subscriptions are not yet enabled.
 
-Six other flags also flip to `true`: `dpmSecurityLevelWpaOnly`, `enforcingAdminExtraEnabled`, `enforcingAdminGetComponentNameEnabled`, `managedEsimOutgoingTransferPolicy`, `secureAdbRoleBypassing`, and `setTimeCoexistence`.
+### Security log streaming DPM methods
 
-### Data Leak Prevention framework
+Three new DPM methods:
 
-A complete DLP stack lands across two packages (~38 classes total):
+- `setSecurityLogEventCallback(Executor, Consumer<List<SecurityLog.SecurityEvent>>)` - real-time security log push callback
+- `clearSecurityLogEventCallback()` - remove the callback
+- `reportUserLogout(UserInfo)` - user logout reporting
 
-- **API layer** (`android.app.admin.dataleakprevention`) - `DataLeakPreventionManager` as a `@SystemApi` system service with content URI access checking, batch operations, and screen capture pre-checks. Rules defined via `DataLeakPreventionRules` with app-based and storage-based source/destination matchers. Verdict hierarchy: allow, block, or redact. New DPM operation `OPERATION_SET_DATA_LEAK_PREVENTION_RULES` (43) and policy identifier `DATA_LEAK_PREVENTION_RULES_POLICY`
-- **Reporting layer** (`android.app.admin.reporting.dataleakprevention`) - 23-class reporting subsystem with 16 transfer action types covering copy-paste, screen capture (image and video), intent sharing, file operations (read, write, create, close, copy, move, zip), URI permission grants and checks, and printing
+### Feature flags (173 to 175)
 
-### Advanced Security Telemetry
+All `FLAG_*` string constants removed from `Flags.java` (the boolean accessor methods remain unchanged). No value transitions between Beta 2 and Beta 3.
 
-27 new XDR-style classes under `android.app.admin.reporting.securitytelemetry` covering:
+**New (4, all false):** `enableCustomAppSilentInstallWorkProfile`, `enableNullableAdminForAffiliationIds`, `policyStreamliningUsbDeviceAccess`, `wifiTetheringPasswordRequirementEnabled`
 
-- **Process lifecycle** - `ProcessExecEvent` and `ProcessTerminateEvent` with parent process attribution, image file hashes, and TCB (Trusted Computing Base) attributes
-- **Network monitoring** - `NetworkFlow` with community ID, local/remote endpoints, protocol, direction (incoming/outgoing), and byte counters; `NetworkSocketListenEvent` for socket monitoring
-- **Agent monitoring** - `AgentStartEvent` and `AgentHeartbeatEvent` for security agent health tracking
+**Removed (2):** `deviceTheftImplEnabled` (true, graduated to unconditional), `enableNullableAdminComponent` (true, renamed to `enableNullableAdminForAffiliationIds` which returns false)
 
-Gated behind `advancedSecurityTelemetryEnabled` (false) and `xdrReportingEnabled` (false).
+### Legacy handler cleanup
 
-### New DPM APIs and constants
+Six handler classes deleted: `EnumStoredAsBooleanPolicyHandler`, `EnumStoredAsGlobalAndLocalBooleanPolicyHandler`, `ListOfPackageIdentifierPolicyHandler`, `CameraAccessPolicyHandler`, `TetheringPolicyHandler`, `WifiStatePolicyHandler`. Their functionality is absorbed into the streamlined policy infrastructure.
 
-- `setMtePolicy(int)` / `setMtePolicy(String, int)` - Memory Tagging Extension policy control
-- `setContentProtectionPolicy(ComponentName, int)` / `getContentProtectionPolicy(ComponentName)` - content protection toggle per admin
-- `setAppFunctionsPolicy(int)` - app functions policy control
-- `isOutgoingEsimTransferAllowed(int)` - eSIM outgoing transfer check
-- `POLICY_SCOPE_LOGIN_SCREEN` (4) - new policy scope for login screen
-- `LOGIN_ATTEMPT_STATUS_FAILED` / `LOGIN_ATTEMPT_STATUS_SUCCESS` - login attempt tracking constants
-- `STATUS_SINGLE_USER_DEVICE_MANAGEMENT_NOT_SUPPORTED` (25) - new provisioning status
+### PermissionController role changes
 
-### Policy Engine V2 abstractions
-
-New engine-level constructs formalise policy targeting and propagation:
-
-- `Resource` - `DeviceWide` (singleton) or `PerUser` (cached per userId)
-- `Scope` - `Device` (singleton) or `User` (cached per userId)
-- `PolicyPropagationRule` - six values: `SELF`, `LOGIN_TO_DEVICE`, `DEVICE_TO_DEVICE`, `DEVICE_TO_USER`, `INHERITABLE_PROFILE`, `SESSION_ACTIVE`
-
-Legacy handlers (`EnumStoredAsBooleanPolicyHandler`, `EnumStoredAsGlobalAndLocalBooleanPolicyHandler`, `ListOfPackageIdentifierPolicyHandler`) are deleted, their functionality absorbed into a new `SimplePolicyHandler` base class.
-
-### 28+ new permissions
-
-The PermissionController gains 28+ feature-flagged `MANAGE_DEVICE_POLICY_*` permissions including advanced security telemetry, bugreport, DLP, developer options, ethernet, MTE, nearby streaming, physical media, reboot, user removal, USB access, Wi-Fi, and more. Notable additions: `MANAGE_DEVICE_POLICY_DATA_LEAK_PREVENTION`, `MANAGE_DEVICE_POLICY_ADVANCED_SECURITY_TELEMETRY`, `MANAGE_DEVICE_POLICY_REBOOT`, and `MANAGE_DEVICE_POLICY_REMOVE_USERS`.
+2 new role-grant entries in `roles.xml` (not manifest declarations): `MANAGE_DEVICE_POLICY_USB_DEVICE_ACCESS` (gated by `policyStreamliningUsbDeviceAccess`) and `MANAGE_DEVICE_POLICY_BUGREPORT` (gated by `requestBugreportForMum`). 2 existing permissions (`CAMERA`, `PROFILES`) de-flagged from feature-flag gating to `minSdkVersion` gating.
 
 ### Other changes
 
-- **Flags.java structural overhaul** - all `FLAG_*` string constants removed, replaced with direct boolean accessor methods. 52 new flags, 5 removed (4 graduated into unconditional behaviour, 1 renamed)
-- **Policy validator framework** - new `android.app.admin.validator` package with type-safe validators for enum, integer, string, list, and complex policy values
-- **Policy metadata framework** - 14 domain-organised metadata classes covering advanced security, application management, branding, cross-device, DLP, date/time, device connectivity, device radio, reporting, security, sensors, and system policies
-- **PolicyDefinitionFactory expansion** (+336 lines) - 15+ new factory-built policy definitions wired to enforcement
-- **DevicePolicyPrebuilt removed** - CloudDPC prebuilt no longer present in the factory image extraction, possibly indicating a delivery mechanism change
-- **`deviceTheftImplEnabled`** graduated (removed, now unconditional)
-- **`enableNullableAdminComponent`** renamed to `enableNullableAdminForAffiliationIds`
+- **SettingsGoogle** newly extracted into canon/ (1,576 files) - pipeline extraction addition
+- **Framework enterprise packages unchanged** - DLP (26 files), telemetry (27 files), metadata (25 files), validator (6 files) are identical to Beta 2
+- **New policy namespace class** - `UsbDeviceAccess` added to `android.app.admin.policy`
+- **PolicyDefinitionFactory** - refactored (37 insertions, 45 deletions, net -8 lines), not expanded
+- **DevicePolicyPrebuilt** - not present in either Beta 2 or Beta 3 extractions
+- **New DPM constant** - `RESOURCE_PER_PACKAGE = 3`
