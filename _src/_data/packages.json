@@ -11405,18 +11405,6 @@
       }
     ]
   },
-  "com.android.ext.adservices.api": {
-    "appName": "Android system",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "XREAL",
-        "model": "Android XR Puck",
-        "os": "34"
-      }
-    ]
-  },
   "android": {
     "appName": "Android System",
     "userFacing": false,
@@ -12472,6 +12460,23 @@
         "make": "Google",
         "model": "Pixel 10",
         "os": "36"
+      }
+    ]
+  },
+  "com.android.ext.adservices.api": {
+    "appName": "Android System",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "en-gb",
+        "name": "Android system"
+      }
+    ],
+    "devices": [
+      {
+        "make": "XREAL",
+        "model": "Android XR Puck",
+        "os": "34"
       }
     ]
   },
@@ -59538,6 +59543,30 @@
         "make": "Xiaomi",
         "model": "220333QNY",
         "os": "33"
+      }
+    ]
+  },
+  "com.android.inputdevices.overlay.desktop": {
+    "appName": "com.android.inputdevices.overlay.desktop",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Dell",
+        "model": "XPS Googlebook",
+        "os": "37"
+      }
+    ]
+  },
+  "com.android.inputdevices.overlay.desktop.mica": {
+    "appName": "com.android.inputdevices.overlay.desktop.mica",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Dell",
+        "model": "XPS Googlebook",
+        "os": "37"
       }
     ]
   },
@@ -188612,6 +188641,18 @@
       }
     ]
   },
+  "com.google.android.desktop.lion.updater": {
+    "appName": "Googlebook Labs",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Dell",
+        "model": "XPS Googlebook",
+        "os": "37"
+      }
+    ]
+  },
   "com.google.android.desktop.setupwizard": {
     "appName": "Googlebook setup",
     "userFacing": false,
@@ -229719,6 +229760,18 @@
       }
     ]
   },
+  "com.google.android.apps.smbdocumentsprovider": {
+    "appName": "Network file shares",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Dell",
+        "model": "XPS Googlebook",
+        "os": "37"
+      }
+    ]
+  },
   "com.oppo.nhs": {
     "appName": "Network Health Service",
     "userFacing": false,
@@ -255722,9 +255775,14 @@
     ]
   },
   "com.google.android.apps.photosxr": {
-    "appName": "Photos XR view",
+    "appName": "Photos XR View",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "en-gb",
+        "name": "Photos XR view"
+      }
+    ],
     "devices": [
       {
         "make": "XREAL",
