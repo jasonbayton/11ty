@@ -3259,6 +3259,18 @@
       }
     ]
   },
+  "com.google.android.apps.agentunderstander": {
+    "appName": "Agent Understander",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
+      }
+    ]
+  },
   "com.hotwav.update": {
     "appName": "Aggiornamento firmware",
     "userFacing": false,
@@ -81418,6 +81430,18 @@
         "make": "Google",
         "model": "Pixel 7",
         "os": "33"
+      }
+    ]
+  },
+  "com.google.android.nas": {
+    "appName": "com.google.android.apps.miphone.nas.NasApplication",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
       }
     ]
   },
@@ -173587,18 +173611,6 @@
       }
     ]
   },
-  "com.google.android.apps.agentunderstander": {
-    "appName": "Gemini Understander",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "Google",
-        "model": "Pixel 10 Pro",
-        "os": "37"
-      }
-    ]
-  },
   "com.pri.smart": {
     "appName": "Gene",
     "userFacing": false,
@@ -226724,6 +226736,18 @@
         "make": "HONOR",
         "model": "LLY-LX3",
         "os": "34"
+      }
+    ]
+  },
+  "com.google.android.multipacprocessor": {
+    "appName": "MultiPacProcessor",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
       }
     ]
   },
