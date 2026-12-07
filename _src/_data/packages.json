@@ -421,6 +421,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -5139,6 +5144,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -6905,6 +6915,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -7976,6 +7991,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -8973,6 +8993,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -9900,6 +9925,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -10860,6 +10890,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -11864,6 +11899,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -13712,6 +13752,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -16762,6 +16807,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -17875,6 +17925,11 @@
         "make": "samsung",
         "model": "SM-N986B",
         "os": "33"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -20197,6 +20252,18 @@
         "make": "Lenovo",
         "model": "TB328FU",
         "os": "31"
+      }
+    ]
+  },
+  "com.cisco.appurl": {
+    "appName": "AppUrls",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -25734,6 +25801,18 @@
       }
     ]
   },
+  "com.cisco.barcode.service": {
+    "appName": "Barcode",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.cipherlab.barcodetosetting": {
     "appName": "BarcodeToSetting",
     "userFacing": false,
@@ -26254,6 +26333,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -26988,6 +27072,18 @@
         "make": "Ulefone",
         "model": "Power Armor X11 Pro",
         "os": "31"
+      }
+    ]
+  },
+  "com.cisco.batterylife": {
+    "appName": "Battery Life",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -28318,6 +28414,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -28805,6 +28906,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -30388,6 +30494,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -31285,6 +31396,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -31895,6 +32011,18 @@
       }
     ]
   },
+  "com.android.BluetoothTestMode": {
+    "appName": "BluetoothTestMode",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.miui.misightservice": {
     "appName": "blur",
     "userFacing": false,
@@ -32330,6 +32458,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -33549,6 +33682,18 @@
       }
     ]
   },
+  "com.cisco.buttons": {
+    "appName": "Buttons",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "vendor.qti.hardware.cacert.server": {
     "appName": "CACertApp",
     "userFacing": false,
@@ -33648,6 +33793,11 @@
         "make": "samsung",
         "model": "SM-A528B",
         "os": "33"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -34120,6 +34270,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -34829,6 +34984,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -35877,6 +36037,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -37498,6 +37663,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -38075,6 +38245,18 @@
         "make": "Xiaomi",
         "model": "220333QNY",
         "os": "33"
+      }
+    ]
+  },
+  "com.cisco.callquality": {
+    "appName": "Call Quality Settings",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -39715,6 +39897,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "Dahua",
@@ -43101,6 +43288,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -43823,6 +44015,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -44915,6 +45112,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "Zebra Technologies",
@@ -47222,6 +47424,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -48315,6 +48522,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -49396,6 +49608,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -49543,6 +49760,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -49603,6 +49825,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -49667,6 +49894,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -49727,6 +49959,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -49791,6 +50028,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -49826,6 +50068,18 @@
         "make": "Unihertz",
         "model": "Titan 2",
         "os": "35"
+      }
+    ]
+  },
+  "com.cisco.phone": {
+    "appName": "Cisco Phone",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -51117,6 +51371,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "Xiaomi",
         "model": "23124RA7EO",
         "os": "35"
@@ -52194,6 +52453,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -53014,6 +53278,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -54147,6 +54416,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -56872,6 +57146,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -57797,6 +58076,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -60230,6 +60514,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -62524,6 +62813,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -65788,6 +66082,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -66764,6 +67063,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -69167,6 +69471,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -71450,6 +71759,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -72187,6 +72501,11 @@
         "make": "NUU",
         "model": "N5501L",
         "os": "27"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -77003,6 +77322,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -77878,6 +78202,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -86237,6 +86566,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -91281,6 +91615,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -93775,6 +94114,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -95730,6 +96074,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -96470,6 +96819,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -97685,6 +98039,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
       {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
@@ -111133,6 +111492,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -111675,6 +112039,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -112049,6 +112418,11 @@
         "make": "Xiaomi",
         "model": "M2101K6G",
         "os": "33"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "Zebra Technologies",
@@ -112503,6 +112877,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -112754,6 +113133,11 @@
         "os": "35"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -112917,6 +113301,11 @@
         "os": "35"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -113012,6 +113401,11 @@
         "make": "XREAL",
         "model": "Android XR Puck",
         "os": "34"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -113607,6 +114001,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -113764,6 +114163,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -113914,6 +114318,11 @@
         "make": "XREAL",
         "model": "Android XR Puck",
         "os": "34"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -114250,6 +114659,11 @@
         "make": "XREAL",
         "model": "Android XR Puck",
         "os": "34"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -126169,6 +126583,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -127952,6 +128371,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -130906,6 +131330,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -132163,6 +132592,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -134098,6 +134532,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -136743,6 +137182,18 @@
       }
     ]
   },
+  "com.spectralink.mmi.cucmprovisioning": {
+    "appName": "CUCMProvisioningForMMI",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.bbk.account": {
     "appName": "Cuenta vivo",
     "userFacing": false,
@@ -136830,6 +137281,18 @@
         "make": "Google",
         "model": "Pixel 8",
         "os": "36"
+      }
+    ]
+  },
+  "com.cisco.customsettings": {
+    "appName": "Custom Settings",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -138755,6 +139218,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -141736,6 +142204,18 @@
       }
     ]
   },
+  "com.cisco.devicepolicycontroller": {
+    "appName": "Device Policy Controller",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.tracfone.preload.accountservices": {
     "appName": "Device Pulse",
     "userFacing": true,
@@ -142488,6 +142968,11 @@
         "make": "LENOVO",
         "model": "Lenovo TB-7306F",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "Google",
@@ -144368,6 +144853,18 @@
       }
     ]
   },
+  "com.cisco.diagnostics": {
+    "appName": "Diagnostics",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.google.android.apps.diagnosticstool": {
     "appName": "DiagnosticsTool",
     "userFacing": false,
@@ -145336,6 +145833,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -146937,6 +147439,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -147925,6 +148432,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -148918,6 +149430,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -150281,6 +150798,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -152205,6 +152727,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -154075,6 +154602,18 @@
       }
     ]
   },
+  "com.cisco.emergency": {
+    "appName": "Emergency",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.mediatek.cellbroadcastreceiver": {
     "appName": "Emergency alerts",
     "userFacing": false,
@@ -154432,6 +154971,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -158083,6 +158627,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -162571,6 +163120,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -163763,6 +164317,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -163823,6 +164382,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -163887,6 +164451,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -163949,6 +164518,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -164009,6 +164583,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -167904,6 +168483,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -172896,6 +173480,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -173861,6 +174450,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -174802,6 +175396,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -175646,6 +176245,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -176336,6 +176940,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -177395,6 +178004,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -178432,6 +179046,11 @@
         "make": "ALONG",
         "model": "MP01",
         "os": "34"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -179634,6 +180253,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "Ulefone",
         "model": "Power Armor X11 Pro",
         "os": "31"
@@ -180191,6 +180815,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -181157,6 +181786,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -182027,6 +182661,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -183416,6 +184055,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -184814,6 +185458,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -186346,6 +186995,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "NUU",
         "model": "S6707X",
         "os": "34"
@@ -186919,6 +187573,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -187733,6 +188392,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -189172,6 +189836,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -192871,6 +193540,11 @@
         "os": "27"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HP",
         "model": "HP Googlebook 14",
         "os": "37"
@@ -193655,6 +194329,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -196842,6 +197521,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -197707,6 +198391,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "Xiaomi",
@@ -199579,6 +200268,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB570FU",
         "os": "35"
@@ -199776,6 +200470,18 @@
         "make": "Nothing",
         "model": "A063",
         "os": "35"
+      }
+    ]
+  },
+  "io.github.vvb2060.keyattestation": {
+    "appName": "Key Attestation",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -200218,6 +200924,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -206900,6 +207611,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -208370,6 +209086,18 @@
       }
     ]
   },
+  "com.cisco.logging": {
+    "appName": "Logging",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.google.android.desktop.identity.login": {
     "appName": "Login",
     "userFacing": false,
@@ -209712,6 +210440,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -211575,6 +212308,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -212525,6 +213263,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -215670,6 +216413,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -220029,6 +220777,11 @@
         "os": "35"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "Fairphone",
         "model": "Fairphone 6",
         "os": "35"
@@ -220428,6 +221181,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -225890,6 +226648,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -227187,6 +227950,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "Xiaomi",
@@ -231398,6 +232166,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -233451,6 +234224,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -235723,6 +236501,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -237037,6 +237820,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -237543,6 +238331,18 @@
         "make": "Zebra Technologies",
         "model": "KC50",
         "os": "35"
+      }
+    ]
+  },
+  "com.example.oemscandemo1": {
+    "appName": "OemScanDemoForMMI",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -240909,6 +241709,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -241016,6 +241821,11 @@
         "make": "CipherLab",
         "model": "RK95",
         "os": "28"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -242175,6 +242985,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -243019,6 +243834,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -244022,6 +244842,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -246568,6 +247393,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -250144,6 +250974,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -251204,6 +252039,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -252255,6 +253095,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -253613,6 +254458,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -254425,6 +255275,11 @@
         "make": "ALONG",
         "model": "MP01",
         "os": "34"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -257811,6 +258666,18 @@
       }
     ]
   },
+  "com.cisco.portmanager": {
+    "appName": "Port Manager",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.samsung.android.app.dofviewer": {
     "appName": "Portrait",
     "userFacing": false,
@@ -258334,6 +259201,11 @@
         "make": "XREAL",
         "model": "Android XR Puck",
         "os": "34"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -258953,6 +259825,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -259947,6 +260824,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -261930,6 +262812,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -262529,6 +263416,18 @@
         "make": "HUAWEI",
         "model": "HRY-LX1T",
         "os": "30"
+      }
+    ]
+  },
+  "com.cisco.ptt": {
+    "appName": "PTT",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -263585,6 +264484,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -264543,6 +265447,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-G973U",
         "os": "31"
@@ -264597,6 +265506,11 @@
         "make": "CipherLab",
         "model": "RK95",
         "os": "28"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -266024,6 +266938,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "NUU",
@@ -270196,6 +271115,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -270258,6 +271182,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -270318,6 +271247,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -270427,6 +271361,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -270542,6 +271481,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "motorola",
@@ -285641,6 +286585,11 @@
         "os": "33"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "Zebra Technologies",
         "model": "KC50",
         "os": "33"
@@ -286685,6 +287634,11 @@
         "os": "33"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "Zebra Technologies",
         "model": "KC50",
         "os": "33"
@@ -287352,6 +288306,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -291453,6 +292412,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -292855,6 +293819,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -293945,6 +294914,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -295960,6 +296934,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -297924,6 +298903,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -299485,6 +300469,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "Xiaomi",
         "model": "23124RA7EO",
         "os": "35"
@@ -299960,6 +300949,11 @@
         "make": "XREAL",
         "model": "Android XR Puck",
         "os": "34"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "Xiaomi",
@@ -301806,6 +302800,18 @@
         "make": "TCL",
         "model": "9466X",
         "os": "33"
+      }
+    ]
+  },
+  "com.cisco.smartlauncher": {
+    "appName": "Smart Launcher",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -306748,6 +307754,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "NUU",
         "model": "S6707X",
         "os": "34"
@@ -306905,6 +307916,18 @@
         "make": "LENOVO",
         "model": "Lenovo TB-X6C6NBF",
         "os": "31"
+      }
+    ]
+  },
+  "com.cisco.soundstage": {
+    "appName": "Sound Stage",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -307696,6 +308719,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "HMD Global",
         "model": "Nokia 8.3 5G",
         "os": "29"
@@ -308368,6 +309396,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -309150,6 +310183,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "HMD Global",
@@ -310227,6 +311265,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -316154,6 +317197,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -317142,6 +318190,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -318151,6 +319204,18 @@
         "make": "ALCommon",
         "model": "ALCommon",
         "os": "35"
+      }
+    ]
+  },
+  "com.cisco.sysupdater": {
+    "appName": "System Updater",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -321312,6 +322377,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -322258,6 +323328,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -323708,6 +324783,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "motorola",
@@ -330025,6 +331105,11 @@
         "os": "34"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "LENOVO",
         "model": "TB352FU",
         "os": "35"
@@ -330128,6 +331213,18 @@
         "make": "motorola",
         "model": "ThinkPhone by motorola",
         "os": "35"
+      }
+    ]
+  },
+  "com.cisco.ucmclient": {
+    "appName": "UcmClient",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       }
     ]
   },
@@ -331618,6 +332715,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "samsung",
@@ -333413,6 +334515,11 @@
         "make": "motorola",
         "model": "moto g34 5G",
         "os": "34"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -337064,6 +338171,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -338144,6 +339256,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "Zebra Technologies",
@@ -341378,6 +342495,18 @@
       }
     ]
   },
+  "com.cisco.webapi": {
+    "appName": "Web API",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.android.webapp.service": {
     "appName": "Web app service",
     "userFacing": false,
@@ -341808,6 +342937,18 @@
       }
     ]
   },
+  "com.cisco.wx2.android": {
+    "appName": "Webex",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      }
+    ]
+  },
   "com.transsion.iotservice": {
     "appName": "WelinkService",
     "userFacing": false,
@@ -341891,6 +343032,11 @@
         "make": "XREAL",
         "model": "Android XR Puck",
         "os": "34"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
@@ -345803,6 +346949,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -348194,6 +349345,11 @@
         "os": "30"
       },
       {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
+      },
+      {
         "make": "samsung",
         "model": "SM-X200",
         "os": "34"
@@ -348963,6 +350119,11 @@
         "make": "revoview",
         "model": "S6518",
         "os": "30"
+      },
+      {
+        "make": "Cisco",
+        "model": "CP-840",
+        "os": "29"
       },
       {
         "make": "LENOVO",
