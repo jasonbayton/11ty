@@ -57,6 +57,10 @@ If every row shares the same id, the reconciler must disambiguate them. Prefer s
 
 The same applies to a custom app icon.
 
+## A new source doesn't appear after a rebuild
+
+If your EMM has ever sent the app a configuration, a rebuild doesn't add new sources to it. [Send the new source from your EMM](/projects/contacts-app-generator/support/supported-configurations/#rebuild-an-app-your-emm-already-configures) once devices have the updated app.
+
 ## config_json is rejected
 
 `config_json` has to be a complete configuration. Before 1.9.0, the `contacts_config.json` supplied with a build left out settings that were turned off, so the app rejected the file if you pushed it back unchanged. Check that yours has all of these, and add any that are missing:

@@ -60,7 +60,7 @@ Each source is one contact file. CAG supports:
 | Format | Contact file format | `vcf`, `csv`, or `json` |
 | URL | Runtime source URL | HTTPS unless HTTP was enabled at build time |
 | Source enabled | Whether the source participates in sync | Default true |
-| Source accent | Optional per-source tint | Inherits global accent when empty |
+| Source accent | Optional per-source tint | Inherits global accent when empty. A [built-in file picked by name](#use-a-builtin-file-from-your-emm) keeps its accent from the build |
 | CSV mapping | JSON object mapping CAG fields to CSV headers | Optional |
 
 ### What each contact needs
@@ -131,7 +131,22 @@ Generated apps read baked defaults first, then Android managed configuration. If
 
 Plain HTTP still requires a build that allowed cleartext traffic. Pushing `network_allow_http=true` later cannot enable HTTP on a build generated with cleartext disabled.
 
-The `sources` bundle array replaces the generated source list. An empty array removes every contact the app has added, so leave `sources` out if you want to keep the generated list. Source entries support `name`, `type`, `url`, `content`, `enabled`, `asset`, `format`, `builtin`, `accent_hex`, and `csv_mapping`. It replaces the whole list, so a file built into the app needs an entry of its own to stay: set `type` to `embedded`, `format` to the file's format, and `asset` to the path shown in `contacts_config.json`.
+The `sources` bundle array replaces the generated source list. An empty array removes every contact the app has added, so leave `sources` out if you want to keep the generated list. Source entries support `name`, `type`, `url`, `content`, `enabled`, `asset`, `format`, `accent_hex`, and `csv_mapping`. It replaces the whole list, so a file built into the app needs an entry of its own to stay.
+
+### Use a built-in file from your EMM
+
+Add a source, set its type to **Built into app** (`embedded`), and give it the same name the source had when you built the app. From 1.10.0 that's all it needs. The app finds the file and its format, and uses the CSV column mapping and source accent from the build unless you send your own. The name has to match exactly, including capitals. If it doesn't match a built-in file, the app rejects the configuration and tells the EMM with `source_asset_missing`.
+
+To use a different name, or for apps built before 1.10.0, also set `asset` to the path shown in `contacts_config.json` and `format` to `vcf`, `csv` or `json`.
+
+### Rebuild an app your EMM already configures
+
+Once your EMM has sent the app any configuration, even just the accent colour, a source you add in a rebuild won't appear on its own. What to do depends on what your EMM sends:
+
+- **It sends a source list.** Add the new source to that list. A built-in file only needs its name. Files the list already picks by name follow the rebuild, even if you've swapped the file for one with a different filename or format.
+- **It sends other settings, but no source list.** The app keeps its own copy of the list it was using, so it won't pick up new or changed sources. Send the full source list from your EMM to replace it. If you're only updating the contents of a built-in file, upload it with the same filename and format as before and you don't need to send anything.
+
+Devices that haven't updated yet don't have a new built-in file, so they'll reject a configuration that names it and carry on with the one they have until they update.
 
 ### Send contacts from your EMM
 
