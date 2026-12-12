@@ -21,11 +21,18 @@ CONTACTS APP GENERATOR runs in the browser. There is nothing to install locally 
 
 </div>
 
+<div class="callout callout-orange">
+<div class="callout-heading">Contact file requirements changed in 1.8.0</div>
+
+This page describes version 1.8.0 and later, which reads VCF, CSV and JSON files against the standard for each. Files that work with an earlier version still work today, but that compatibility will be dropped in a future update. Please check your files against the [requirements for each format](/projects/contacts-app-generator/support/supported-configurations/#requirements-for-each-format) before then.
+
+</div>
+
 ## Prepare
 
 Before you build, have the following to hand:
 
-- A **contact source** in VCF, CSV, or JSON format. It can be embedded into the APK or fetched from an HTTPS URL at runtime. Built-in files are validated before build and can be up to 32 MiB.
+- A **contact source** in VCF, CSV, or JSON format. It can be embedded into the APK or fetched from an HTTPS URL at runtime. Built-in files are validated before build and can be up to 32 MiB. [Sample files](/projects/contacts-app-generator/support/supported-configurations/#requirements-for-each-format) are available for CSV and JSON.
 - A **contacts account name**, such as `Company Contacts`. Managed contacts are written under this app-owned Android account and kept separate from personal contacts.
 - A short **app name**, optional **app icon**, **theme colour**, and **accent colour**.
 - A deployment policy that grants the generated app contacts permission where your EMM supports runtime permission grants.

@@ -21,6 +21,13 @@ The generated app writes contacts under an app-owned Android account using Andro
 
 </div>
 
+<div class="callout callout-orange">
+<div class="callout-heading">Contact file requirements changed in 1.8.0</div>
+
+This page describes version 1.8.0 and later, which reads VCF, CSV and JSON files against the standard for each. Files that work with an earlier version still work today, but that compatibility will be dropped in a future update. Please check your files against the [requirements for each format](#requirements-for-each-format) before then.
+
+</div>
+
 ## Identity and appearance
 
 | Field | Description | Values / default |
@@ -44,6 +51,7 @@ Each source is one contact file. CAG supports:
 
 - Built-in VCF, CSV, or JSON files embedded into the APK.
 - URL-backed VCF, CSV, or JSON sources fetched at runtime.
+- From 1.9.0, [JSON sent by your EMM](#send-contacts-from-your-emm) in managed configuration.
 
 | Field | Description | Notes |
 |-------|-------------|-------|
@@ -55,10 +63,36 @@ Each source is one contact file. CAG supports:
 | Source accent | Optional per-source tint | Inherits global accent when empty |
 | CSV mapping | JSON object mapping CAG fields to CSV headers | Optional |
 
-Common CSV field names are detected automatically. Use CSV mapping only when headers are non-obvious, for example:
+### What each contact needs
+
+Each contact needs at least one of: a name, nickname, organisation, phone number or email address. It is listed under the first of those it has, in that order, whichever format you use. A contact with none of them is skipped, and the check that runs when you attach a built-in file tells you how many.
+
+### Requirements for each format
+
+| Format | Standard | What your file needs |
+|--------|----------|----------------------|
+| VCF | vCard [3.0](https://www.rfc-editor.org/rfc/rfc2426.html) or [4.0](https://www.rfc-editor.org/rfc/rfc6350.html) | `BEGIN:VCARD`, `VERSION`, `FN` and `END:VCARD` for every contact. vCard 3.0 also needs `N` |
+| CSV | [RFC 4180](https://www.rfc-editor.org/rfc/rfc4180.html) | A header row, then one contact per row, with commas between columns. Put double quotes around any value containing a comma, a double quote or a line break. Save it as UTF-8 |
+| JSON | [JSContact](https://www.rfc-editor.org/rfc/rfc9553.html), or CAG's own format | For JSContact, `@type`, `version` and `uid` for every contact. For CAG's own format, follow the JSON sample below |
+
+Give every contact a stable, unique ID as well: `UID` in a vCard, an `id` column in a CSV, `id` in CAG's JSON format or `uid` in JSContact.
+
+CAG is more forgiving than this today. A vCard with no `FN` is still read, for example, if it has something else to be listed under. That will change in a future update.
+
+JSON has one exception, and it's staying. JSContact allows a contact with no name at all, but Android needs something to show in the list, so every contact still has to meet [the rule above](#what-each-contact-needs).
+
+Download a starter file, edit it, and use it as your source:
+
+- [CSV sample](https://gen.bayton.org/contacts/samples/contacts-sample.csv)
+- [JSON sample](https://gen.bayton.org/contacts/samples/contacts-sample.json)
+- [JSContact sample](https://gen.bayton.org/contacts/samples/contacts-sample-jscontact.json)
+
+### CSV columns
+
+Common CSV headings are detected automatically, including `First Name`, `E-mail Address`, `Mobile Phone` and the numbered phone and email columns used by Google Contacts. Use a CSV mapping only for unusual headings, for example:
 
 ```json
-{"given_name":"First Name","family_name":"Surname"}
+{"display_name":"Contact","phone_mobile":"Handset"}
 ```
 
 Built-in files are validated before build and are embedded under `assets/contacts/`. The exported `contacts_config.json` stores their asset path and metadata, not the binary file, so built-in files must be re-attached when rebuilding from an imported config.
@@ -71,17 +105,17 @@ Built-in files are validated before build and are embedded under `assets/contact
 | Sync interval | Background refresh cadence | Minimum 15 minutes; default 60 |
 | Sync on config change | Best-effort sync after EMM config changes | Default true |
 | Sync on network available | Best-effort catch-up sync when connectivity returns | Default true |
-| Wi-Fi only | Require unmetered network for sync | Default false |
+| Wi-Fi only | Wait for an unmetered network before downloading in the background | Default false |
 | Remove missing contacts | Remove contacts no longer present in source | Default true |
 | Fetch timeout | URL fetch timeout | Default 30 seconds |
 | Allow plain HTTP | Permit `http://` sources | Default false; build-time network-security setting |
 | Verbose logging | Extra sync logging | Default false |
 
-The generated app syncs with Android WorkManager and also re-checks config on resume. If a managed-config override is malformed, the app falls back to the baked generated config rather than clearing the managed directory.
+The generated app syncs with Android WorkManager and also re-checks config on resume. If a managed-config override is malformed, the app keeps the last valid configuration it received and reports the problem to the EMM.
 
 ## Managed configuration
 
-Generated apps read baked defaults first, then Android managed configuration. If `config_json` is non-empty, it is parsed as the full override. Otherwise, structured keys are applied over the baked config. The main keys are:
+Generated apps read baked defaults first, then Android managed configuration. If `config_json` is set, it is the full override. A blank one is rejected, so leave the setting out altogether if you aren't using it. Without it, structured keys are applied over the baked config. From 1.9.1 the settings start with the values you built the app with. The main keys are:
 
 | Key | Description |
 |-----|-------------|
@@ -97,9 +131,38 @@ Generated apps read baked defaults first, then Android managed configuration. If
 
 Plain HTTP still requires a build that allowed cleartext traffic. Pushing `network_allow_http=true` later cannot enable HTTP on a build generated with cleartext disabled.
 
-The `sources` bundle array replaces the generated source list when non-empty. Source entries support `name`, `type`, `url`, `enabled`, `asset`, `format`, `builtin`, `accent_hex`, and `csv_mapping`.
+The `sources` bundle array replaces the generated source list. An empty array removes every contact the app has added, so leave `sources` out if you want to keep the generated list. Source entries support `name`, `type`, `url`, `content`, `enabled`, `asset`, `format`, `builtin`, `accent_hex`, and `csv_mapping`. It replaces the whole list, so a file built into the app needs an entry of its own to stay: set `type` to `embedded`, `format` to the file's format, and `asset` to the path shown in `contacts_config.json`.
 
-`config_json` uses the exported `contacts_config.json` shape, including `branding.accent_hex`, per-source `accent_hex`, and the nested `sync`, `contacts`, `network`, and `branding` objects.
+### Send contacts from your EMM
+
+From 1.9.0, a source can carry its contacts in managed configuration, with no file to host and nothing to download. Add a source, set its type to **Inline JSON** (`inline`), and paste a JSON array of contacts into `content`:
+
+```json
+[
+  {
+    "id": "reception",
+    "display_name": "Reception",
+    "phone_work": "+44 20 7946 0000"
+  },
+  {
+    "id": "it-helpdesk",
+    "display_name": "IT Helpdesk",
+    "phone_work": "+44 20 7946 0001",
+    "email_work": "helpdesk@example.com"
+  }
+]
+```
+
+Contacts can be in CAG's own format, as above, or JSContact cards. Both [JSON samples](#requirements-for-each-format) can be pasted in as they are.
+
+- Give each contact an `id` (`uid` in JSContact), so that a later change updates the contact already on the device.
+- An empty array, `[]`, empties the source. Its contacts are then removed, unless **Remove missing contacts** is off.
+- If the JSON is missing, invalid, or has no usable contact in it, the app rejects the whole configuration, keeps the last valid one, and tells the EMM which setting was at fault.
+- The Android Management API limits a managed configuration string to [65,535 characters](https://googleapis.dev/dotnet/Google.Apis.AndroidManagement.v1/latest/api/Google.Apis.AndroidManagement.v1.Data.ApplicationPolicy.html), and your EMM may have a lower limit. Use a URL source for a larger directory.
+
+Inline contacts don't wait for a network, or for Wi-Fi when **Wi-Fi only** is on. If the app is running when the configuration arrives, they're applied straight away. Android doesn't tell a closed app about a change, so in that case it's picked up at the next background sync or when the app is opened.
+
+`config_json` uses the exported `contacts_config.json` shape, including `branding.accent_hex`, per-source `accent_hex`, and the nested `sync`, `contacts`, `network`, and `branding` objects. Remove the `update_code` line before you paste it into your EMM. Files from builds before 1.9.0 can be [rejected as incomplete](/projects/contacts-app-generator/support/troubleshooting/#config_json-is-rejected).
 
 ## Generated app behaviour
 

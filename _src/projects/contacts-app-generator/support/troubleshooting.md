@@ -14,6 +14,13 @@ eleventyNavigation:
     title: Troubleshooting
 ---
 
+<div class="callout callout-orange">
+<div class="callout-heading">Contact file requirements changed in 1.8.0</div>
+
+This page describes version 1.8.0 and later, which reads VCF, CSV and JSON files against the standard for each. Files that work with an earlier version still work today, but that compatibility will be dropped in a future update. Please check your files against the [requirements for each format](/projects/contacts-app-generator/support/supported-configurations/#requirements-for-each-format) before then.
+
+</div>
+
 ## Contacts do not appear
 
 Check the generated app has contacts permission. On managed devices, grant this through policy where your EMM supports runtime-permission control.
@@ -34,13 +41,13 @@ If a server returns `304 Not Modified`, CAG treats the source as unchanged and k
 
 ## CSV imports do not map correctly
 
-CAG auto-detects common CSV headers. If your source uses custom column names, add a CSV mapping JSON object using CAG's canonical field names, for example:
+CAG detects common CSV headings, with or without spaces and punctuation. If your source uses custom column names, add a CSV mapping JSON object using CAG's canonical field names, for example:
 
 ```json
-{"given_name":"First Name","family_name":"Surname","phone_mobile":"Mobile"}
+{"display_name":"Contact","phone_mobile":"Handset"}
 ```
 
-At minimum, contacts need a display name or enough structured name data to produce one.
+Each contact needs at least one of: a name, nickname, organisation, phone number or email address. A row with none of them is skipped. Apps built before 1.8.0 also skipped rows without a display name, so rebuild the app if some contacts are missing.
 
 If every row shares the same id, the reconciler must disambiguate them. Prefer stable unique ids in the source when possible.
 
@@ -49,6 +56,17 @@ If every row shares the same id, the reconciler must disambiguate them. Prefer s
 `contacts_config.json` stores configuration, not uploaded file binaries. When rebuilding from an imported config, re-attach built-in VCF, CSV, or JSON files before submitting.
 
 The same applies to a custom app icon.
+
+## config_json is rejected
+
+`config_json` has to be a complete configuration. Before 1.9.0, the `contacts_config.json` supplied with a build left out settings that were turned off, so the app rejected the file if you pushed it back unchanged. Check that yours has all of these, and add any that are missing:
+
+- `wifi_only` in `sync`
+- `allow_http` in `network`
+- `verbose` in `logging`
+- `app_name` in `branding`
+
+The first three are `true` or `false`. Files supplied with builds from 1.9.0 are complete. Remove the `update_code` line from any of them before pushing it.
 
 ## Managed config does not change HTTP behaviour
 
