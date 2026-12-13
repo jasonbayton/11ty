@@ -41,7 +41,7 @@ This page describes version 1.8.0 and later, which reads VCF, CSV and JSON files
 | Avatar style | Contact avatar rendering | `monogram`, `photo`, or `icon`; default `monogram` |
 | Theme mode | Initial app theme | `light`, `dark`, or `auto`; default `auto` |
 
-Photo avatars render from inline photo data in VCF sources. Photo URLs are not fetched.
+Photo avatars come from images embedded in VCF or JSContact sources. The app doesn't download photo URLs, and CSV files and CAG's own JSON format can't hold an image.
 
 List layout, grouping, avatar style, and theme mode follow a three-layer display preference model: an EMM-pushed `branding_*` value locks the option, otherwise the user's in-app choice wins, otherwise the baked build default is used. Accent colour is EMM-configurable with the flat `branding_accent` key, and can also be changed through full `config_json`.
 
@@ -115,7 +115,7 @@ The generated app syncs with Android WorkManager and also re-checks config on re
 
 ## Managed configuration
 
-Generated apps read baked defaults first, then Android managed configuration. If `config_json` is set, it is the full override. A blank one is rejected, so leave the setting out altogether if you aren't using it. Without it, structured keys are applied over the baked config. From 1.9.1 the settings start with the values you built the app with. The main keys are:
+Generated apps read baked defaults first, then Android managed configuration. If `config_json` is set, it is the full override. A blank one is rejected, so leave the setting out altogether if you aren't using it. Without it, structured keys are applied over the last configuration the app accepted, or the one it was built with if your EMM has never sent one. From 1.9.1 the settings start with the values you built the app with. The main keys are:
 
 | Key | Description |
 |-----|-------------|
@@ -172,10 +172,10 @@ Contacts can be in CAG's own format, as above, or JSContact cards. Both [JSON sa
 
 - Give each contact an `id` (`uid` in JSContact), so that a later change updates the contact already on the device.
 - An empty array, `[]`, empties the source. Its contacts are then removed, unless **Remove missing contacts** is off.
-- If the JSON is missing, invalid, or has no usable contact in it, the app rejects the whole configuration, keeps the last valid one, and tells the EMM which setting was at fault.
+- If the JSON is missing, invalid, followed by anything else, or has no usable contact in it, the app rejects the whole configuration, keeps the last valid one, and tells the EMM which setting was at fault.
 - The Android Management API limits a managed configuration string to [65,535 characters](https://googleapis.dev/dotnet/Google.Apis.AndroidManagement.v1/latest/api/Google.Apis.AndroidManagement.v1.Data.ApplicationPolicy.html), and your EMM may have a lower limit. Use a URL source for a larger directory.
 
-Inline contacts don't wait for a network, or for Wi-Fi when **Wi-Fi only** is on. If the app is running when the configuration arrives, they're applied straight away. Android doesn't tell a closed app about a change, so in that case it's picked up at the next background sync or when the app is opened.
+Inline contacts don't wait for a network, or for Wi-Fi when **Wi-Fi only** is on. If the app is running when the configuration arrives, they're applied straight away. Android doesn't tell a closed app about a change, so in that case it's picked up at the next background sync or when the app is opened. If the app only had URL sources before, that sync still follows the old settings. With **Wi-Fi only** on, it waits for an unmetered network.
 
 `config_json` uses the exported `contacts_config.json` shape, including `branding.accent_hex`, per-source `accent_hex`, and the nested `sync`, `contacts`, `network`, and `branding` objects. Remove the `update_code` line before you paste it into your EMM. Files from builds before 1.9.0 can be [rejected as incomplete](/projects/contacts-app-generator/support/troubleshooting/#config_json-is-rejected).
 

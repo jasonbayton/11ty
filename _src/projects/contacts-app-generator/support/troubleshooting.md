@@ -92,4 +92,11 @@ adb logcat -s ManagedContactsSync
 
 Verbose logging is noisy; disable it after diagnosis.
 
-The Status screen is the first place to check. It shows overall health, source state, last attempt, last success, and managed contact count. Compatible EMMs can also receive keyed app-state status without contact payloads.
+The Status screen is the first place to check. It shows overall health, the result for each source, when the app last tried to sync, when it last succeeded, and how many contacts it manages.
+
+From 1.10.1, **Last successful** only moves when every enabled source syncs. If it looks old, check the list of sources for one that says:
+
+- **Failed** - the app couldn't fetch or read it. Any contacts it already had stay on the device, and for a URL source you can see when they were last fetched.
+- **Pending** - the app has no successful fetch on record for this URL. You'll see it for a new or changed source, and after updating from an earlier version. With **Wi-Fi only** on, background syncs wait for an unmetered network.
+
+Compatible EMMs can also receive keyed app-state status without contact payloads.
