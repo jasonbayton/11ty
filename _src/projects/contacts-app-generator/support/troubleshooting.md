@@ -72,6 +72,8 @@ If your EMM has ever sent the app a configuration, a rebuild doesn't add new sou
 
 The first three are `true` or `false`. Files supplied with builds from 1.9.0 are complete. Remove the `update_code` line from any of them before pushing it.
 
+From 1.10.2, if you've written contacts directly in `config_json`, the whole of it has to be valid JSON. A comment, a missing quote or a semicolon where a comma should be is enough for the app to reject it, report `config_json_invalid` to your EMM, and carry on with the configuration it has. Run it through a JSON validator before you push it.
+
 ## Managed config does not change HTTP behaviour
 
 `network_allow_http` is visible in managed configuration, but it can only work if the original build enabled cleartext support. If a build was created with HTTP disabled, rebuild with **Allow plain HTTP** enabled.

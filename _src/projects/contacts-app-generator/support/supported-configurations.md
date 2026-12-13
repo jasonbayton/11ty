@@ -177,7 +177,7 @@ Contacts can be in CAG's own format, as above, or JSContact cards. Both [JSON sa
 
 Inline contacts don't wait for a network, or for Wi-Fi when **Wi-Fi only** is on. If the app is running when the configuration arrives, they're applied straight away. Android doesn't tell a closed app about a change, so in that case it's picked up at the next background sync or when the app is opened. If the app only had URL sources before, that sync still follows the old settings. With **Wi-Fi only** on, it waits for an unmetered network.
 
-`config_json` uses the exported `contacts_config.json` shape, including `branding.accent_hex`, per-source `accent_hex`, and the nested `sync`, `contacts`, `network`, and `branding` objects. Remove the `update_code` line before you paste it into your EMM. Files from builds before 1.9.0 can be [rejected as incomplete](/projects/contacts-app-generator/support/troubleshooting/#config_json-is-rejected).
+`config_json` uses the exported `contacts_config.json` shape, including `branding.accent_hex`, per-source `accent_hex`, and the nested `sync`, `contacts`, `network`, and `branding` objects. An inline source's `content` can be a string, as it is in the source list, or the JSON itself. If it's the JSON itself, the whole of `config_json` has to be valid JSON from 1.10.2, or the app rejects it. Remove the `update_code` line before you paste it into your EMM. Files from builds before 1.9.0 can be [rejected as incomplete](/projects/contacts-app-generator/support/troubleshooting/#config_json-is-rejected).
 
 ## Generated app behaviour
 
