@@ -73,6 +73,23 @@ In addition, MANAGED INFO HUB builds in deep, config-driven MDM companion integr
 
 <div class="project-image">
 
+{% include "../_includes/_assets/img/bayton_logos/managed_dns_hero.svg" %}
+
+</div>
+<div class="project-description">
+
+## MANAGED DNS
+
+MANAGED DNS provides DNS filtering for fully managed Android estates, with allowlist and blocklist policies configured through your EMM. Devices use encrypted Android Private DNS, while the companion app checks filtering status and reports details for IT.
+
+<a class="button" href="managed-dns">Check it out</a>
+
+</div>
+
+<!--  -->
+
+<div class="project-image">
+
 {% include "../_includes/_assets/img/bayton_logos/managed_archiver_hero.svg" %}
 
 </div>

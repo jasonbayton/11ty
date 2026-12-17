@@ -14,7 +14,9 @@
         <content id="page">
             <section id="page_content">     
                 <div class="page-title-image">
-                    {% if page.url.includes("managed-settings") %}
+                    {% if page.url.includes("managed-dns") %}
+                    {% include "./_assets/img/bayton_logos/managed_dns_hero.svg" %}
+                    {% elif page.url.includes("managed-settings") %}
                     {% include "./_assets/img/bayton_logos/managed_settings_hero.svg" %}
                     {% elif page.url.includes("beam") %}
                     {% include "./_assets/img/bayton_logos/beam_hero.svg" %}
