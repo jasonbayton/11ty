@@ -82,7 +82,7 @@ In addition, MANAGED INFO HUB builds in deep, config-driven MDM companion integr
 
 MANAGED DNS provides DNS filtering for fully managed Android estates, with allowlist and blocklist policies configured through your EMM. Devices use encrypted Android Private DNS, while the companion app checks filtering status and reports details for IT.
 
-<a class="button" href="managed-dns">Check it out</a>
+<a class="button" href="/projects/splash/managed-dns/">Check it out</a>
 
 </div>
 
