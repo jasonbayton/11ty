@@ -62,6 +62,6 @@ The companion app is available on Google Play. In your EMM's managed Google Play
 
 ## Help & support
 
-The [support pages](/projects/managed-dns/support/) cover sign-up, deployment, configuration and checking device status. The [release notes](/projects/managed-dns/release-notes/) describe changes to the Android app.
+The [support pages](/projects/managed-dns/support/) cover sign-up, deployment, configuration and checking device status. The [release notes](/projects/managed-dns/release-notes/) cover the Android app and the service.
 
 If you need help planning a deployment or investigating a device, [get in touch](/contact/). Include your EMM, Android version and the information shown under **Details for IT**. Please leave the enrolment key and management code out of the request.

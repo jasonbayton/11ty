@@ -43,17 +43,33 @@ If you need help, [get in touch](/contact/) with your EMM, Android version and t
 
 ## Release notes
 
+### Android app
+
 <div class="support-list">
   <ul>
   {% set releaseNotes = collections['mdns-release-notes'] | sort(attribute='data.versionCode') | reverse %}
   {% for post in releaseNotes %}
-  {% if loop.index <= 10 %}
+  {% if loop.index <= 3 %}
   <li><a href="{{ post.url | url }}">{{ post.data.eleventyNavigation.title }}</a> - {{ post.data.published | dateFull }}</li>
   {% endif %}
   {% endfor %}
   </ul>
 
-  <p><a href="/projects/managed-dns/release-notes/">View all MANAGED DNS release notes</a></p>
+  <p><a href="/projects/managed-dns/release-notes/app/">View all Android app release notes</a></p>
+</div>
+
+### Service
+
+<div class="support-list">
+  <ul>
+  {% set serviceNotes = collections['mdns-service-release-notes'] | sort(attribute='data.releaseOrder') | reverse %}
+  {% for post in serviceNotes %}
+  {% if loop.index <= 3 %}
+  <li><a href="{{ post.url | url }}">{{ post.data.eleventyNavigation.title }}</a> - server released {{ post.data.published | dateFull }}</li>
+  {% endif %}
+  {% endfor %}
+  </ul>
+  <p><a href="/projects/managed-dns/release-notes/service/">View all service release notes</a></p>
 </div>
 
 </div>
