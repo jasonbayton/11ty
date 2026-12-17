@@ -32,7 +32,7 @@ Your organisation signs up for a tenant and receives an enrolment key. You suppl
 
 The service selects the effective policy for each profile using its consensus settings. Android Private DNS then sends system DNS lookups to that profile's resolver hostname, where filtering takes place. The app checks the resolver and reports what it observes.
 
-Day-to-day filtering policy stays in your EMM. The [Dashboard](https://signup.dns.bayton.net/dashboard) handles tenant administration, including viewing devices and profiles, revoking or blocking devices, and rotating credentials.
+Day-to-day filtering policy stays in your EMM. The [Dashboard](https://app.dns.mobile.management/dashboard) handles tenant administration, including viewing devices and profiles, revoking or blocking devices, and rotating credentials.
 
 ## Requirements and scope
 
@@ -54,7 +54,7 @@ Strict Private DNS can leave a device without working DNS if it cannot reach the
 
 ## Get started
 
-[Create your organisation's tenant](https://signup.dns.bayton.net/signup/), then follow the [getting-started guide](/projects/managed-dns/support/getting-started/) to configure the app and Private DNS through your EMM.
+[Create your organisation's tenant](https://app.dns.mobile.management/signup/), then follow the [getting-started guide](/projects/managed-dns/support/getting-started/) to configure the app and Private DNS through your EMM.
 
 The companion app is available on Google Play. In your EMM's managed Google Play catalogue, search for **BAYTON MANAGED DNS** or the package name `org.bayton.manageddns`.
 

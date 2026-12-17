@@ -34,12 +34,12 @@ Specified-host Private DNS requires fully managed devices running Android 10 or 
 
 ## Signing up
 
-Open the [sign-up form](<https://signup.dns.bayton.net/signup/>) and enter your name, organisation, work email, approximate device count and intended use. Include enough detail to explain the deployment you're planning.
+Open the [sign-up form](<https://app.dns.mobile.management/signup/>) and enter your name, organisation, work email, approximate device count and intended use. Include enough detail to explain the deployment you're planning.
 
 You'll receive a six-digit verification code by email, valid for about 15 minutes. Enter it to create your tenant. If it doesn't arrive, check spam or request another code after the roughly one-minute wait. The result page shows:
 
 - **Tenant ID** - the ten-character identifier for your organisation.
-- **Private DNS hostname** - the address your devices use, in the form `<profile>-<tenant>.<zone>`. You pick the profile name; the tenant and zone are fixed and shown to you here.
+- **Private DNS hostname** - the address your devices use, in the form `<profile>-<tenant>.dns.mobile.management`. You pick the profile name; the tenant and zone are fixed and shown to you here.
 - **Enrolment key** - the secret the app uses to enrol devices, in the form `dg1_<tenant>_<secret>`. It goes into managed configuration.
 - **Management code** - used to administer the tenant through the Dashboard. Keep it out of device configuration.
 
@@ -70,7 +70,7 @@ In AMAPI, the minimum [application policy](<https://developers.google.com/androi
       "installType": "FORCE_INSTALLED",
       "managedConfiguration": {
         "enrolment_key": "YOUR_ENROLMENT_KEY",
-        "dns_hostname": "kiosks-k3mxq2xv7a.dns.example.net"
+        "dns_hostname": "kiosks-k3mxq2xv7a.dns.mobile.management"
       }
     }
   ]
@@ -108,7 +108,7 @@ Once the app has its configuration and has enrolled, point Private DNS at your h
   "deviceConnectivityManagement": {
     "privateDnsSettings": {
       "privateDnsMode": "PRIVATE_DNS_SPECIFIED_HOST",
-      "privateDnsHost": "kiosks-k3mxq2xv7a.dns.example.net"
+      "privateDnsHost": "kiosks-k3mxq2xv7a.dns.mobile.management"
     }
   }
 }
@@ -181,7 +181,7 @@ Test the apps you intend to deploy before deciding whether DNS filtering meets y
 
 ## Managing the tenant afterwards
 
-Use managed configuration in your EMM for device filtering policy. Use the [Dashboard](<https://signup.dns.bayton.net/dashboard>) to view devices and profiles, revoke or block devices, rotate credentials, change tenant-wide policy settings or delete the tenant. Sign in with your **tenant ID and management code**, then enter the six-digit login code sent to your sign-up email address.
+Use managed configuration in your EMM for device filtering policy. Use the [Dashboard](<https://app.dns.mobile.management/dashboard>) to view devices and profiles, revoke or block devices, rotate credentials, change tenant-wide policy settings or delete the tenant. Sign in with your **tenant ID and management code**, then enter the six-digit login code sent to your sign-up email address.
 
 If you lose the management code, [get in touch](<https://bayton.org/contact/>) about recovery. I'll need to verify your authority to administer the tenant before resetting it.
 
