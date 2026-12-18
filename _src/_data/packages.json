@@ -736,6 +736,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "SMT_HK",
         "model": "OV2219",
         "os": "32"
@@ -1399,11 +1404,20 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "帳號中心"
+      },
+      {
         "locale": "es-mx",
         "name": "Centro de cuentas"
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -1421,11 +1435,20 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "帳號服務"
+      },
+      {
         "locale": "es-mx",
         "name": "Servicio de cuenta"
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -3569,6 +3592,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "AI 服務引擎"
+      },
+      {
         "locale": "de-de",
         "name": "AI-Dienst-Engine"
       },
@@ -3578,6 +3605,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -3837,6 +3869,59 @@
       {
         "make": "samsung",
         "model": "SM-S931B",
+        "os": "35"
+      }
+    ]
+  },
+  "com.oplus.aiwriter": {
+    "appName": "AI 寫作",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "KI-Autor"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
+      }
+    ]
+  },
+  "com.coloros.accessibilityassistant": {
+    "appName": "AI 語音摘記",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "KI-VoiceScribe"
+      },
+      {
+        "locale": "es-mx",
+        "name": "Transcripción con IA"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "CPH2637",
         "os": "35"
       }
     ]
@@ -4527,6 +4612,10 @@
         "name": "Aod"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "螢幕關閉顯示"
+      },
+      {
         "locale": "es-mx",
         "name": "Pantalla siempre encendida"
       }
@@ -4536,6 +4625,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -4918,6 +5012,10 @@
       {
         "locale": "fr-fr",
         "name": "Outils d'accessibilité Android"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "Android 無障礙套件"
       },
       {
         "locale": "ja-jp",
@@ -5387,6 +5485,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "SMT_HK",
@@ -6069,6 +6172,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -7258,6 +7366,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -8611,6 +8724,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -10292,6 +10410,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -11578,6 +11701,10 @@
         "name": "Android စနစ်"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "Android 系統"
+      },
+      {
         "locale": "pt-br",
         "name": "Sistema Android"
       },
@@ -12281,6 +12408,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -12536,6 +12668,10 @@
         "name": "Android system"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "廣告私隱權"
+      },
+      {
         "locale": "en-au",
         "name": "Ad privacy"
       }
@@ -12565,6 +12701,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -14139,6 +14280,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -15219,6 +15365,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "SMT_HK",
         "model": "OV2219",
         "os": "32"
@@ -16015,6 +16166,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -16071,6 +16227,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -16106,6 +16267,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -18171,6 +18337,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -18570,6 +18741,10 @@
         "name": "Clonage d'applis"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "應用程式分身"
+      },
+      {
         "locale": "es-mx",
         "name": "Clonador de Aplicaciones"
       }
@@ -18579,6 +18754,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -18643,6 +18823,10 @@
         "name": "Services d'optimisation des applications"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "應用程式增強服務"
+      },
+      {
         "locale": "de-de",
         "name": "Dienste zur App-Verbesserung"
       },
@@ -18656,6 +18840,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -18806,7 +18995,12 @@
   "com.heytap.market": {
     "appName": "App Market",
     "userFacing": true,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "應用程式商店"
+      }
+    ],
     "devices": [
       {
         "make": "realme",
@@ -18817,6 +19011,11 @@
         "make": "realme",
         "model": "RMX3627",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -18876,6 +19075,10 @@
         "name": "Services d'applis"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "應用程式服務"
+      },
+      {
         "locale": "de-de",
         "name": "App-Dienste"
       },
@@ -18889,6 +19092,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -19335,8 +19543,18 @@
   "com.oplus.appbooster": {
     "appName": "AppBooster",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "性能最佳化助手"
+      }
+    ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -21185,8 +21403,18 @@
   "com.fido.fido2client": {
     "appName": "asmsdk",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "通行密鑰"
+      }
+    ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -21514,6 +21742,11 @@
         "os": "30"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "realme",
         "model": "RMX3690",
         "os": "31"
@@ -21626,6 +21859,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "懸浮球"
+      },
+      {
         "locale": "es-mx",
         "name": "Esfera de apoyo"
       }
@@ -21635,6 +21872,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -21747,6 +21989,11 @@
       },
       {
         "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
         "model": "CPH2591",
         "os": "35"
       },
@@ -21783,6 +22030,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -21832,6 +22084,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -22071,12 +22328,22 @@
   "com.oplus.phonenoareainquire": {
     "appName": "Attribution du numéro",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "號碼所在地"
+      }
+    ],
     "devices": [
       {
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -22140,6 +22407,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -24638,6 +24910,10 @@
         "name": "Choose a picture"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "選擇相片"
+      },
+      {
         "locale": "de-de",
         "name": "Bild auswählen"
       },
@@ -24862,6 +25138,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -25998,6 +26279,10 @@
         "name": "Programme d'expérience utilisateur"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "數據基本服務"
+      },
+      {
         "locale": "de-de",
         "name": "Grundlegende Datendienste"
       },
@@ -26011,6 +26296,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -26090,6 +26380,10 @@
       {
         "locale": "my-mm",
         "name": "အခြေခံ ဒေးဒရင်းမ်"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "基本「白日夢」螢幕保護程式"
       },
       {
         "locale": "pt-br",
@@ -26775,6 +27069,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -27051,6 +27350,10 @@
         "name": "Batterie"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "電池"
+      },
+      {
         "locale": "de-de",
         "name": "Akku"
       },
@@ -27064,6 +27367,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -27664,8 +27972,18 @@
   "com.oplus.beaconlink": {
     "appName": "BeaconLink",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "無網絡暢聊"
+      }
+    ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -28660,6 +28978,10 @@
         "name": "ပိတ်ဆို့ထားသောနံပါတ်များ သိုလှောင်မှု"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "已封鎖的號碼儲存空間"
+      },
+      {
         "locale": "pt-br",
         "name": "Armazenamento de números bloqueados"
       },
@@ -29353,6 +29675,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -29638,12 +29965,22 @@
   "com.oplus.blacklistapp": {
     "appName": "Bloquer et filtrer",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "騷擾封鎖"
+      }
+    ],
     "devices": [
       {
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -30257,6 +30594,10 @@
       {
         "locale": "en-in",
         "name": "Bluetooth"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "藍牙"
       },
       {
         "locale": "pt-br",
@@ -30922,6 +31263,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -31854,6 +32200,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -32920,6 +33271,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -33236,6 +33592,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2653",
@@ -33726,6 +34087,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -33752,6 +34118,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "水紋"
+      },
+      {
         "locale": "de-de",
         "name": "Blase"
       },
@@ -33761,6 +34131,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "KB2005",
@@ -35804,6 +36179,10 @@
         "name": "Calendar storage"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "日曆存儲"
+      },
+      {
         "locale": "pt-br",
         "name": "Armazenamento de calendário"
       },
@@ -36517,6 +36896,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -38118,6 +38502,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -39643,6 +40032,18 @@
       }
     ]
   },
+  "com.os.callservice": {
+    "appName": "callservicekit",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.google.android.apps.cameralite": {
     "appName": "camera",
     "userFacing": true,
@@ -40790,6 +41191,10 @@
     "userFacing": true,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "相機"
+      },
+      {
         "locale": "de-de",
         "name": "Kamera"
       },
@@ -40799,6 +41204,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -40867,6 +41277,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -41817,6 +42232,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "SMT_HK",
@@ -43419,6 +43839,10 @@
       {
         "locale": "en-au",
         "name": "Captive portal login"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "強制網絡入口登入"
       }
     ],
     "devices": [
@@ -43501,6 +43925,11 @@
         "make": "ITEL MOBILE LIMITED",
         "model": "itel A16 Plus",
         "os": "27"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -43611,6 +44040,18 @@
       }
     ]
   },
+  "com.oplus.ocar": {
+    "appName": "Car+ 連結",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.android.theme.color.carbon": {
     "appName": "Carbon",
     "userFacing": false,
@@ -43647,6 +44088,18 @@
         "make": "INFINIX",
         "model": "Infinix X6525B",
         "os": "33"
+      }
+    ]
+  },
+  "com.heytap.opluscarlink": {
+    "appName": "CarLink",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -43854,6 +44307,10 @@
       {
         "locale": "en-in",
         "name": "CarrierDefaultApp"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "流動網絡供應商通訊"
       },
       {
         "locale": "pt-br",
@@ -44472,6 +44929,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -44952,6 +45414,10 @@
         "name": "Services de localisation de l'opérateur"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "電訊商位置資訊"
+      },
+      {
         "locale": "de-de",
         "name": "Netzbetreiber-Standortdienste"
       },
@@ -44965,6 +45431,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -47005,6 +47476,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "realme",
         "model": "RMX3690",
         "os": "31"
@@ -47042,6 +47518,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -47084,6 +47565,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -47129,6 +47615,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2653",
@@ -47259,6 +47750,10 @@
       {
         "locale": "en-ca",
         "name": "Certificate installer"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "憑證安裝"
       },
       {
         "locale": "pt-br",
@@ -47966,6 +48461,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -50424,6 +50924,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "經典主題"
+      },
+      {
         "locale": "de-de",
         "name": "Klassisch"
       },
@@ -50433,6 +50937,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -52880,6 +53389,11 @@
         "os": "30"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "KB2005",
         "os": "34"
@@ -52908,6 +53422,10 @@
       {
         "locale": "fr-fr",
         "name": "Système Android"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "Android 系統"
       },
       {
         "locale": "",
@@ -52940,6 +53458,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -53140,6 +53663,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -53839,6 +54367,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -54229,6 +54762,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -54379,6 +54917,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2653",
@@ -54917,6 +55460,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -55198,6 +55746,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -55449,6 +56002,18 @@
         "make": "OPPO",
         "model": "CPH2637",
         "os": "35"
+      }
+    ]
+  },
+  "com.android.carrierconfig.overlay.product.platform": {
+    "appName": "com.android.carrierconfig.overlay.product.platform",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -56042,6 +56607,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Crosscall",
@@ -57005,6 +57575,18 @@
       }
     ]
   },
+  "com.android.connectivity.resources.overlay.oplus": {
+    "appName": "com.android.connectivity.resources.overlay.oplus",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.android.connectivity.resourcesconfig": {
     "appName": "com.android.connectivity.resourcesconfig",
     "userFacing": false,
@@ -57728,6 +58310,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -58667,6 +59254,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -59453,6 +60045,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "Google",
         "model": "Pixel 10",
         "os": "36"
@@ -59590,6 +60187,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -61113,6 +61715,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "SMT_HK",
         "model": "OV2219",
         "os": "32"
@@ -61527,6 +62134,11 @@
         "make": "motorola",
         "model": "moto g85 5G",
         "os": "34"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OUKITEL",
@@ -62760,6 +63372,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "Google",
         "model": "Pixel 10",
         "os": "36"
@@ -63392,6 +64009,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -66691,6 +67313,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -69494,6 +70121,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -69645,6 +70277,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "Google",
         "model": "Pixel 10",
         "os": "36"
@@ -69786,6 +70423,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -72423,6 +73065,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -73469,6 +74116,11 @@
         "make": "motorola",
         "model": "moto g85 5G",
         "os": "34"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -75291,6 +75943,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "綻放"
+      },
+      {
         "locale": "de-de",
         "name": "Streulicht"
       },
@@ -75304,6 +75960,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -75354,6 +76015,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "激盪"
+      },
+      {
         "locale": "de-de",
         "name": "Funken"
       },
@@ -75367,6 +76032,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -75461,6 +76131,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "漣漪"
+      },
+      {
         "locale": "de-de",
         "name": "Wellen"
       },
@@ -75474,6 +76148,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -76620,6 +77299,11 @@
       },
       {
         "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
         "model": "CPH2591",
         "os": "35"
       },
@@ -77165,6 +77849,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -78019,6 +78708,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -79571,6 +80265,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "Crosscall",
         "model": "Stellar-X5",
         "os": "33"
@@ -79883,6 +80582,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OUKITEL",
         "model": "WP100 TITAN",
         "os": "35"
@@ -80127,6 +80831,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OUKITEL",
@@ -80459,6 +81168,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -88206,6 +88920,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "SMT_HK",
         "model": "OV2219",
         "os": "32"
@@ -90470,6 +91189,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "vivo",
         "model": "V2550",
@@ -98842,6 +99566,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -103975,6 +104704,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-A125M",
         "os": "31"
@@ -104418,6 +105152,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-A125M",
         "os": "31"
@@ -104743,6 +105482,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-A125M",
         "os": "31"
@@ -104975,6 +105719,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-A125M",
         "os": "31"
@@ -105190,6 +105939,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OUKITEL",
@@ -105462,6 +106216,11 @@
       {
         "make": "Xiaomi",
         "model": "24117RN76O",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
         "os": "36"
       },
       {
@@ -105888,6 +106647,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -106336,6 +107100,11 @@
         "os": "36"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "vivo",
         "model": "V2550",
         "os": "36"
@@ -106355,6 +107124,11 @@
       {
         "make": "Xiaomi",
         "model": "24117RN76O",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
         "os": "36"
       },
       {
@@ -106409,6 +107183,11 @@
       {
         "make": "Xiaomi",
         "model": "24117RN76O",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
         "os": "36"
       },
       {
@@ -111967,8 +112746,25 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2653",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.audiomonitor": {
+    "appName": "com.oplus.audiomonitor",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
         "os": "36"
       }
     ]
@@ -112003,6 +112799,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2653",
         "os": "36"
@@ -112018,6 +112819,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -112104,6 +112910,11 @@
     "devices": [
       {
         "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
         "model": "CPH2591",
         "os": "35"
       },
@@ -112120,6 +112931,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2653",
         "os": "36"
@@ -112132,6 +112948,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2653",
         "os": "36"
@@ -112143,6 +112964,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2653",
@@ -112167,11 +112993,28 @@
       }
     ]
   },
+  "com.oplus.overlay.comms": {
+    "appName": "com.oplus.overlay.comms",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.oplus.plugin": {
     "appName": "com.oplus.plugin",
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2653",
@@ -112185,6 +113028,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2653",
         "os": "36"
@@ -112196,6 +113044,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2653",
@@ -112225,6 +113078,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2653",
@@ -127006,6 +127864,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -127101,6 +127964,10 @@
       {
         "locale": "my-mm",
         "name": "တွဲဖက်ကိရိယာ မန်နေဂျာ"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "隨附裝置管理工具"
       },
       {
         "locale": "pt-br",
@@ -127802,6 +128669,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -128245,6 +129117,11 @@
         "make": "motorola",
         "model": "moto g85 5G",
         "os": "34"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OUKITEL",
@@ -129590,6 +130467,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -132586,6 +133468,10 @@
       {
         "locale": "de-de",
         "name": "Kontakte"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "聯絡人"
       }
     ],
     "devices": [
@@ -132677,6 +133563,11 @@
       {
         "make": "Xiaomi",
         "model": "24117RN76O",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
         "os": "36"
       },
       {
@@ -133224,6 +134115,10 @@
         "name": "Liste des contacts"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "聯絡人儲存"
+      },
+      {
         "locale": "ja-jp",
         "name": "アドレス帳"
       },
@@ -133726,6 +134621,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "SMT_HK",
@@ -134268,6 +135168,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OUKITEL",
@@ -135110,6 +136015,10 @@
         "name": "ထောင့် ဖြတ်ညှပ်ပြသမှု"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "邊角凹口"
+      },
+      {
         "locale": "pt-br",
         "name": "Corte de canto"
       },
@@ -135773,6 +136682,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -136089,11 +137003,20 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "態度雜誌"
+      },
+      {
         "locale": "es-mx",
         "name": "Portada"
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -136108,18 +137031,6 @@
         "make": "OPPO",
         "model": "CPH2637",
         "os": "35"
-      }
-    ]
-  },
-  "com.oplus.keyguard.personality.clocks": {
-    "appName": "Cover",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
-        "os": "36"
       }
     ]
   },
@@ -136273,6 +137184,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -136371,6 +137287,10 @@
       {
         "locale": "fr-fr",
         "name": "Gestionnaire d'identifiants"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "憑證管理工具"
       },
       {
         "locale": "en-pk",
@@ -136870,6 +137790,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-A236B",
         "os": "34"
@@ -137337,6 +138262,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "跨裝置檔案管理"
+      },
+      {
         "locale": "de-de",
         "name": "Geräteübergreifendes Dateimanagement"
       },
@@ -137346,6 +138275,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -138119,6 +139053,18 @@
       }
     ]
   },
+  "com.oppo.ctautoregist": {
+    "appName": "CTAutoRegist",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.vivo.livewallpaper.box": {
     "appName": "Cuadro de LiveWallpaper",
     "userFacing": false,
@@ -138164,6 +139110,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -138849,6 +139800,10 @@
         "name": "Consommation des données"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "流量管理"
+      },
+      {
         "locale": "de-de",
         "name": "Datennutzung"
       },
@@ -138862,6 +139817,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -138975,6 +139935,11 @@
       {
         "make": "Xiaomi",
         "model": "24117RN76O",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
         "os": "36"
       },
       {
@@ -139552,6 +140517,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-A125M",
         "os": "31"
@@ -139786,6 +140756,10 @@
       {
         "locale": "en-in",
         "name": "System printing service"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "預設打印服務"
       },
       {
         "locale": "pt-br",
@@ -140484,6 +141458,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -140780,6 +141759,18 @@
         "make": "Dell",
         "model": "XPS Googlebook",
         "os": "37"
+      }
+    ]
+  },
+  "com.oppo.instant.local.service": {
+    "appName": "DeliverServer",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -142890,6 +143881,11 @@
       {
         "make": "Xiaomi",
         "model": "24117RN76O",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
         "os": "36"
       },
       {
@@ -145147,6 +146143,11 @@
         "os": "34"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OUKITEL",
         "model": "WP100 TITAN",
         "os": "35"
@@ -147401,6 +148402,10 @@
         "name": "Divers moteur"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "百變引擎"
+      },
+      {
         "locale": "de-de",
         "name": "Diverse Maschinen"
       },
@@ -147414,6 +148419,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -148105,6 +149115,10 @@
         "name": "နှစ်ဆင့် ဖြတ်ညှပ်ပြသမှု"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "雙凹口"
+      },
+      {
         "locale": "pt-br",
         "name": "Corte duplo"
       },
@@ -148768,6 +149782,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -149068,6 +150087,10 @@
       {
         "locale": "en-in",
         "name": "Downloads"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "下載管理服務"
       },
       {
         "locale": "pt-br",
@@ -149773,6 +150796,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -150090,6 +151118,10 @@
       {
         "locale": "my-mm",
         "name": "ဒေါင်းလုဒ်များ"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "下載"
       },
       {
         "locale": "ja-jp",
@@ -150774,6 +151806,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -152651,6 +153688,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -154085,6 +155127,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "SMT_HK",
         "model": "OV2219",
         "os": "32"
@@ -154342,6 +155389,10 @@
         "name": "Электронная гарантия"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "電子保養卡"
+      },
+      {
         "locale": "de-de",
         "name": "Elektronische Garantiekarte"
       },
@@ -154360,6 +155411,11 @@
         "make": "realme",
         "model": "RMX3627",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -155393,6 +156449,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -156982,6 +158043,10 @@
         "name": "SOS urgence"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "SOS 緊急聯絡"
+      },
+      {
         "locale": "es-mx",
         "name": "Emergencia SOS"
       }
@@ -156991,6 +158056,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -157361,6 +158431,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -157725,6 +158800,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -159089,6 +160169,18 @@
       }
     ]
   },
+  "com.oplus.ether": {
+    "appName": "Ether",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.symbol.ethernetsettings": {
     "appName": "Ethernet",
     "userFacing": false,
@@ -159317,6 +160409,10 @@
       {
         "locale": "my-mm",
         "name": "ပြင်ပသိုလှောင်ရာပစ္စည်း"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "外部儲存空間"
       },
       {
         "locale": "pt-br",
@@ -160022,6 +161118,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -160383,6 +161484,10 @@
         "name": "Confort des yeux"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "護眼模式"
+      },
+      {
         "locale": "de-de",
         "name": "Augenkomfortmodus"
       },
@@ -160396,6 +161501,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -163534,6 +164644,10 @@
         "name": "Avis"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "反饋工具箱"
+      },
+      {
         "locale": "es-mx",
         "name": "Retroalimentación"
       }
@@ -163543,6 +164657,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -163610,7 +164729,12 @@
   "com.fido.asm": {
     "appName": "FIDO UAF1.0 ASM",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "MOTO FIDO UAF1.0 ASM"
+      }
+    ],
     "devices": [
       {
         "make": "Xiaomi",
@@ -163636,6 +164760,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -163683,6 +164812,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -164726,6 +165860,10 @@
         "name": "ဖိုင်များ"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "檔案"
+      },
+      {
         "locale": "ru-ru",
         "name": "Файлы"
       },
@@ -164804,6 +165942,11 @@
         "make": "ITEL MOBILE LIMITED",
         "model": "itel A16 Plus",
         "os": "27"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -169931,6 +171074,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -174088,6 +175236,10 @@
         "name": "Jeux"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "遊戲助手"
+      },
+      {
         "locale": "de-de",
         "name": "Spielassistent"
       },
@@ -174101,6 +175253,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -177701,6 +178858,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "SMT_HK",
         "model": "OV2219",
         "os": "32"
@@ -178503,6 +179665,10 @@
         "name": "Gestes et mouvements"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "手勢體感"
+      },
+      {
         "locale": "de-de",
         "name": "Gesten und Bewegungen"
       },
@@ -178516,6 +179682,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -179789,6 +180960,11 @@
         "make": "TCL",
         "model": "6025D_EEA",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OPPO",
@@ -183241,6 +184417,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -184859,6 +186040,10 @@
         "name": "Google Play ဝန်ဆောင်မှုများ"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "Google Play 服務"
+      },
+      {
         "locale": "pt-br",
         "name": "Google Play Services"
       },
@@ -185557,6 +186742,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -186112,6 +187302,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -186274,6 +187469,10 @@
       {
         "locale": "sv-se",
         "name": "Google Play Butik"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "Google Play 商店"
       },
       {
         "locale": "ja-jp",
@@ -186968,6 +188167,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -188401,6 +189605,10 @@
         "name": "Google ဝန်ဆောင်မှုများ မူဘောင်"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "Google 服務架構"
+      },
+      {
         "locale": "pt-br",
         "name": "Estrutura dos Serviços do Google"
       },
@@ -189093,6 +190301,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -191015,6 +192228,18 @@
       }
     ]
   },
+  "com.oplus.colorx": {
+    "appName": "Graphics Enhancement Service",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.oneplus.colorx": {
     "appName": "Graphics Enhancement Service",
     "userFacing": false,
@@ -191505,23 +192730,6 @@
         "make": "COMMBOX",
         "model": "CommBox_Classic_S5",
         "os": "34"
-      }
-    ]
-  },
-  "com.android.systemui.overlay.fingerprint.anim.halo": {
-    "appName": "Halo",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
-        "os": "36"
-      },
-      {
-        "make": "OPPO",
-        "model": "CPH2637",
-        "os": "35"
       }
     ]
   },
@@ -192947,6 +194155,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "Google",
         "model": "Pixel 10",
         "os": "36"
@@ -192990,12 +194203,22 @@
   "com.oplus.healthservice": {
     "appName": "healthservice",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "健康数据平台"
+      }
+    ],
     "devices": [
       {
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -193106,6 +194329,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "幫助與反饋"
+      },
+      {
         "locale": "de-de",
         "name": "Hilfe und Feedback"
       },
@@ -193115,6 +194342,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -193657,12 +194889,22 @@
   "com.heytap.cloud": {
     "appName": "HeyTap Cloud",
     "userFacing": true,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "雲端服務"
+      }
+    ],
     "devices": [
       {
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -195202,6 +196444,10 @@
         "name": "HTML-visningsprogram"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "HTML 查看程式"
+      },
+      {
         "locale": "pt-br",
         "name": "Leitor de HTML"
       },
@@ -195903,6 +197149,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -196821,12 +198072,22 @@
   "com.ted.number": {
     "appName": "Identification of Unknown Numbers",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "智能識別未知號碼"
+      }
+    ],
     "devices": [
       {
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -197816,6 +199077,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OUKITEL",
         "model": "WP100 TITAN",
         "os": "35"
@@ -198246,6 +199512,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "耳機返聽"
+      },
+      {
         "locale": "es-mx",
         "name": "Monitoreo intraural"
       }
@@ -198255,6 +199525,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OPPO",
@@ -198409,6 +199684,10 @@
       {
         "locale": "my-mm",
         "name": "အချက်အလက်ဖြည့်သွင်းသည့် ကိရိယာများ"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "輸入裝置"
       },
       {
         "locale": "pt-br",
@@ -199105,6 +200384,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -199539,6 +200823,10 @@
       {
         "locale": "fr-fr",
         "name": "Services intelligents"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "智慧能力服務"
       }
     ],
     "devices": [
@@ -199546,6 +200834,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -199730,6 +201023,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -200299,6 +201597,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "Crosscall",
         "model": "Stellar-X5",
         "os": "33"
@@ -200638,7 +201941,12 @@
   "com.heytap.browser": {
     "appName": "Internet",
     "userFacing": true,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "瀏覽器"
+      }
+    ],
     "devices": [
       {
         "make": "realme",
@@ -200649,6 +201957,11 @@
         "make": "realme",
         "model": "RMX3627",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -201818,6 +203131,10 @@
         "name": "သော့တွဲ"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "密鑰鏈"
+      },
+      {
         "locale": "pt-br",
         "name": "Chaveiro"
       },
@@ -202525,6 +203842,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -203015,44 +204337,14 @@
       }
     ]
   },
-  "com.oplus.aiwriter": {
-    "appName": "KI-Autor",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
-        "os": "36"
-      }
-    ]
-  },
-  "com.coloros.accessibilityassistant": {
-    "appName": "KI-VoiceScribe",
-    "userFacing": false,
-    "additionalLocales": [
-      {
-        "locale": "es-mx",
-        "name": "Transcripción con IA"
-      }
-    ],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
-        "os": "36"
-      },
-      {
-        "make": "OPPO",
-        "model": "CPH2637",
-        "os": "35"
-      }
-    ]
-  },
   "com.coloros.childrenspace": {
     "appName": "Kid Space",
     "userFacing": false,
     "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "兒童模式"
+      },
       {
         "locale": "en-pk",
         "name": "Kids mode"
@@ -203075,6 +204367,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -203286,18 +204583,6 @@
       {
         "make": "vivo",
         "model": "V2550",
-        "os": "36"
-      }
-    ]
-  },
-  "com.android.systemui.overlay.fingerprint.anim.huanying": {
-    "appName": "Klingeln",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
         "os": "36"
       }
     ]
@@ -207368,6 +208653,10 @@
         "name": "Collegamento a Windows"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "連結至 Windows"
+      },
+      {
         "locale": "de-de",
         "name": "Link zu Windows"
       },
@@ -207550,6 +208839,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -208557,6 +209851,10 @@
         "name": "နောက်ခံပုံအရှင် ရွေးချယ်ခန်း"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "動態桌布選擇器"
+      },
+      {
         "locale": "pt-br",
         "name": "Opções de plano de fundo interativo"
       },
@@ -209193,6 +210491,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -209844,6 +211147,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "SMT_HK",
         "model": "YUMPINGO_1",
         "os": "28"
@@ -210158,6 +211466,10 @@
         "name": "Обложка экрана блокировки"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "樂劃鎖屏"
+      },
+      {
         "locale": "es-mx",
         "name": "Revista de pantalla de bloqueo"
       }
@@ -210172,6 +211484,11 @@
         "make": "realme",
         "model": "RMX3627",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -210675,6 +211992,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OUKITEL",
@@ -213036,6 +214358,10 @@
         "name": "Gérer les notifications"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "通知管理"
+      },
+      {
         "locale": "de-de",
         "name": "Benachrichtigungen verwalten"
       },
@@ -213049,6 +214375,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -213251,6 +214582,18 @@
         "make": "INFINIX",
         "model": "Infinix X6525B",
         "os": "33"
+      }
+    ]
+  },
+  "com.coloros.mapcom.frame": {
+    "appName": "MapComFrame",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -217099,6 +218442,10 @@
         "name": "မီဒီယာ သိုလှောင်ခန်း"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "媒體選擇器"
+      },
+      {
         "locale": "ru-ru",
         "name": "Хранилище мультимедиа"
       }
@@ -217158,6 +218505,11 @@
         "make": "SMT_HK",
         "model": "Helium Pro",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -217354,6 +218706,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -218217,18 +219574,6 @@
         "make": "motorola",
         "model": "ThinkPhone by motorola",
         "os": "35"
-      }
-    ]
-  },
-  "com.heytap.mydevices": {
-    "appName": "Meine Geräte",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
-        "os": "36"
       }
     ]
   },
@@ -219411,6 +220756,10 @@
       {
         "locale": "en-in",
         "name": "Messaging"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "訊息"
       }
     ],
     "devices": [
@@ -219438,6 +220787,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OPPO",
@@ -220761,11 +222115,20 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "智慧決策服務"
+      },
+      {
         "locale": "de-de",
         "name": "Intelligenter Entscheidungsdienst"
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -221618,18 +222981,6 @@
       }
     ]
   },
-  "com.oplus.aimemory": {
-    "appName": "Mind Space",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
-        "os": "36"
-      }
-    ]
-  },
   "com.agui.minimode": {
     "appName": "Mini mode",
     "userFacing": false,
@@ -221834,6 +223185,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OUKITEL",
@@ -222176,6 +223532,10 @@
       {
         "locale": "fr-fr",
         "name": "Services d'information"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "訊息服務"
       },
       {
         "locale": "en-pk",
@@ -222847,6 +224207,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -223357,8 +224722,18 @@
   "com.heytap.htms": {
     "appName": "Mobile Services",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "流動服務"
+      }
+    ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -223986,6 +225361,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "簡易模式"
+      },
+      {
         "locale": "",
         "name": "Simple mode"
       },
@@ -224011,6 +225390,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -224422,6 +225806,11 @@
         "make": "Dell",
         "model": "XPS Googlebook",
         "os": "37"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -227790,6 +229179,10 @@
         "name": "MTP လက်ခံစက်"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "媒體傳輸協定主機"
+      },
+      {
         "locale": "pt-br",
         "name": "Host do MTP"
       },
@@ -228488,6 +229881,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -229000,6 +230398,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -232104,6 +233507,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "定位服務"
+      },
+      {
         "locale": "en-lk",
         "name": "Location Service"
       },
@@ -232121,6 +233528,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -233029,6 +234441,10 @@
       {
         "locale": "my-mm",
         "name": "ကွန်ရက်မန်နေဂျာ"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "網絡管理員"
       }
     ],
     "devices": [
@@ -233056,6 +234472,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -233144,6 +234565,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "網絡服務"
+      },
+      {
         "locale": "de-de",
         "name": "Netzwerkdienste"
       },
@@ -233153,6 +234578,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -233586,6 +235016,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "網絡健康服務"
+      },
+      {
         "locale": "",
         "name": "Network Health Service"
       },
@@ -233603,6 +235037,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -234031,6 +235470,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "realme",
         "model": "RMX3690",
         "os": "31"
@@ -234394,6 +235838,10 @@
         "name": "NetworkStackOverlayGsi"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "NetworkStackResOverlay"
+      },
+      {
         "locale": "ja-jp",
         "name": "NetworkStackOverlayGsi"
       },
@@ -234603,6 +236051,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "realme",
         "model": "RMX3690",
         "os": "31"
@@ -234702,6 +236155,10 @@
       {
         "locale": "en-in",
         "name": "GoogleNetworkStackResOverlay"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "com.google.android.networkstack.overlay"
       },
       {
         "locale": "en-pk",
@@ -234848,6 +236305,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "RHINO",
@@ -235408,6 +236870,10 @@
       {
         "locale": "en-in",
         "name": "Nfc Service"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "NFC 服務"
       },
       {
         "locale": "en-pk",
@@ -236056,6 +237522,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -236470,6 +237941,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2653",
         "os": "36"
@@ -236562,6 +238038,10 @@
         "name": "Aucun"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "無動畫"
+      },
+      {
         "locale": "de-de",
         "name": "Keine"
       },
@@ -236575,6 +238055,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -237224,6 +238709,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -238361,6 +239851,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "SMT_HK",
         "model": "OV2219",
         "os": "32"
@@ -239333,6 +240828,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "KB2005",
         "os": "34"
@@ -239952,6 +241452,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "常規檢測"
+      },
+      {
         "locale": "",
         "name": "Diagnostic Tool"
       },
@@ -239982,6 +241486,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -240510,11 +242019,20 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "日誌服務"
+      },
+      {
         "locale": "de-de",
         "name": "Log-Dienst"
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -240877,6 +242395,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "KB2005",
         "os": "34"
@@ -240895,6 +242418,10 @@
       {
         "locale": "fr-fr",
         "name": "System Messages"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "系统消息"
       },
       {
         "locale": "ru-ru",
@@ -240927,6 +242454,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -241849,6 +243381,11 @@
         "os": "30"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -242237,6 +243774,11 @@
       },
       {
         "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
         "model": "CPH2591",
         "os": "35"
       },
@@ -242283,6 +243825,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -242346,6 +243893,10 @@
         "name": "Mise à jour des paramètres de l'opérateur"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "配置更新"
+      },
+      {
         "locale": "",
         "name": "Carrier settings update"
       },
@@ -242367,6 +243918,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -242936,6 +244492,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "realme",
         "model": "RMX3690",
         "os": "31"
@@ -242974,6 +244535,11 @@
     "devices": [
       {
         "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
         "model": "CPH2591",
         "os": "35"
       },
@@ -242995,6 +244561,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2653",
         "os": "36"
@@ -243010,6 +244581,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -243043,6 +244619,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -243103,6 +244684,10 @@
         "name": "PC Connect"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "裝置互通"
+      },
+      {
         "locale": "de-de",
         "name": "Geräteverbindung"
       }
@@ -243112,6 +244697,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -244065,6 +245655,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "SMT_HK",
         "model": "OV2219",
         "os": "32"
@@ -244902,11 +246497,33 @@
       }
     ]
   },
-  "com.oplus.owkservice": {
-    "appName": "OwkService",
+  "com.oplus.ovoicemanager": {
+    "appName": "OVoiceManagerSkillService",
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.owkservice": {
+    "appName": "OwkService",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "Owk服務"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -245989,7 +247606,12 @@
   "com.android.packageinstaller": {
     "appName": "Package installer",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "套件安裝程式"
+      }
+    ],
     "devices": [
       {
         "make": "OUKITEL",
@@ -246000,6 +247622,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -246761,6 +248388,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -247716,6 +249348,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "付款保護"
+      },
+      {
         "locale": "es-mx",
         "name": "Protección de pagos"
       }
@@ -247725,6 +249361,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OPPO",
@@ -249572,6 +251213,10 @@
       {
         "locale": "my-mm",
         "name": "ခွင့်ပြုချက်ထိန်း ကိရိယာ"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "權限控制器"
       }
     ],
     "devices": [
@@ -249594,6 +251239,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -249623,6 +251273,10 @@
         "name": "Gestionnaire d'autorisations"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "權限管理"
+      },
+      {
         "locale": "de-de",
         "name": "Berechtigungsmanager"
       },
@@ -249636,6 +251290,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -252090,6 +253749,10 @@
         "name": "Téléphone"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "電話"
+      },
+      {
         "locale": "es-es",
         "name": "Teléfono"
       }
@@ -252123,6 +253786,11 @@
       {
         "make": "Xiaomi",
         "model": "24117RN76O",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
         "os": "36"
       },
       {
@@ -252245,6 +253913,10 @@
       {
         "locale": "my-mm",
         "name": "ဖုန်းနှင့် စာပို့ခြင်း သိုလှောင်မှု"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "電話/短訊儲存"
       },
       {
         "locale": "pt-br",
@@ -252947,6 +254619,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -253316,6 +254993,10 @@
       {
         "locale": "en-in",
         "name": "Call Management"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "通話管理"
       },
       {
         "locale": "pt-br",
@@ -254022,6 +255703,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -254277,6 +255963,10 @@
         "name": "Диспетчер телефона"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "手機管家"
+      },
+      {
         "locale": "es-mx",
         "name": "Centro de seguridad"
       }
@@ -254286,6 +255976,11 @@
         "make": "realme",
         "model": "RMX3627",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -254391,6 +256086,10 @@
       {
         "locale": "en-ca",
         "name": "Phone services"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "電話服務"
       },
       {
         "locale": "pt-br",
@@ -255073,6 +256772,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -257351,6 +259055,10 @@
     "userFacing": true,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "相簿"
+      },
+      {
         "locale": "es-mx",
         "name": "Fotos"
       }
@@ -257360,6 +259068,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OPPO",
@@ -258233,8 +259946,18 @@
   "com.android.photopicker": {
     "appName": "Photos and videos",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "相片和影片"
+      }
+    ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "Google",
         "model": "Pixel 10",
@@ -260093,6 +261816,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "動感畫冊"
+      },
+      {
         "locale": "de-de",
         "name": "Verspielt"
       },
@@ -260102,6 +261829,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -260723,6 +262455,11 @@
     "devices": [
       {
         "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
         "model": "CPH2591",
         "os": "35"
       },
@@ -260810,6 +262547,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -261835,6 +263577,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -262140,6 +263887,10 @@
       {
         "locale": "my-mm",
         "name": "ပုံနှိပ်ရန်များ စီတန်းစနစ်"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "打印處理服務"
       },
       {
         "locale": "pt-br",
@@ -262842,6 +264593,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -263858,6 +265614,10 @@
         "name": "Coffre-fort"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "私人保險箱"
+      },
+      {
         "locale": "de-de",
         "name": "Privatsafe"
       },
@@ -263871,6 +265631,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -264840,6 +266605,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -265286,6 +267056,10 @@
       {
         "locale": "en-in",
         "name": "Punch hole cutout"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "Punch Hole 凹口"
       },
       {
         "locale": "pt-br",
@@ -265946,6 +267720,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "SMT_HK",
@@ -267379,6 +269158,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -267462,6 +269246,10 @@
         "name": "Connex. rapide appareils"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "裝置快速連接"
+      },
+      {
         "locale": "de-de",
         "name": "Schnellverbindung"
       },
@@ -267475,6 +269263,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -269403,6 +271196,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "OPPO 互傳"
+      },
+      {
         "locale": "en-lk",
         "name": "OPPO Share"
       },
@@ -269416,6 +271213,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OPPO",
@@ -270038,6 +271840,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "找回系統應用程式"
+      },
+      {
         "locale": "de-de",
         "name": "System-Apps wiederherstellen"
       },
@@ -270047,6 +271853,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -270634,6 +272445,10 @@
       {
         "locale": "de-at",
         "name": "Remote-Bereitstellung"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "遠端配置器"
       }
     ],
     "devices": [
@@ -270901,6 +272716,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -273571,6 +275391,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2653",
         "os": "36"
@@ -273760,6 +275585,10 @@
         "name": "Safety Centre resources"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "安全中心資源"
+      },
+      {
         "locale": "en-au",
         "name": "Safety Centre resources"
       }
@@ -273784,6 +275613,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -286213,6 +288047,11 @@
     "additionalLocales": [],
     "devices": [
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -286832,6 +288671,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "小布識別螢幕"
+      },
+      {
         "locale": "de-de",
         "name": "Bildschirmerkennung"
       },
@@ -286841,6 +288684,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -286974,6 +288822,10 @@
         "name": "Capture vidéo de l'écran"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "螢幕錄影"
+      },
+      {
         "locale": "de-de",
         "name": "Bildschirmaufzeichnung"
       },
@@ -286987,6 +288839,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -287060,6 +288917,10 @@
         "name": "Vidéocapture d'écran"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "手機畫面投影"
+      },
+      {
         "locale": "es-mx",
         "name": "Proyectar pantalla"
       }
@@ -287069,6 +288930,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -287296,6 +289162,10 @@
         "name": "Capture d'écran"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "螢幕截圖"
+      },
+      {
         "locale": "es-mx",
         "name": "Captura de pantalla"
       }
@@ -287305,6 +289175,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -288048,6 +289923,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2653",
@@ -289346,6 +291226,10 @@
         "name": "Sécuriser le clavier"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "安全鍵盤"
+      },
+      {
         "locale": "de-de",
         "name": "Sichere Tastatur"
       },
@@ -289359,6 +291243,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -289404,11 +291293,20 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "安全支付"
+      },
+      {
         "locale": "es-mx",
         "name": "Pago seguro"
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -290438,6 +292336,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -290854,6 +292757,10 @@
         "name": "Centre de sécurité"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "安全中心"
+      },
+      {
         "locale": "",
         "name": "Security Center"
       },
@@ -290875,6 +292782,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -293859,6 +295771,10 @@
         "name": "ဆက်တင်များ"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "設定"
+      },
+      {
         "locale": "pt-br",
         "name": "Config."
       },
@@ -294555,6 +296471,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -295271,6 +297192,10 @@
         "name": "သိုလှောင်မှုဆက်တင်များ"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "設定儲存空間"
+      },
+      {
         "locale": "pt-br",
         "name": "Armazenamento de configurações"
       },
@@ -295974,6 +297899,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -296451,6 +298381,10 @@
       {
         "locale": "en-in",
         "name": "Settings suggestions"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "設定建議"
       },
       {
         "locale": "pt-br",
@@ -297043,6 +298977,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -299113,6 +301052,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -301067,6 +303011,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -302015,6 +303964,10 @@
         "name": "SIM Tool Kit"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "SIM 卡工具包"
+      },
+      {
         "locale": "pt-br",
         "name": "Kit do SIM"
       },
@@ -302601,6 +304554,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -304200,6 +306158,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "速覽"
+      },
+      {
         "locale": "",
         "name": "Shelf"
       },
@@ -304221,6 +306183,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -304843,6 +306810,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "小布掃描"
+      },
+      {
         "locale": "de-de",
         "name": "Scannen"
       },
@@ -304856,6 +306827,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -304916,12 +306892,22 @@
   "com.coloros.sceneservice": {
     "appName": "Smart services",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "智慧數據增強服務"
+      }
+    ],
     "devices": [
       {
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -304929,6 +306915,10 @@
     "appName": "Smart Sidebar",
     "userFacing": false,
     "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "智能側邊欄"
+      },
       {
         "locale": "de-de",
         "name": "Smart-Seitenleiste"
@@ -304943,6 +306933,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -306532,6 +308527,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -307514,11 +309514,20 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "靈感相框"
+      },
+      {
         "locale": "es-mx",
         "name": "Instantánea"
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -308280,6 +310289,10 @@
         "name": "Mise à jour logicielle"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "軟件更新"
+      },
+      {
         "locale": "de-de",
         "name": "Software-Updates"
       },
@@ -308293,6 +310306,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -308652,6 +310670,10 @@
         "name": "SoterService"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "SoterService"
+      },
+      {
         "locale": "en-lk",
         "name": "aidlserverdemo"
       },
@@ -308724,6 +310746,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "fezawio",
@@ -311998,28 +314025,6 @@
       }
     ]
   },
-  "com.android.systemui.overlay.fingerprint.anim.qy": {
-    "appName": "Sprudel",
-    "userFacing": false,
-    "additionalLocales": [
-      {
-        "locale": "es-mx",
-        "name": "Burbujas"
-      }
-    ],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
-        "os": "36"
-      },
-      {
-        "make": "OPPO",
-        "model": "CPH2637",
-        "os": "35"
-      }
-    ]
-  },
   "com.softwinner.theme.icon.square": {
     "appName": "Square",
     "userFacing": false,
@@ -312246,6 +314251,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "浮游"
+      },
+      {
         "locale": "de-de",
         "name": "Sternenstaub"
       },
@@ -312255,6 +314264,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "KB2005",
@@ -312305,6 +314319,10 @@
         "name": "Регистрироваться при запуске"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "開機註冊"
+      },
+      {
         "locale": "de-de",
         "name": "Beim Starten registrieren"
       },
@@ -312323,6 +314341,11 @@
         "make": "realme",
         "model": "RMX3627",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -312361,6 +314384,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "升級指南"
+      },
+      {
         "locale": "de-de",
         "name": "Highlights aktualisieren"
       },
@@ -312370,6 +314397,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -312444,6 +314476,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -312882,6 +314919,10 @@
       {
         "locale": "it-it",
         "name": "Gestione archiviazione"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "儲存空間管理員"
       },
       {
         "locale": "pt-br",
@@ -313482,6 +315523,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -314070,6 +316116,10 @@
         "name": "com.oplus.subsys.SubsystemApplication"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "子系統服務框架"
+      },
+      {
         "locale": "de-de",
         "name": "Untersystemdienst"
       }
@@ -314079,6 +316129,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -315461,6 +317516,10 @@
         "name": "Brytarstyrning"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "按鈕控制"
+      },
+      {
         "locale": "ja-jp",
         "name": "スイッチ アクセス"
       },
@@ -315743,6 +317802,11 @@
         "make": "motorola",
         "model": "moto g85 5G",
         "os": "34"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OUKITEL",
@@ -316075,6 +318139,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "系統分身"
+      },
+      {
         "locale": "en-pk",
         "name": "System Cloner"
       },
@@ -316088,6 +318156,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -317003,6 +319076,10 @@
         "name": "Recursos de conectividad del sistema"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "系統連線資源"
+      },
+      {
         "locale": "en-au",
         "name": "System connectivity resources"
       }
@@ -317042,6 +319119,11 @@
         "make": "SMT_HK",
         "model": "Helium Pro",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -317514,6 +319596,10 @@
         "name": "Lanceur système"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "系統桌面"
+      },
+      {
         "locale": "de-de",
         "name": "System-Launcher"
       },
@@ -317527,6 +319613,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -318612,6 +320703,10 @@
         "name": "Service système"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "系統服務"
+      },
+      {
         "locale": "de-de",
         "name": "Systemdienst"
       },
@@ -318625,6 +320720,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -318802,6 +320902,10 @@
       {
         "locale": "my-mm",
         "name": "စနစ် ခြေရာခံခြင်း"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "系統追蹤"
       },
       {
         "locale": "pt-br",
@@ -319472,6 +321576,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -319772,6 +321881,10 @@
       {
         "locale": "my-mm",
         "name": "စနစ်၏UI"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "系統使用者介面"
       },
       {
         "locale": "pt-br",
@@ -320475,6 +322588,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -321239,6 +323357,10 @@
         "name": "Services de mise à niveau du système"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "系統升級服務"
+      },
+      {
         "locale": "de-de",
         "name": "System-Upgrade-Dienste"
       },
@@ -321252,6 +323374,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -321624,6 +323751,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Crosscall",
@@ -322172,6 +324304,10 @@
         "name": "System Wi-Fi resources"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "系統 Wi-Fi 資源"
+      },
+      {
         "locale": "pt-br",
         "name": "Recursos do Wi-Fi do sistema"
       },
@@ -322544,6 +324680,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "SMT_HK",
@@ -323158,6 +325299,18 @@
       }
     ]
   },
+  "com.mobiletools.systemhelper": {
+    "appName": "SystemHelper",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.efercro.systemops": {
     "appName": "SystemOps",
     "userFacing": false,
@@ -323313,6 +325466,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -323733,6 +325891,10 @@
         "name": "Tag"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "標記"
+      },
+      {
         "locale": "es-es",
         "name": "Etiquetas"
       },
@@ -324000,6 +326162,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -324962,6 +327129,10 @@
         "name": "ရှည်လျားစွာ ဖြတ်ညှပ်ပြသမှု"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "長身凹口"
+      },
+      {
         "locale": "pt-br",
         "name": "Corte alto"
       },
@@ -325628,6 +327799,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -327280,6 +329456,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OUKITEL",
         "model": "WP100 TITAN",
         "os": "35"
@@ -328540,6 +330721,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "Google",
         "model": "Pixel 10",
         "os": "36"
@@ -329407,6 +331593,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-A125M",
         "os": "31"
@@ -329882,6 +332073,11 @@
         "os": "33"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "realme",
         "model": "RMX3690",
         "os": "31"
@@ -330086,6 +332282,11 @@
         "make": "Xiaomi",
         "model": "21091116UI",
         "os": "33"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -330440,11 +332641,20 @@
     "userFacing": true,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "主题基础服务"
+      },
+      {
         "locale": "es-mx",
         "name": "Tienda de temas"
       }
     ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -331954,6 +334164,10 @@
     "userFacing": false,
     "additionalLocales": [
       {
+        "locale": "zh-hant-hk",
+        "name": "翻譯服務"
+      },
+      {
         "locale": "de-de",
         "name": "Übersetzungsdienst"
       },
@@ -331967,6 +334181,11 @@
         "make": "realme",
         "model": "RMX2001",
         "os": "30"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -332461,6 +334680,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-A236B",
         "os": "34"
@@ -332800,6 +335024,18 @@
       }
     ]
   },
+  "com.oplus.ttsaccessibilityengine": {
+    "appName": "TTSAccessibilityEngine",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.unisoc.tui": {
     "appName": "tuiAuxi_server",
     "userFacing": false,
@@ -333063,9 +335299,19 @@
   },
   "com.oplus.pantanal.ums": {
     "appName": "Ubiquitous Manager Service",
-    "userFacing": false,
-    "additionalLocales": [],
+    "userFacing": true,
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "智慧建議服務"
+      }
+    ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -333649,6 +335895,10 @@
         "name": "Mise à jour du service"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "更新服務"
+      },
+      {
         "locale": "de-de",
         "name": "Update-Dienst"
       },
@@ -333662,6 +335912,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -334361,6 +336616,10 @@
       {
         "locale": "my-mm",
         "name": "သုံးစွဲသူ အဘိဓာန်"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "使用者字典"
       },
       {
         "locale": "pt-br",
@@ -335064,6 +337323,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -335823,8 +338087,18 @@
   "com.oplus.vdc": {
     "appName": "VDC Service",
     "userFacing": false,
-    "additionalLocales": [],
+    "additionalLocales": [
+      {
+        "locale": "zh-hant-hk",
+        "name": "外設融合框架"
+      }
+    ],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OnePlus",
         "model": "CPH2465",
@@ -336225,6 +338499,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -338246,6 +340525,10 @@
         "name": "Видео (система)"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "媒體播放器"
+      },
+      {
         "locale": "es-mx",
         "name": "Videos (Sistema)"
       }
@@ -338260,6 +340543,11 @@
         "make": "realme",
         "model": "RMX3627",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OPPO",
@@ -338402,6 +340690,18 @@
       }
     ]
   },
+  "com.oplus.viewtalk": {
+    "appName": "ViewTalk",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.android.virtualdevicemanager": {
     "appName": "Virtual Device Manager",
     "userFacing": false,
@@ -338505,6 +340805,18 @@
         "make": "INFINIX",
         "model": "Infinix X6525B",
         "os": "33"
+      }
+    ]
+  },
+  "com.oplus.hamlet": {
+    "appName": "Vision Enhance",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       }
     ]
   },
@@ -340565,6 +342877,11 @@
         "os": "35"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "samsung",
         "model": "SM-N950U1",
         "os": "28"
@@ -342179,6 +344496,10 @@
         "name": "Fonds d'écran"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "桌布"
+      },
+      {
         "locale": "de-de",
         "name": "Hintergründe"
       },
@@ -342192,6 +344513,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -342268,6 +344594,10 @@
         "name": "Personnalisations"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "桌布與個性化"
+      },
+      {
         "locale": "de-de",
         "name": "Hintergrund & Stil"
       },
@@ -342281,6 +344611,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -342347,6 +344682,10 @@
         "name": "Certificado WAPI"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "WAPI證書"
+      },
+      {
         "locale": "es-us",
         "name": "Administración de certificados WAPI"
       },
@@ -342394,6 +344733,11 @@
         "make": "Nothing",
         "model": "A015",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OPPO",
@@ -342547,6 +344891,10 @@
       {
         "locale": "my-mm",
         "name": "ရေတံခွန်ပုံ ဖြတ်ညှပ်ပြသမှု"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "瀑布裁剪圖片"
       },
       {
         "locale": "pt-br",
@@ -343195,6 +345543,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "SMT_HK",
@@ -344543,6 +346896,10 @@
         "name": "Прогноз погоды"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "天氣服務"
+      },
+      {
         "locale": "de-de",
         "name": "Wetterdienst"
       },
@@ -344561,6 +346918,11 @@
         "make": "realme",
         "model": "RMX3627",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "realme",
@@ -344722,6 +347084,10 @@
       {
         "locale": "en-au",
         "name": "Webcam service"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "網絡攝影機服務"
       },
       {
         "locale": "en-de",
@@ -344962,6 +347328,11 @@
       {
         "make": "Xiaomi",
         "model": "24117RN76O",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
         "os": "36"
       },
       {
@@ -346170,18 +348541,6 @@
       }
     ]
   },
-  "com.oplus.keyguard.style.widgets": {
-    "appName": "Widgets",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
-        "os": "36"
-      }
-    ]
-  },
   "com.datalogic.wifiguard": {
     "appName": "WiFi Guard",
     "userFacing": true,
@@ -346498,6 +348857,11 @@
         "os": "31"
       },
       {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
         "make": "OnePlus",
         "model": "CPH2465",
         "os": "34"
@@ -346630,6 +348994,11 @@
     "userFacing": false,
     "additionalLocales": [],
     "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
       {
         "make": "OPPO",
         "model": "CPH2591",
@@ -346776,28 +349145,6 @@
         "make": "Dahua",
         "model": "MC480-U",
         "os": "33"
-      }
-    ]
-  },
-  "com.android.systemui.overlay.fingerprint.anim.xw": {
-    "appName": "Wirbel",
-    "userFacing": false,
-    "additionalLocales": [
-      {
-        "locale": "es-mx",
-        "name": "Espiral"
-      }
-    ],
-    "devices": [
-      {
-        "make": "OnePlus",
-        "model": "CPH2653",
-        "os": "36"
-      },
-      {
-        "make": "OPPO",
-        "model": "CPH2637",
-        "os": "35"
       }
     ]
   },
@@ -347740,6 +350087,10 @@
       {
         "locale": "my-mm",
         "name": "ကြိုးမဲ့ အရေးပေါ်သတိပေးချက်များ"
+      },
+      {
+        "locale": "zh-hant-hk",
+        "name": "無線緊急警示"
       }
     ],
     "devices": [
@@ -347757,6 +350108,11 @@
         "make": "TCL",
         "model": "9566X",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "Google",
@@ -347832,6 +350188,10 @@
         "name": "Paramètres sans fil"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "無線設定"
+      },
+      {
         "locale": "de-de",
         "name": "Drahtloseinstellungen"
       },
@@ -347845,6 +350205,11 @@
         "make": "OnePlus",
         "model": "HD1903",
         "os": "31"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "OnePlus",
@@ -348680,6 +351045,10 @@
         "name": "အလုပ် စီစဉ်သတ်မှတ်ခြင်း"
       },
       {
+        "locale": "zh-hant-hk",
+        "name": "工作設定"
+      },
+      {
         "locale": "pt-br",
         "name": "Configuração de trabalho"
       },
@@ -349376,6 +351745,11 @@
         "make": "samsung",
         "model": "SM-A556B",
         "os": "35"
+      },
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
       },
       {
         "make": "samsung",
@@ -353772,6 +356146,61 @@
       }
     ]
   },
+  "com.android.systemui.overlay.fingerprint.anim.halo": {
+    "appName": "光暈",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "Halo"
+      },
+      {
+        "locale": "es-mx",
+        "name": "Halo"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "CPH2637",
+        "os": "35"
+      }
+    ]
+  },
+  "com.oplus.contentportal": {
+    "appName": "內容傳送門",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.heytap.quicksearchbox": {
+    "appName": "全局搜尋",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
   "com.tcl.android.SaleCalib": {
     "appName": "售后标定",
     "userFacing": false,
@@ -353781,6 +356210,307 @@
         "make": "TCL",
         "model": "6025D_EEA",
         "os": "30"
+      }
+    ]
+  },
+  "com.coloros.securityguard": {
+    "appName": "安全事件",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.appdetail": {
+    "appName": "安全應用程式安裝",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.coloros.findmyphone": {
+    "appName": "尋找",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.heytap.speechassist": {
+    "appName": "小布助手",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.aimemory": {
+    "appName": "小布記憶",
+    "userFacing": true,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "Mind Space"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
+      }
+    ]
+  },
+  "com.coloros.codebook": {
+    "appName": "常用資訊與密碼",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.nearme.instant.platform": {
+    "appName": "快捷應用程式服務框架",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.matrix": {
+    "appName": "意圖執行框架",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.keyguard.personality.clocks": {
+    "appName": "態度雜誌",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "Cover"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
+      }
+    ]
+  },
+  "com.sohu.inputmethod.sogouoem": {
+    "appName": "搜狗輸入法定制版",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.coloros.digitalwellbeing": {
+    "appName": "數碼健康與家人守護",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.cardigitalkey": {
+    "appName": "數碼車匙服務",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.owork": {
+    "appName": "於網頁存取本機",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.travelengine": {
+    "appName": "智慧出行",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.acc.gac": {
+    "appName": "智慧雲端加速",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.thirdkit": {
+    "appName": "智能應用程式檢測",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.aiwidgets": {
+    "appName": "智能控件",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.opos.ads": {
+    "appName": "智能推介服務",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.coloros.smartlock": {
+    "appName": "智能解鎖",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.android.systemui.overlay.fingerprint.anim.xw": {
+    "appName": "漩渦",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "Wirbel"
+      },
+      {
+        "locale": "es-mx",
+        "name": "Espiral"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "CPH2637",
+        "os": "35"
+      }
+    ]
+  },
+  "com.android.systemui.overlay.fingerprint.anim.huanying": {
+    "appName": "環影",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "Klingeln"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
       }
     ]
   },
@@ -353796,6 +356526,95 @@
       }
     ]
   },
+  "com.heytap.tas": {
+    "appName": "系統卡套件",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.coloros.sharescreen": {
+    "appName": "螢幕共享",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.heytap.mydevices": {
+    "appName": "裝置空間",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "Meine Geräte"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.ovoicemanager.wakeup": {
+    "appName": "语音唤醒服务",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.android.systemui.overlay.fingerprint.anim.qy": {
+    "appName": "輕盈",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "Sprudel"
+      },
+      {
+        "locale": "es-mx",
+        "name": "Burbujas"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
+      },
+      {
+        "make": "OPPO",
+        "model": "CPH2637",
+        "os": "35"
+      }
+    ]
+  },
   "com.fetself": {
     "appName": "遠傳心生活",
     "userFacing": false,
@@ -353805,6 +356624,40 @@
         "make": "Fairphone",
         "model": "FP4",
         "os": "33"
+      }
+    ]
+  },
+  "com.coloros.remoteguardservice": {
+    "appName": "遠端守護服務",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      }
+    ]
+  },
+  "com.oplus.keyguard.style.widgets": {
+    "appName": "靈感組件",
+    "userFacing": false,
+    "additionalLocales": [
+      {
+        "locale": "de-de",
+        "name": "Widgets"
+      }
+    ],
+    "devices": [
+      {
+        "make": "OPPO",
+        "model": "PFFM20",
+        "os": "36"
+      },
+      {
+        "make": "OnePlus",
+        "model": "CPH2653",
+        "os": "36"
       }
     ]
   }
