@@ -71,9 +71,32 @@ The update code is required to keep the same Android package name across rebuild
 
 Push the APK or AAB through your EMM as you would any other app. To take over as the home screen, your EMM's kiosk or lock-task policy needs to designate the KAG package as the home activity:
 
-- **AMAPI:** install the KAG package as the kiosk app, using `role.roleType: KIOSK` on the launcher application. Ensure every tile-target package is also present in `applications` with a force-install style install type.
+- **AMAPI:** give the launcher the `KIOSK` role in its `roles` array. The role needs `installType` `REQUIRED_FOR_SETUP` or `CUSTOM`, and if the launcher isn't on Google Play (a `CUSTOM` install, for example) the application entry has to list its `signingKeyCerts` or AMAPI rejects the policy. Ensure every tile-target package is also present in `applications` with a force-install style install type.
 - **Custom DPC:** call `DevicePolicyManager.addPersistentPreferredActivity` for `CATEGORY_HOME` against the KAG package, and add the package to `setLockTaskPackages` if you want full lock-task mode.
 - Other EMMs typically expose this as a "home app override" or "default launcher" field on the kiosk policy.
+
+A minimal AMAPI policy for a launcher published through Managed Google Play looks like this:
+
+```json
+{
+  "applications": [{
+    "packageName": "org.bayton.gen.kiosk.k<hex>",
+    "installType": "REQUIRED_FOR_SETUP",
+    "roles": [{ "roleType": "KIOSK" }]
+  }],
+  "kioskCustomization": {
+    "statusBar": "NOTIFICATIONS_AND_SYSTEM_INFO_DISABLED",
+    "systemNavigation": "NAVIGATION_DISABLED",
+    "powerButtonActions": "POWER_BUTTON_AVAILABLE",
+    "deviceSettings": "SETTINGS_ACCESS_BLOCKED",
+    "systemErrorWarnings": "ERROR_AND_WARNINGS_MUTED"
+  }
+}
+```
+
+To let users open the notification shade, set `statusBar` to `NOTIFICATIONS_AND_SYSTEM_INFO_ENABLED` and turn the home button on with `systemNavigation` `HOME_BUTTON_ONLY` or `NAVIGATION_ENABLED`. AMAPI doesn't apply the status bar setting while the home button is disabled.
+
+**Lock task needs a Device kiosk build.** The `KIOSK` role makes the launcher the home app, allowlists it for lock task and disables the status bar, but it leaves starting lock task to the app. A launcher built with [intended use](/projects/kiosk-app-generator/support/supported-configurations/#intended-use) set to **Device kiosk** (the default from 2.4.0) is started in lock task by Android once it's allowlisted, and `kioskCustomization` then applies. On Android Device Policy, launchers built before 2.4.0, or built as **Device launcher**, stay outside lock task under the role: the status bar stays blocked and `kioskCustomization` has no effect. In a custom DPC, an allowlisted Device kiosk build is started in lock task the same way, so the DPC doesn't need to start it with `ActivityOptions.setLockTaskEnabled()`.
 
 Without that policy step, KAG installs as a regular app and the system launcher continues to be shown.
 

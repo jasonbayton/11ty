@@ -248,6 +248,25 @@ The admin-app bundle uses the same pattern:
 }
 ```
 
+## Intended use
+
+<div class="responsive-table-wrapper">
+
+| Field | Description | Type | Form key | Default |
+|-------|-------------|------|----------|---------|
+| Intended use | Whether the launcher is built for a kiosk, which Android starts in lock task once it's allowlisted, or as a home screen that leaves lock task alone | Enum | `intended_use` | `kiosk` |
+
+</div>
+
+`intended_use` accepts `kiosk` (shown as **Device kiosk**) or `launcher` (shown as **Device launcher**). It sets the launcher's `android:lockTaskMode` in the app manifest:
+
+- **Device kiosk** sets `if_whitelisted`. Once your EMM allowlists the package for lock task (the AMAPI `KIOSK` role, or `setLockTaskPackages` in a custom DPC), Android starts the launcher in lock task, including when the allowlist arrives while it's already on screen. With no allowlist it behaves like an ordinary launcher. Use this for kiosk deployments, and always with the AMAPI `KIOSK` role.
+- **Device launcher** sets `normal`. It replaces the home screen and Android never starts it in lock task on its own: use it for everyday home-screen use, or when KAG runs as one app inside another kiosk. It's only locked if a DPC starts it in lock task, or if it's allowlisted and launched from a task that's already locked, in which case it joins that session.
+
+Because it's a manifest attribute, managed configuration can't change it. Switching between the two needs a rebuild with your update code. Each build records the choice as the `org.bayton.kag.intended_use` manifest meta-data, which you can read with `aapt2 dump xmltree --file AndroidManifest.xml <app>.apk | grep -A1 intended_use`.
+
+Configs exported before 2.4.0 don't carry `intended_use` and build as Device kiosk. If you send the form field empty, the value from `config_json` is used. An unknown value is rejected with a 400 from the API and an import error in Studio and the classic form. In an imported `config_json` the key also has to be spelt exactly `intended_use` and appear only once, because the server and the browser read case variants and repeated keys differently.
+
 ## Signing
 
 <div class="responsive-table-wrapper">
@@ -288,7 +307,7 @@ Every new build returns a one-time update code, shown exactly once. Quote it on 
 
 Every build ships an exported `kiosk_config.json` file alongside the APK or AAB. This is the complete payload that produced the build, including the update code, useful for auditing the deployment or re-importing into a future build (paste it into the form's **Import config** field to pre-populate every setting).
 
-The main layout, app, folder, wallpaper, settings, auto-launch and admin-escape keys are documented inline above. The export also carries build-time fields such as `app_name`, `theme_color`, `output_format`, `sign_mode` and `update_code`, and the file is available via `/api/kiosk-config/{id}` while the build artefacts are still live.
+The main layout, app, folder, wallpaper, settings, auto-launch and admin-escape keys are documented inline above. The export also carries build-time fields such as `app_name`, `theme_color`, `intended_use`, `output_format`, `sign_mode` and `update_code`, and the file is available via `/api/kiosk-config/{id}` while the build artefacts are still live.
 
 Because the export contains the update code, treat it as sensitive. Anyone with that file can rebuild against the same package name while the package registry entry exists.
 

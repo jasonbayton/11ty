@@ -37,7 +37,7 @@ If you're having issues building, deploying or running a KIOSK APP GENERATOR bui
 : Build jobs run through a shared queue. The result panel reports the number of jobs ahead and an estimated wait based on recent build times. If the position is not changing after several minutes, wait before resubmitting; identical in-flight builds are deduplicated so repeated clicks usually return the same job.
 
 **Imported config fails validation**
-: `kiosk_config.json` is validated against KAG's schema. Check for row or column values outside the current grid, duplicate app/folder cells, folder entries with fewer than 2 or more than 9 apps, invalid package names, and unsupported enum values. If a hand-edited field appears to do nothing, check the key spelling; unknown JSON keys are ignored by the parser. Import the last known-good export and make the same change through the form first.
+: `kiosk_config.json` is validated against KAG's schema. Check for row or column values outside the current grid, duplicate app/folder cells, folder entries with fewer than 2 or more than 9 apps, invalid package names, and unsupported enum values. If a hand-edited field appears to do nothing, check the key spelling; unknown JSON keys are ignored by the parser. The exception is `intended_use`, which has to be spelt exactly and appear once, and must be `kiosk` or `launcher`. Import the last known-good export and make the same change through the form first.
 
 ## Runtime issues
 
@@ -55,6 +55,9 @@ If you're having issues building, deploying or running a KIOSK APP GENERATOR bui
 
 **Tiles launch outside kiosk mode, but not once lock task is enabled**
 : The target app packages are probably not allowlisted for lock task. Allowlist the KAG package and every app it can launch, including apps inside folders. In AMAPI, the launcher itself should be installed as the kiosk app or custom launcher, and the target packages should be installed with a force-install style install type. In a custom DPC, include all launchable packages in `setLockTaskPackages`.
+
+**Users can't open the notification shade under the AMAPI `KIOSK` role**
+: Check three things. The launcher has to be a Device kiosk build (see [intended use](/projects/kiosk-app-generator/support/supported-configurations/#intended-use)); launchers built before 2.4.0, or as Device launcher, aren't started in lock task under the role, so the role's status bar block stays and `kioskCustomization` doesn't apply. Rebuild with your update code to fix that. Then `kioskCustomization.statusBar` has to be `NOTIFICATIONS_AND_SYSTEM_INFO_ENABLED`, and the home button has to be on (`systemNavigation` `HOME_BUTTON_ONLY` or `NAVIGATION_ENABLED`), because AMAPI doesn't apply the status bar setting while the home button is disabled.
 
 **Wallpaper doesn't render**
 : For bundled wallpapers, confirm the file is a valid JPEG, PNG or WebP and under 8 MiB. For URL wallpapers, use HTTPS and confirm the device can reach the host without captive portal or proxy prompts. The launcher caches runtime wallpapers; change the URL or clear app data if you need to force a refetch during testing.
@@ -82,7 +85,7 @@ KAG produces the launcher surface; the apps it tiles must be deployed independen
 
 **Device lock-down is your EMM's job**
 
-KAG does not enforce lock-task mode, block other launchers, or hide the navigation bar. Those behaviours come from your EMM's kiosk policy. KAG is the surface; the lock-down is the policy.
+KAG does not allowlist itself for lock task, block other launchers, or hide the navigation bar. Those behaviours come from your EMM's kiosk policy. A Device kiosk build asks Android to start it in lock task once the policy allowlists it, but which apps are allowed and which lock task features are on is still up to the policy.
 
 **Update code rejected when rebuilding**
 
