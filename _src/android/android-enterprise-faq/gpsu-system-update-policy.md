@@ -33,6 +33,8 @@ This means:
 
 Administrators can still use compliance policies to **check** that devices have current Mainline modules installed, but cannot directly **control** the timing of their installation.
 
+This includes commonly asked-about components such as Android System WebView, which is delivered as a Mainline module on Android 10 and later. WebView updates are not subject to system update policies, freeze periods, or maintenance windows.
+
 OTA system updates (full Android version upgrades and monthly security patches) continue to respect system update policies as before.
 
 For more details, see [Google Play System Updates and Android Enterprise](/android/gpsu-system-update/).
