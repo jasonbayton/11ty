@@ -60,6 +60,8 @@ On success, the command returns the ICC ID of the installed profile.
 
 Deletes an eSIM profile from the device. Requires the `iccId` of the profile to remove.
 
+Note: `REMOVE_ESIM` is not supported on company-owned work profile (COPE) devices running Android 16 QPR2 or QPR3. This is a known platform limitation documented in the September 2026 AMAPI release notes.
+
 ### REQUEST_DEVICE_INFO
 
 Retrieves the device EID on personally-owned devices (Android 13+), where EID is not automatically reported. The user is prompted to approve disclosure - they can decline.
