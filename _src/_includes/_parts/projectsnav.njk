@@ -7,9 +7,13 @@
     <a href="{{ entry.url }}" {% if entry.url == page.url %} class="active"{% endif %}>{{ entry.title }}</a>
     {% if entry.children.length %}
       <ul>
-        {% if entry.title == "Release notes" %}
-          {# Sort children by published (descending) #}
+        {% if entry.releaseNotesGroup or (entry.title == "Release notes" and not entry.releaseNotesOverview) %}
+          {# Grouped release histories use their own version order. #}
+          {% if entry.releaseNotesGroup %}
+          {% set sortedChildren = entry.children | sort(false, false, 'releaseOrder') | reverse %}
+          {% else %}
           {% set sortedChildren = entry.children | sort(false, false, 'published') | reverse %}
+          {% endif %}
           {% set count = 0 %}
           {% for child in sortedChildren %}
             {% if count < 5 and not child.hidden %}

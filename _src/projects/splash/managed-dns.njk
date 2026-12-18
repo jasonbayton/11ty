@@ -1,0 +1,118 @@
+---
+title: MANAGED DNS for Android Enterprise
+date: '2026-12-17'
+status: publish
+author: Jason Bayton
+excerpt: DNS filtering for your Android estate, configured through your existing EMM.
+type: page
+layout: managed-dns-splash.njk
+permalink: /projects/splash/managed-dns/
+---
+<div class="dns-masthead">
+  <a class="dns-brand" href="/projects/managed-dns/" aria-label="Managed DNS technical documentation">
+    {% include "_src/_includes/_assets/img/bayton_logos/managed_dns_hero.svg" %}
+  </a>
+</div>
+
+<section class="dns-hero impactful-layout" aria-labelledby="dns-heading">
+  <div class="dns-hero-copy">
+    <h1 id="dns-heading">DNS filtering for <span>your Android estate.</span></h1>
+    <p class="dns-intro">Decide which domains your devices can resolve. Deploy MANAGED DNS through your existing EMM, with filtering delivered through Android Private DNS.</p>
+    <div class="dns-actions">
+      <a class="dns-button dns-button-primary" href="https://app.dns.mobile.management/signup/">Create your tenant <span aria-hidden="true">↗</span></a>
+      <a class="dns-button" href="/projects/managed-dns/support/getting-started/">Deployment guide <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="grid padding-top-200">
+      <a class="grid-align-center" href="#emm-policy">Learn more <span class="material-symbols-outlined" aria-hidden="true">arrow_circle_down</span></a>
+    </div>
+  </div>
+  <figure class="dns-hero-visual">
+    <div class="dns-phone dns-phone-back">
+      <div class="dns-phone-screen">
+        <img src="https://play-lh.googleusercontent.com/H2IG8nnGqkw_kpBNQTulwN0WEbcvy5Qj1pcrY-KDxi2_t1xIB6TfYOWqZydek42e69WdsoaQF3EzumiO2ByT1Q=w1080" width="1080" height="2160" alt="Managed DNS app showing Updating while the organisation's settings are applied.">
+      </div>
+    </div>
+    <div class="dns-phone dns-phone-front">
+      <div class="dns-phone-screen">
+        <img src="https://play-lh.googleusercontent.com/VUafr5xdhlQoGZo6OMPdHMorkXIqPFbTVgujqeb-PDeocNx1eGQDveS7dWOw2QNH2qXcNMwexYg8evtUEiQzcyk=w1080" width="1080" height="2160" fetchpriority="high" alt="Managed DNS app showing Protected, with Check now and Details for IT below.">
+      </div>
+    </div>
+  </figure>
+</section>
+
+{% include "_src/_includes/_parts/managed-dns-separator.njk" %}
+
+<section class="dns-feature service-item grid grid-column-2-1 grid-column-mobile-1 grid-gap-60 padding-top-200 padding-mobile-top-100" id="emm-policy" aria-labelledby="emm-heading">
+  <div class="dns-feature-copy service-text">
+    <h2 id="emm-heading">Keep DNS policy where you manage your devices.</h2>
+    <p>Set domain rules through managed configuration. Use a blocklist to restrict selected domains, or an allowlist for devices that only need a defined set of services.</p>
+    <p>Give staff handsets and customer-facing kiosks their own profiles. Devices sharing a profile should receive the same configuration; the service selects the effective policy using the profile's consensus settings.</p>
+    <p><a href="/projects/managed-dns/support/getting-started/#install-the-app-and-set-managed-configuration">View configuration options</a></p>
+  </div>
+  <figure class="dns-policy-visual">
+    <div class="dns-policy-source"><span class="material-symbols-outlined" aria-hidden="true">tune</span><div><strong>Your EMM</strong><span>Managed configuration</span></div></div>
+    <div class="dns-policy-branches" aria-hidden="true"></div>
+    <div class="dns-profile-pair">
+      <div class="dns-profile"><span class="material-symbols-outlined" aria-hidden="true">smartphone</span><h3>Staff handsets</h3><p>Blocklist</p><span class="dns-rule">Block selected domains</span></div>
+      <div class="dns-profile"><span class="material-symbols-outlined" aria-hidden="true">point_of_sale</span><h3>Customer kiosks</h3><p>Allowlist</p><span class="dns-rule">Allow required services</span></div>
+    </div>
+  </figure>
+</section>
+
+{% include "_src/_includes/_parts/managed-dns-separator.njk" %}
+
+<section class="dns-feature dns-feature-status service-item grid grid-column-2-1 grid-column-mobile-1 grid-gap-60 padding-top-200 padding-mobile-top-100" aria-labelledby="status-heading">
+  <figure class="dns-status-visual">
+    <div class="dns-phone dns-phone-status">
+      <div class="dns-phone-screen">
+        <img src="https://play-lh.googleusercontent.com/GGhxKwqHyQ8JDlmgC9bS-RIOsHe5WD3QFUDt46abl3nA7ufVMiUl207nrRrlTj0IoW2KzA6C9E5xNxxF2gyG1w=w1080" width="1080" height="2160" loading="lazy" alt="Managed DNS showing Not protected because Private DNS is not set on this device, with a prompt to contact the administrator.">
+      </div>
+    </div>
+  </figure>
+  <div class="dns-feature-copy service-text">
+    <h2 id="status-heading">Know whether filtering is working.</h2>
+    <p>The app checks the resolver on the current network. Users see a plain-language status; administrators can open <strong>Details for IT</strong> for the Private DNS configuration, filtering state and last report.</p>
+    <dl class="dns-status-list">
+      <div><dt><span class="dns-dot dns-dot-green" aria-hidden="true"></span>Protected</dt><dd>Filtering confirmed through the system resolver.</dd></div>
+      <div><dt><span class="dns-dot dns-dot-orange" aria-hidden="true"></span>Updating</dt><dd>Settings are being applied or checked.</dd></div>
+      <div><dt><span class="dns-dot dns-dot-red" aria-hidden="true"></span>Not protected</dt><dd>Protection cannot be confirmed, or configuration needs attention.</dd></div>
+    </dl>
+    <p class="dns-small">Keyed app states can also feed results back to your EMM, where supported.</p>
+    <p><a href="/projects/managed-dns/support/getting-started/#checking-a-device">Explore device checks</a></p>
+  </div>
+</section>
+
+{% include "_src/_includes/_parts/managed-dns-separator.njk" %}
+
+<section class="dns-admin grid grid-column-2 grid-column-mobile-1 grid-gap-60 padding-top-200 padding-mobile-top-100" aria-labelledby="admin-heading">
+  <div>
+    <h2 id="admin-heading">One tenant.<br>Your device profiles.</h2>
+  </div>
+  <div>
+    <p>The Dashboard gives you a place to view enrolled devices and profiles, rotate credentials and manage tenant settings. Day-to-day filtering policy stays in your EMM.</p>
+    <p><a href="https://app.dns.mobile.management/dashboard">Open the Dashboard</a></p>
+  </div>
+</section>
+
+{% include "_src/_includes/_parts/managed-dns-separator.njk" %}
+
+<section class="dns-rollout padding-top-200 padding-mobile-top-100" aria-labelledby="rollout-heading">
+  <h2 id="rollout-heading">Get started in three steps</h2>
+  <ol class="dns-steps">
+    <li><span aria-hidden="true">01</span><h3>Create your tenant</h3><p>Register your organisation and save the credentials supplied at sign-up.</p></li>
+    <li><span aria-hidden="true">02</span><h3>Deploy and enrol</h3><p>Install the app through managed Google Play. Supply its enrolment key, profile hostname and rules through your EMM.</p></li>
+    <li><span aria-hidden="true">03</span><h3>Apply Private DNS</h3><p>Confirm app enrolment first. Then set the matching Private DNS hostname and check filtering on your pilot devices.</p></li>
+  </ol>
+</section>
+
+{% include "_src/_includes/_parts/managed-dns-separator.njk" %}
+
+<section class="dns-final padding-top-200 padding-mobile-top-100" aria-labelledby="start-heading">
+  <h2 id="start-heading">Put it to work<br>in your estate.</h2>
+  <p>Create your tenant, then follow the deployment guide for your pilot.</p>
+  <div class="dns-actions">
+    <a class="dns-button dns-button-primary" href="https://app.dns.mobile.management/signup/">Create your tenant <span aria-hidden="true">↗</span></a>
+    <a class="dns-button" href="/projects/managed-dns/support/getting-started/">Read the guide <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="dns-resource-links"><a href="https://play.google.com/store/apps/details?id=org.bayton.manageddns">Get the app</a><a href="/projects/managed-dns/release-notes/">Release notes</a><a href="/contact/">Ask about your deployment</a></div>
+</section>

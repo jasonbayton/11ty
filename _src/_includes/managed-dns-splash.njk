@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    {% include "./_parts/head.njk" %}
+    <link rel="stylesheet" href="/css/managed-dns-splash.css">
+  </head>
+  <body>
+    <header>{% include "./_parts/header.njk" %}</header>
+    <main id="main-content" class="dns-splash">
+      {{ content | safe }}
+    </main>
+    <footer>{% include "./_parts/footer.njk" %}</footer>
+    {% include "./_parts/mika-widget.njk" %}
+  </body>
+</html>
