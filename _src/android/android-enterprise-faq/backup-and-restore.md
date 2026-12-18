@@ -41,6 +41,8 @@ AMAPI now includes a [`backupService`](https://developers.google.com/android/man
 
 Setting `BACKUP_SERVICE_ENABLED` allows users to back up and restore device data through the Android backup service, including app data, call history, contacts, device settings, SMS messages, and photos/videos (if opted in). This closes a long-standing functional gap between AMAPI and custom DPC.
 
+With backup enabled, users can also restore data from a previous device at any time after initial setup - not just during provisioning. This "Restore Anytime" capability means that if a user receives a new fully managed device and completes setup without transferring data, they can still restore from the old device later through Settings, as long as both devices use the same managed Google account and the same EMM.
+
 AMAPI also logs a `BackupServiceToggledEvent` in security logs (added April 2025), which records when the backup service state changes on a device.
 
 ## Work profile
