@@ -3307,18 +3307,6 @@
       }
     ]
   },
-  "com.google.android.apps.agentunderstander": {
-    "appName": "Agent Understander",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "Google",
-        "model": "Pixel 10 Pro",
-        "os": "37"
-      }
-    ]
-  },
   "com.hotwav.update": {
     "appName": "Aggiornamento firmware",
     "userFacing": false,
@@ -14583,6 +14571,18 @@
         "make": "XREAL",
         "model": "Android XR Puck",
         "os": "34"
+      }
+    ]
+  },
+  "com.google.android.nas": {
+    "appName": "Android-meldingsassistent",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
       }
     ]
   },
@@ -82909,18 +82909,6 @@
       }
     ]
   },
-  "com.google.android.nas": {
-    "appName": "com.google.android.apps.miphone.nas.NasApplication",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "Google",
-        "model": "Pixel 10 Pro",
-        "os": "37"
-      }
-    ]
-  },
   "com.google.android.apps.nexuslauncher.auto_generated_rro_vendor__": {
     "appName": "com.google.android.apps.nexuslauncher.auto_generated_rro_vendor__",
     "userFacing": false,
@@ -87063,11 +87051,6 @@
         "make": "Google",
         "model": "Pixel 9a",
         "os": "35"
-      },
-      {
-        "make": "Google",
-        "model": "Pixel 10 Pro",
-        "os": "37"
       },
       {
         "make": "Google",
@@ -176532,6 +176515,18 @@
       }
     ]
   },
+  "com.google.android.apps.agentunderstander": {
+    "appName": "Gemini Understander",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
+      }
+    ]
+  },
   "com.pri.smart": {
     "appName": "Gene",
     "userFacing": false,
@@ -230473,18 +230468,6 @@
         "make": "HONOR",
         "model": "LLY-LX3",
         "os": "34"
-      }
-    ]
-  },
-  "com.google.android.multipacprocessor": {
-    "appName": "MultiPacProcessor",
-    "userFacing": false,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "Google",
-        "model": "Pixel 10 Pro",
-        "os": "37"
       }
     ]
   },
@@ -288566,6 +288549,18 @@
       }
     ]
   },
+  "com.google.android.scheduling.ui": {
+    "appName": "Scheduling UI",
+    "userFacing": false,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
+      }
+    ]
+  },
   "com.oneplus.opscout": {
     "appName": "Scout",
     "userFacing": false,
@@ -331216,12 +331211,12 @@
         "name": "com.google.android.networkstack.tethering.overlay"
       },
       {
-        "locale": "en-us-u-fw-sat",
-        "name": "TetheringConfigOverlay"
-      },
-      {
         "locale": "nl-nl",
         "name": "com.google.android.networkstack.tethering.overlay"
+      },
+      {
+        "locale": "en-us-u-fw-sat",
+        "name": "TetheringConfigOverlay"
       },
       {
         "locale": "en-nl",
@@ -331371,6 +331366,11 @@
         "make": "HOTWAV",
         "model": "TAB R9 Pro",
         "os": "34"
+      },
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
       },
       {
         "make": "HMD Global",
@@ -353460,6 +353460,11 @@
       }
     ],
     "devices": [
+      {
+        "make": "Google",
+        "model": "Pixel 10 Pro",
+        "os": "37"
+      },
       {
         "make": "ASUS",
         "model": "ASUS Googlebook 14",
