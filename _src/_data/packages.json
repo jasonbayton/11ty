@@ -144184,23 +144184,6 @@
       }
     ]
   },
-  "com.tracfone.preload.accountservices": {
-    "appName": "Device Pulse",
-    "userFacing": true,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "motorola",
-        "model": "moto g - 2025",
-        "os": "36"
-      },
-      {
-        "make": "motorola",
-        "model": "moto g power - 2025",
-        "os": "36"
-      }
-    ]
-  },
   "com.samsung.android.sm.devicesecurity": {
     "appName": "Device security",
     "userFacing": false,
@@ -231995,20 +231978,8 @@
       }
     ]
   },
-  "com.sasktel.mysasktel": {
-    "appName": "mySASKTEL",
-    "userFacing": true,
-    "additionalLocales": [],
-    "devices": [
-      {
-        "make": "samsung",
-        "model": "SM-F966W",
-        "os": "37"
-      }
-    ]
-  },
   "com.tracfone.generic.mysites": {
-    "appName": "MySites",
+    "appName": "MyHub",
     "userFacing": true,
     "additionalLocales": [],
     "devices": [
@@ -232021,6 +231992,18 @@
         "make": "motorola",
         "model": "moto g power - 2025",
         "os": "36"
+      }
+    ]
+  },
+  "com.sasktel.mysasktel": {
+    "appName": "mySASKTEL",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "samsung",
+        "model": "SM-F966W",
+        "os": "37"
       }
     ]
   },
@@ -337994,6 +337977,23 @@
         "make": "Lenovo",
         "model": "TB328FU",
         "os": "31"
+      }
+    ]
+  },
+  "com.tracfone.preload.accountservices": {
+    "appName": "Value Services",
+    "userFacing": true,
+    "additionalLocales": [],
+    "devices": [
+      {
+        "make": "motorola",
+        "model": "moto g - 2025",
+        "os": "36"
+      },
+      {
+        "make": "motorola",
+        "model": "moto g power - 2025",
+        "os": "36"
       }
     ]
   },
