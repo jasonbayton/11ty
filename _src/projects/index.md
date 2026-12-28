@@ -169,6 +169,25 @@ It is for estates that need documents available inside a managed app, stored pri
 </div>
 <div class="project-description">
 
+## WALLPAPER APP GENERATOR
+
+PAG produces signed Android apps that set the wallpaper on managed devices, and put it back at the next restart if someone changes it. Use an image URL, build the image into the app, or both.
+
+Change the wallpaper later from your EMM, without rebuilding the app.
+
+<a class="button" href="wallpaper-app-generator">Check it out</a>
+
+</div>
+
+<!--  -->
+
+<div class="project-image">
+
+{% include "../_includes/_assets/img/bayton_logos/app_generator_hero.svg" %}
+
+</div>
+<div class="project-description">
+
 ## KIOSK APP GENERATOR
 
 KAG is a browser-based tool that produces signed, deployable multi-app launcher APKs and AABs for managed Android devices. Replace the system home screen on an estate of dedicated devices with a tiled layout of just the apps your users need, themed and wallpapered to match.
