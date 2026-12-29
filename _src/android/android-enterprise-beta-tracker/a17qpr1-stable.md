@@ -23,7 +23,7 @@ An entirely new data leak prevention (DLP) framework arrives, giving DPC apps th
 
 This mirrors the DLP capability that Chrome Enterprise already offers on ChromeOS devices, where `DataLeakPreventionRulesList` restricts clipboard, screenshot, printing, and file transfers by URL pattern. The Android implementation works by app rather than by URL, but the enforcement model is the same.
 
-All DLP framework classes are present. Note that in this build the server-side `setDataLeakPreventionRules()` has an empty implementation and `getDataLeakPreventionRules()` returns null - the API surface is defined but rule enforcement is not yet functional.
+All DLP framework classes are present. Note that in this build the server-side `setDataLeakPreventionRules()` returns immediately and `getDataLeakPreventionRules()` returns null because the controlling `enableDataLeakPrevention` flag is off - the API surface is defined and the implementation exists behind the flag, but rule enforcement is not yet functional.
 
 ### Policy Engine V2
 
@@ -48,15 +48,15 @@ All policy streamlining flags are provisional.
 
 ### Multi-user managed device progress
 
-The `provisionMultiUserManagedUser()` public wrapper is new (delegating to the pre-existing `provisionMultiuserManagedUser`). A new `STATUS_INCOMPATIBLE_OS_BUILD` error code (19) handles the case where the OS build does not support multi-user provisioning.
+The `provisionMultiuserManagedUser()` public wrapper is new (delegating to the internal implementation). A new `STATUS_INCOMPATIBLE_OS_BUILD` error code (19) handles the case where the OS build does not support multi-user provisioning.
 
 Both ManagedProvisioning and DevicePolicyPrebuilt (CloudDPC) contain MUM provisioning code paths behind feature gates, though no dedicated MUM-specific activity or intent filter is declared in either manifest.
 
-A new kiosk user type (`USER_TYPE_FULL_KIOSK`) and admin status change broadcast (`ACTION_USER_ADMIN_STATUS_CHANGED`) also ship, supporting the multi-user device model.
+A new dedicated task user type (`USER_TYPE_FULL_DEDICATED_TASK`, behind the `kioskUser` flag) and admin status change broadcast (`ACTION_USER_ADMIN_STATUS_CHANGED` in UserManager, behind the `userAdminStatusChangedBroadcast` flag) also ship, supporting the multi-user device model.
 
 ### Scoped certificate management
 
-Certificate key pair operations `removeKeyPair` and `hasKeyPair` gain a `scope` parameter (the `generateKeyPair` scoped overload pre-existed). The server-side implementations (`removeKeyPairWithScope`, `hasKeyPairWithScope`, `generateKeyPairWithScope`) all throw `UnsupportedOperationException` in this build - the API surface is defined but scoped certificate management is not yet functional.
+Certificate key pair operations `removeKeyPair` and `hasKeyPair` gain a `scope` parameter (the `generateKeyPair` scoped overload pre-existed). The server-side implementations (`removeKeyPairWithScope`, `hasKeyPairWithScope`, `generateKeyPairWithScope`) all throw `UnsupportedOperationException` in this build because the `enableDeviceCertificates` flag is off - the API surface is defined and full KeyChain scope management exists behind the flag, but scoped certificate management is not yet functional.
 
 ### Policy transparency callbacks
 
@@ -93,4 +93,4 @@ Eight flags have been removed entirely, confirming their features are now uncond
 
 ### AOSP source status
 
-Android 17 base source is available in AOSP (`android17-release` branch). QPR1 source has not yet been published - Google's 2026 AOSP schedule targets Q2 and Q4, so the Q4 drop is expected to include QPR1 source.
+Android 17 base source is available in AOSP (`android17-release` branch). QPR2 source was published in early December 2026 as the `android17-qpr2-release` branch, which includes QPR1 content. All claims in this post have been corroborated against AOSP source - flag-gated behaviour described above is confirmed in the source.

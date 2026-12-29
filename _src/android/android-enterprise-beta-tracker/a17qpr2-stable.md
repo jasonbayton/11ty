@@ -15,7 +15,7 @@ eleventyNavigation:
 
 **Track:** QPR2 Stable | **Predecessor:** [QPR1 Stable (CP3A.261005.005)](/android/android-enterprise-beta-tracker/a17qpr1-stable/) | **Next milestone:** QPR3 stable (March 2027)
 
-The second quarterly platform release for Android 17 ships to Pixel devices with the November 2026 security patch, arriving a month earlier than the typical December QPR cadence. This builds on four months of QPR2 beta development. The headline is the graduation of the `policyStreamlining` master flag - the foundation for AMAPI-aligned typed policy management is now enabled on stable builds for the first time. DLP expands into a system service (framework surface present, server stubs not yet functional), network logging gains a streaming API surface, and 29 new feature flags bring the total to 157.
+The second quarterly platform release for Android 17 ships to Pixel devices with the November 2026 security patch, arriving a month earlier than the typical December QPR cadence. This builds on four months of QPR2 beta development. The headline is the graduation of the `policyStreamlining` master flag - the foundation for AMAPI-aligned typed policy management is now enabled on stable builds for the first time. DLP expands into a system service (framework surface present, server implementations flag-gated), network logging gains a streaming API surface, and 29 new feature flags bring the total to 157.
 
 ### Policy streamlining goes live (shipped)
 
@@ -41,13 +41,13 @@ The DLP framework, which shipped as a skeleton in QPR1, expands with new classes
 - Print job DLP enforcement
 - UI handling modes (silent, system-owned, caller-owned) for controlling how DLP blocks are presented
 
-New DPC-facing APIs `setDataLeakPreventionRules()` and `getDataLeakPreventionRules()` are present in the client API, but the server implementations are stubs in this build (setter is empty, getter returns null). The DLP event model has been enriched with timestamps, rule IDs, source/destination tracking, transfer actions, and enforcement verdicts.
+New DPC-facing APIs `setDataLeakPreventionRules()` and `getDataLeakPreventionRules()` are present in the client API. In the shipped binary the server-side setter returns immediately and the getter returns null because the controlling `enableDataLeakPrevention` flag is off - full implementations exist behind the flag in AOSP source. The DLP event model has been enriched with timestamps, rule IDs, source/destination tracking, transfer actions, and enforcement verdicts.
 
 This closely mirrors Chrome Enterprise's `DataLeakPreventionRulesList` capability for controlling clipboard, screenshot, printing, and file transfers. The Android implementation works by app rather than by URL, but the enforcement model (allow/block/redact with reporting) is the same.
 
 ### Network log streaming (provisional)
 
-A network log streaming API surface arrives alongside the existing batch polling model. `setNetworkLogEventCallback()` and `clearNetworkLogEventCallback()` are present in the client API, but the server implementation is an empty stub in this build - `retrieveNetworkLogs()` batch retrieval remains the functional path. This is gated by `networkLogStreamingEnabled` (provisional, false).
+A network log streaming API surface arrives alongside the existing batch polling model. `setNetworkLogEventCallback()` and `clearNetworkLogEventCallback()` are present in the client API. In the shipped binary the server implementation is inactive because `networkLogStreamingEnabled` is off (provisional, false) - AOSP source shows a full streaming implementation behind the flag that delegates to the network logging handler. `retrieveNetworkLogs()` batch retrieval remains the functional path.
 
 ### Eight graduated flags (shipped)
 
@@ -81,12 +81,12 @@ The flag count grows from 128 (QPR1 stable) to 157. By category:
 
 Nine new methods on DevicePolicyManager (one removed):
 
-- **Network logging** - `setNetworkLogEventCallback()` and `clearNetworkLogEventCallback()` for streaming delivery (server stub empty in this build)
-- **DLP** - `setDataLeakPreventionRules()` and `getDataLeakPreventionRules()` for admin-defined data leak prevention rules (server stubs in this build)
-- **COPE** - `isOrganizationOwnedManagedProfileProvisioningSupported()` for checking COPE provisioning support (server throws `UnsupportedOperationException` in this build)
+- **Network logging** - `setNetworkLogEventCallback()` and `clearNetworkLogEventCallback()` for streaming delivery (flag-gated, inactive in shipped binary)
+- **DLP** - `setDataLeakPreventionRules()` and `getDataLeakPreventionRules()` for admin-defined data leak prevention rules (flag-gated, inactive in shipped binary)
+- **COPE** - `isOrganizationOwnedManagedProfileProvisioningSupported()` for checking COPE provisioning support (throws `UnsupportedOperationException` while `singleUserDeviceManagementModesConfigEnabled` is off)
 - **eSIM** - `isOutgoingEsimTransferAllowed()` replaces the old `isOutgoingTransferAllowedForSubscription()` (removed)
-- **Security logging** - `reportUserLoginAttempt()` for recording login success/failure (server stub empty in this build)
-- **Policy subscriptions** - `addResolvedPerUserPolicyCallback()` and `removeResolvedPerUserPolicyCallback()` for subscribing to per-user policy changes
+- **Security logging** - `reportUserLoginAttempt()` for recording login success/failure (flag-gated, inactive in shipped binary)
+- **Policy subscriptions** - `addResolvedPerUserPolicyCallback()` and `removeResolvedPerUserPolicyCallback()` for subscribing to per-user policy changes (throw `UnsupportedOperationException` while `policyStreamliningSubscriptions` is off)
 
 ### Multi-user device management progress
 
@@ -100,4 +100,4 @@ Security logging gains multi-user awareness with per-user log states, though the
 
 ### AOSP source status
 
-Android 17 base source is available in AOSP (`android-17.0.0_r1`). Neither QPR1 nor QPR2 source has been published despite both being stable. Google's Q4 2026 publishing window is closing.
+Android 17 base source is available in AOSP (`android-17.0.0_r1`). QPR2 source was published in early December 2026 as the `android17-qpr2-release` branch. All claims in this post have been corroborated against AOSP source - flag-gated behaviour described above is confirmed in the source (see stub clarifications).
