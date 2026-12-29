@@ -36,6 +36,9 @@ If you're having issues building, deploying or running a WEB APP GENERATOR build
 **The build appears stuck in the queue**
 : Build jobs run through a shared queue. The result panel reports the number of jobs ahead and an estimated wait based on recent build times. If the position is not changing after several minutes, wait before resubmitting; identical in-flight builds are deduplicated so repeated clicks usually return the same job.
 
+**This URL was refused: the site is not permitted by this generator**
+: The site, or a domain it belongs to, is on the [blocked domains list](https://gen.bayton.org/assets/blocked_domains.json). If you think that's a mistake, email [project-support@bayton.org](mailto:project-support@bayton.org).
+
 **Imported config fails validation**
 : `web_app_config.json` is strict. Check for hand-edited typos, unknown keys, unsupported enum values, and a missing or unsupported `version` field. Icons and keystores are intentionally not included in the export, so upload those again when rebuilding.
 
@@ -43,6 +46,12 @@ If you're having issues building, deploying or running a WEB APP GENERATOR build
 
 **App opens to a white screen**
 : The target URL returned a non-2xx status or failed to load. Open the URL in a desktop browser to confirm it loads. If it does, check whether any same-host resources (scripts, images, fonts) are blocked by CSP or by the wrapper's cleartext rules (cross-host HTTP resources are blocked when the target is HTTPS).
+
+**App shows "Site blocked"**
+: The site has been added to the [blocked domains list](https://gen.bayton.org/assets/blocked_domains.json) since the app was built. Apps built with 2.10.0 or later check it once a day. If you think it's a mistake, email [project-support@bayton.org](mailto:project-support@bayton.org). Once the site is removed from the list, the app opens it again by itself. That takes up to about 15 minutes with the app open.
+
+**App shows "Site unavailable"**
+: The URL is HTTP and plaintext HTTP is off. If your EMM sends a URL, change it to HTTPS, or check it isn't also sending `allow_http` as off. Your EMM can't turn plaintext HTTP on for an app built without it, so if the site is HTTP only you'll need to rebuild with **Allow plaintext HTTP** enabled.
 
 **App crashes on launch**
 : Rare. Usually caused by a malformed icon or an unsupported theme colour. Rebuild without the optional fields to confirm.
