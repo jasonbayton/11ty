@@ -39,6 +39,12 @@ URLs with embedded credentials are rejected. Use a managed network boundary or t
 
 If a server returns `304 Not Modified`, CAG treats the source as unchanged and keeps existing contacts for that source. That should not delete contacts.
 
+## Sources on the local network fail on Android 17
+
+Android 17 stops apps reaching the local network unless they've been given access. From 1.11.0 the app asks when it's opened, if one of its sources is there. Tap **Allow**, or grant `android.permission.ACCESS_LOCAL_NETWORK` from your EMM, which you'll want to do for unattended devices because a background sync can't ask. Until then, those sources fail with "Local network access has not been allowed for this app". Apps built before 1.11.0 never ask, so rebuild those with your update code.
+
+Addresses on the internet, or reached over mobile data or a VPN, aren't affected.
+
 ## CSV imports do not map correctly
 
 CAG detects common CSV headings, with or without spaces and punctuation. If your source uses custom column names, add a CSV mapping JSON object using CAG's canonical field names, for example:
@@ -70,7 +76,7 @@ If your EMM has ever sent the app a configuration, a rebuild doesn't add new sou
 - `verbose` in `logging`
 - `app_name` in `branding`
 
-The first three are `true` or `false`. Files supplied with builds from 1.9.0 are complete. Remove the `update_code` line from any of them before pushing it.
+The first three are `true` or `false`. Files supplied with builds from 1.9.0 are complete. Remove the `update_code` line from any of them before pushing it. It's the last line, so take out the comma at the end of the one before it as well, or the file isn't valid JSON.
 
 From 1.10.2, if you've written contacts directly in `config_json`, the whole of it has to be valid JSON. A comment, a missing quote or a semicolon where a comma should be is enough for the app to reject it, report `config_json_invalid` to your EMM, and carry on with the configuration it has. Run it through a JSON validator before you push it.
 
@@ -78,7 +84,7 @@ From 1.10.2, if you've written contacts directly in `config_json`, the whole of 
 
 `network_allow_http` is visible in managed configuration, but it can only work if the original build enabled cleartext support. If a build was created with HTTP disabled, rebuild with **Allow plain HTTP** enabled.
 
-The global accent colour is a flat managed-config key: use `branding_accent` with a valid `#rgb` or `#rrggbb` value. This path was validated through Android's managed-configuration APIs in CAG 1.0.19. If an invalid colour is pushed, the generated app falls back to its baked accent rather than failing to render. The display options `branding_theme_mode`, `branding_list_layout`, `branding_grouping`, and `branding_avatar` are also flat keys and lock the corresponding user setting when pushed.
+The global accent colour is a flat managed-config key: use `branding_accent` with a six-digit `#rrggbb` value. Short colours like `#abc` aren't accepted here. This path was validated through Android's managed-configuration APIs in CAG 1.0.19. If an invalid value is pushed, the app rejects that configuration and carries on with the last one it accepted. If it has never accepted one, it doesn't sync until you fix it. The display options `branding_theme_mode`, `branding_list_layout`, `branding_grouping`, and `branding_avatar` are also flat keys and lock the corresponding user setting when pushed.
 
 ## Managed contacts remain after changing account name
 
@@ -101,4 +107,4 @@ From 1.10.1, **Last successful** only moves when every enabled source syncs. If 
 - **Failed** - the app couldn't fetch or read it. Any contacts it already had stay on the device, and for a URL source you can see when they were last fetched.
 - **Pending** - the app has no successful fetch on record for this URL. You'll see it for a new or changed source, and after updating from an earlier version. With **Wi-Fi only** on, background syncs wait for an unmetered network.
 
-Compatible EMMs can also receive keyed app-state status without contact payloads.
+Compatible EMMs can also receive keyed app states. Those say whether the configuration was accepted, and whether role activation worked. They don't report sync results or contain any contacts.

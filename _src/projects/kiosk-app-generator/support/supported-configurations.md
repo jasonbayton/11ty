@@ -22,7 +22,7 @@ eleventyNavigation:
 Default behaviour heads-up
 </div>
 
-Out of the box, the launcher renders an empty 4x5 grid in auto orientation with no apps and the system Settings surface hidden. If no wallpaper is uploaded and no theme colour is explicitly chosen, KAG renders a default procedural gradient wallpaper. Apps are not bundled into the launcher; they're referenced by package name and must be installed separately on the target devices, typically by your EMM.
+Out of the box, the launcher has a 4x5 grid in auto orientation, with the system Settings surface hidden. You need to add at least one app before you can build it. If no wallpaper is uploaded and no theme colour is explicitly chosen, KAG renders a default procedural gradient wallpaper. Apps are not bundled into the launcher; they're referenced by package name and must be installed separately on the target devices, typically by your EMM.
 
 </div>
 
@@ -35,7 +35,7 @@ The following configurations are available for KIOSK APP GENERATOR:
 | Field | Description | Type | Form key | Default |
 |-------|-------------|------|----------|---------|
 | Application name | User-visible name in the Android app list and EMM dashboard. Does not appear on the launcher surface itself | String | `app_name` | (required) |
-| Application icon | PNG, auto-rescaled to launcher icon densities. Default app-gen Bayton mark if omitted | File | `icon` | (none) |
+| Application icon | PNG or JPEG, up to 5 MiB and 4,096 x 4,096 pixels. Rescaled to launcher icon densities. Default app-gen Bayton mark if omitted | File | `icon` | (none) |
 | Theme colour | Splash background, status and navigation bar, and the tile accent on the launcher surface. Foreground contrast computed via WCAG luminance | Hex string | `theme_color` | `#ffffff` |
 | Banner text | Optional banner rendered above the tile grid. Useful for site name, deployment ID, or operator instructions | String | `banner_text` | (none) |
 
@@ -43,7 +43,7 @@ The following configurations are available for KIOSK APP GENERATOR:
 
 `theme_color` accepts `#rrggbb` or `#rgb`. If a wallpaper is visible, the wallpaper is the visual background; if no wallpaper is present, the theme colour becomes the launcher background and KAG adapts text and system-bar icon contrast automatically.
 
-`banner_text` is capped at 80 characters. It is intentionally short: it is for a site label, device role, deployment note, or simple instruction, not a full help document.
+`banner_text` is capped at 80 bytes, which is 80 plain English characters. Accented letters, other alphabets and emoji take two to four each. It is intentionally short: it is for a site label, device role, deployment note, or simple instruction, not a full help document.
 
 ## Layout
 
@@ -67,7 +67,7 @@ The browser form and scripted API submissions that omit `rows` and `cols` both s
 
 ## Apps
 
-The app list is submitted as part of the `config_json` payload (see [Configuration import / export](#configuration-import--export) below). Each app entry has the following shape:
+The app list is submitted as part of the `config_json` payload (see [Configuration import / export](#configuration-import-export) below). Each app entry has the following shape:
 
 <div class="responsive-table-wrapper">
 
@@ -137,18 +137,18 @@ Folder apps do not have their own row and column; they render in submission orde
 
 ## Wallpaper
 
-A wallpaper source can be a bundled image (uploaded with the build, served from the APK's assets) or a remote URL (fetched at runtime).
+A wallpaper source can be a bundled image (uploaded with the build, served from the APK's assets) or a remote URL (fetched at runtime). Set the URL as the **wallpaper address** when you build, or change it later with `wallpaper_url` in [managed configuration](#managed-configuration). Studio also has a set of gradients, which it bundles as an image.
 
 <div class="responsive-table-wrapper">
 
 | Field | Description | Type | Form key | Default |
 |-------|-------------|------|----------|---------|
-| Bundled wallpaper file | Image uploaded with the build. JPEG, PNG or WebP, up to 8 MiB | File | `wallpaper_file` | (none) |
-| Remote wallpaper URL | HTTPS URL fetched by the launcher at runtime. Cached for offline use thereafter | String | `wallpaper_url` | (none) |
+| Bundled wallpaper file | Image uploaded with the build. JPEG, PNG or WebP, up to 20 MiB | File | `wallpaper_file` | (none) |
+| Remote wallpaper URL | HTTPS URL fetched by the launcher at runtime, up to 10 MiB. Cached for offline use thereafter | String | `wallpaper_url` | (none) |
 
 </div>
 
-If an uploaded wallpaper is supplied, it is bundled into the APK. If a remote URL is supplied, the launcher fetches it on-device and caches it. If neither is supplied and no theme colour was explicitly selected, KAG draws the default procedural gradient wallpaper from a vector drawable. If neither is supplied and a theme colour was selected, KAG uses the colour-only background.
+If an uploaded wallpaper is supplied, it is bundled into the APK. If a remote URL is supplied, the launcher fetches it on-device and caches it. With both, the URL wins, and the bundled image shows until it has downloaded or if the download fails. If neither is supplied and no theme colour was explicitly selected, KAG draws the default procedural gradient wallpaper from a vector drawable. If neither is supplied and a theme colour was selected, KAG uses the colour-only background. In Studio, pick the crossed-out swatch to get that, as Sunset is selected by default and is bundled when there's a theme colour.
 
 ## Settings access
 
@@ -190,8 +190,8 @@ For day-to-day administration, the most useful managed configuration keys are th
 
 | Key | Description | Notes |
 |-----|-------------|-------|
-| `banner_text` | Changes the top-strip banner | Good for site name, device role, short operating instruction or deployment ID. Max 80 characters |
-| `wallpaper_url` | Changes the wallpaper at runtime | HTTPS only. Cached on-device, so change the URL when replacing the image |
+| `banner_text` | Changes the top-strip banner | Good for site name, device role, short operating instruction or deployment ID. Max 80 bytes |
+| `wallpaper_url` | Changes the wallpaper at runtime | HTTPS only. Cached on-device, so change the URL when replacing the image. An image on the local network needs `ACCESS_LOCAL_NETWORK` granted on Android 17 and later |
 | `theme_color` | Changes the solid-colour background fallback | Affects the post-splash background and system-bar tint. If a wallpaper is visible, the wallpaper wins visually. If the only wallpaper is KAG's default gradient, an EMM-pushed theme colour suppresses it and switches to a flat theme-colour background |
 | `rows`, `cols`, `orientation`, `icon_size`, `icon_grow_to_cell` | Changes the fixed launcher layout | Invalid values fall back to the generated default per key. Dense grids shrink tiles/icons to fit rather than scrolling. `icon_grow_to_cell` only has an effect with XL icons |
 | `autostart_enabled`, `autostart_package`, `autostart_grace_seconds` | Changes auto-launch behaviour | `autostart_enabled` can disable estate auto-launch without clearing the baked package. Grace accepts 1-60 seconds; 0 uses the runtime default of 10 seconds, unset uses the generated baseline, and out-of-range values fall back to the generated baseline. The target package still needs to be installed and lock-task allowed |
@@ -214,7 +214,7 @@ The advanced managed configuration keys are for replacing whole parts of the lau
 
 Typed managed-configuration overrides sit on top of `kiosk_config_json`. A common pattern is to build a clean baseline in the generator, export `kiosk_config.json`, paste it into the EMM as `kiosk_config_json`, then use typed fields for site-specific changes such as wallpaper, banner text or rows and columns.
 
-The `settings` bundle is treated as an override only when it contains at least one enabled value, including `use_managed_settings`. This avoids EMM consoles that auto-save every default value accidentally wiping the generated settings. If the goal is to turn every settings option off, use `kiosk_config_json` and set `"settings": { "enabled": false }` there.
+The `settings` bundle is treated as an override only when it contains at least one enabled value, including `use_managed_settings`. This avoids EMM consoles that auto-save every default value accidentally wiping the generated settings. To turn every settings option off, push a full `kiosk_config_json` with `"use_managed_settings": false` and `"settings": { "enabled": false }` in it. It has to be a complete config, so start from your export.
 
 When authoring folder or admin-app data manually, use the delivered bundle-array shape rather than the manifest wrapper shape. Each object carries its fields at the top level:
 
@@ -225,8 +225,9 @@ When authoring folder or admin-app data manually, use the delivered bundle-array
       "folder_name": "Tools",
       "folder_row": 1,
       "folder_col": 0,
+      "folder_background_color": "#204060",
       "folder_apps": [
-        { "folder_app_package": "com.android.settings" },
+        { "folder_app_package": "com.android.settings", "folder_app_label": "Settings" },
         { "folder_app_package": "com.google.android.deskclock" }
       ]
     }
@@ -282,12 +283,12 @@ Configs exported before 2.4.0 don't carry `intended_use` and build as Device kio
 
 </div>
 
-`sign_mode` accepts `bayton` (signed with Bayton's certificate, unique package name per build unless an update code is supplied), `release` (signed with the uploaded keystore), or `debug` (auto-signed with an Android debug key; sideload testing only).
+`sign_mode` accepts `bayton` (**Release signed** in the forms: Bayton's certificate, with a unique package name per build unless an update code is supplied), `release` (**Self-signed**: the keystore you upload), or `debug` (an Android debug key; sideload testing only).
 
 <div class="callout callout-blue">
 <div class="callout-heading">Update codes</div>
 
-Every new build returns a one-time update code, shown exactly once. Quote it on a future build to keep the same Android package name (required for EMM silent updates and for republishing to the same Managed Google Play listing). Only a SHA-256 hash is kept server-side, so the raw code cannot be recovered.
+Every new build returns a one-time update code, shown exactly once. Quote it on a future build to keep the same Android package name (required for EMM silent updates and for republishing to the same Managed Google Play listing). The server only keeps a hash of it. The code itself is also in the exported config. An update has to be signed with the same key as well, or Android refuses it.
 
 </div>
 
@@ -309,7 +310,9 @@ Every build ships an exported `kiosk_config.json` file alongside the APK or AAB.
 
 The main layout, app, folder, wallpaper, settings, auto-launch and admin-escape keys are documented inline above. The export also carries build-time fields such as `app_name`, `theme_color`, `intended_use`, `output_format`, `sign_mode` and `update_code`, and the file is available via `/api/kiosk-config/{id}` while the build artefacts are still live.
 
-Because the export contains the update code, treat it as sensitive. Anyone with that file can rebuild against the same package name while the package registry entry exists.
+The export never contains your images. Studio asks for an uploaded wallpaper again before it builds, and the classic form asks for it in the wallpaper field. A gradient you picked in Studio is recorded by name in `wallpaper.preset`, so Studio can bring it back. Files exported before 2.5.1 don't have that, so pick the gradient again.
+
+Because the export contains the update code, treat it as sensitive. Anyone with that file can rebuild against the same package name while the package registry entry exists. It has the admin password in it too, exactly as you typed it, even if you've since turned admin escape off. Change `update_code`, and `password` under `admin_escape`, to `""` before you send it to anyone, including me for support.
 
 ## Source archive
 
@@ -340,4 +343,4 @@ These are the service surfaces integration work would build around:
 
 </div>
 
-Download links are intentionally short-lived. Build artefacts expire after first access and are purged after the retention window, so keep the exported config and update code with your deployment records.
+Download links are intentionally short-lived. Build artefacts are deleted 5 minutes after the first complete download, or after 24 hours, so keep the exported config and update code with your deployment records.

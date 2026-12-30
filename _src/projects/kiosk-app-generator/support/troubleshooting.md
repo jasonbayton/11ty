@@ -17,7 +17,7 @@ eleventyNavigation:
     title: Troubleshooting issues
 ---
 
-If you're having issues building, deploying or running a KIOSK APP GENERATOR build, the guidance below may help. If not, raise an issue at [github.com/baytonorg/kag/issues](https://github.com/baytonorg/kag/issues) or join the [BAYTON Discord](https://discord.gg/YUY7jAjayr).
+If you're having issues building, deploying or running a KIOSK APP GENERATOR build, the guidance below may help. If not, feel free to contact [project-support@bayton.org](mailto:project-support@bayton.org) or join the [BAYTON Discord](https://discord.gg/YUY7jAjayr).
 
 ## Build-time errors
 
@@ -31,7 +31,7 @@ If you're having issues building, deploying or running a KIOSK APP GENERATOR bui
 : Either the store password or the key password is incorrect. These are independent values; many keystores reuse the same value for both, but if yours doesn't, both must be supplied separately.
 
 **Build failed; check server logs for details**
-: A Gradle build step failed server-side. The reason isn't surfaced in the form response. Quote the **builder version** from the result page and the **job ID** from the URL when raising a support request so the failure can be traced.
+: The build failed for a reason the generator doesn't recognise. If it does recognise it, such as an icon it can't read or a wrong key password, you'll see that instead. [Get in touch](#reporting-an-issue) with the name of the app and when you built it so the failure can be traced.
 
 **The build appears stuck in the queue**
 : Build jobs run through a shared queue. The result panel reports the number of jobs ahead and an estimated wait based on recent build times. If the position is not changing after several minutes, wait before resubmitting; identical in-flight builds are deduplicated so repeated clicks usually return the same job.
@@ -60,7 +60,7 @@ If you're having issues building, deploying or running a KIOSK APP GENERATOR bui
 : Check three things. The launcher has to be a Device kiosk build (see [intended use](/projects/kiosk-app-generator/support/supported-configurations/#intended-use)); launchers built before 2.4.0, or as Device launcher, aren't started in lock task under the role, so the role's status bar block stays and `kioskCustomization` doesn't apply. Rebuild with your update code to fix that. Then `kioskCustomization.statusBar` has to be `NOTIFICATIONS_AND_SYSTEM_INFO_ENABLED`, and the home button has to be on (`systemNavigation` `HOME_BUTTON_ONLY` or `NAVIGATION_ENABLED`), because AMAPI doesn't apply the status bar setting while the home button is disabled.
 
 **Wallpaper doesn't render**
-: For bundled wallpapers, confirm the file is a valid JPEG, PNG or WebP and under 8 MiB. For URL wallpapers, use HTTPS and confirm the device can reach the host without captive portal or proxy prompts. The launcher caches runtime wallpapers; change the URL or clear app data if you need to force a refetch during testing.
+: For bundled wallpapers, confirm the file is a valid JPEG, PNG or WebP and no more than 20 MiB. For URL wallpapers, use HTTPS and confirm the device can reach the host without captive portal or proxy prompts. If the image is on the local network, Android 17 and later need `android.permission.ACCESS_LOCAL_NETWORK` granted. Launchers built with 2.5.0 or later ask for it, but on an unattended kiosk grant it from your EMM. The launcher caches runtime wallpapers; change the URL or clear app data if you need to force a refetch during testing.
 
 **Settings tile doesn't open the expected setting**
 : Android Settings intents are OEM-customised in many cases, and the AOSP intent KAG uses may not be supported on every device. If the relevant intent is broken on a target device, consider pairing with [MANAGED SETTINGS](/projects/managed-settings/) which provides per-OEM intent fallbacks for the same set of common settings.
@@ -89,7 +89,7 @@ KAG does not allowlist itself for lock task, block other launchers, or hide the 
 
 **Update code rejected when rebuilding**
 
-The update code is a one-time-issued, hashed-and-stored secret. Paste rather than retype to avoid whitespace contamination. Confirm you're using a KAG-minted code (WAG codes are intentionally rejected by KAG and vice versa). If the original package name has been removed from the registry, raise a support request with the job ID of the original build.
+The update code is a one-time-issued, hashed-and-stored secret. Paste rather than retype to avoid whitespace contamination. Confirm you're using a KAG-minted code (WAG codes are intentionally rejected by KAG and vice versa). If the original package name has been removed from the registry, raise a support request with the package name of the original build.
 
 **Configuration imports are best-effort against schema drift**
 
@@ -107,8 +107,7 @@ The source archive intentionally excludes signing credentials. A local `assemble
 
 Include in your support request:
 
-- The **job ID** from the result page (the random ID in the URL).
-- The **builder version** shown on the result page (also baked into the APK manifest as a meta-data tag).
-- The exported `kiosk_config.json` if possible; it's the cleanest format for capturing exactly what was submitted.
+- The **name of the file** you downloaded. It has the package name, the start of the job ID and the generator version in it. If the build failed, send the app name and the time instead.
+- The exported `kiosk_config.json` if possible, as it shows exactly what was submitted. **Change `update_code`, and `password` under `admin_escape`, to `""` first.** Anyone with your update code can build an app with your launcher's package name, and the password is in there as you typed it.
 
-Open issues at [github.com/baytonorg/kag/issues](https://github.com/baytonorg/kag/issues).
+Send it to [project-support@bayton.org](mailto:project-support@bayton.org).

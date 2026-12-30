@@ -17,7 +17,7 @@ eleventyNavigation:
     title: Troubleshooting issues
 ---
 
-If you're having issues building, deploying or running a WEB APP GENERATOR build, the guidance below may help. If not, raise an issue at [github.com/baytonorg/wag/issues](https://github.com/baytonorg/wag/issues) or join the [BAYTON Discord](https://discord.gg/YUY7jAjayr).
+If you're having issues building, deploying or running a WEB APP GENERATOR build, the guidance below may help. If not, feel free to contact [project-support@bayton.org](mailto:project-support@bayton.org) or join the [BAYTON Discord](https://discord.gg/YUY7jAjayr).
 
 ## Build-time errors
 
@@ -31,7 +31,7 @@ If you're having issues building, deploying or running a WEB APP GENERATOR build
 : Either the store password or the key password is incorrect. These are independent values; many keystores reuse the same value for both, but if yours doesn't, both must be supplied separately.
 
 **Build failed; check server logs for details**
-: A Gradle build step failed server-side. The reason isn't surfaced in the form response. Quote the **builder version** from the result page and the **job ID** from the URL when raising a support request so the failure can be traced.
+: The build failed for a reason the generator doesn't recognise. If it does recognise it, such as an icon it can't read or a wrong key password, you'll see that instead. [Get in touch](#reporting-an-issue) with the name of the app and when you built it so the failure can be traced.
 
 **The build appears stuck in the queue**
 : Build jobs run through a shared queue. The result panel reports the number of jobs ahead and an estimated wait based on recent build times. If the position is not changing after several minutes, wait before resubmitting; identical in-flight builds are deduplicated so repeated clicks usually return the same job.
@@ -53,6 +53,9 @@ If you're having issues building, deploying or running a WEB APP GENERATOR build
 **App shows "Site unavailable"**
 : The URL is HTTP and plaintext HTTP is off. If your EMM sends a URL, change it to HTTPS, or check it isn't also sending `allow_http` as off. Your EMM can't turn plaintext HTTP on for an app built without it, so if the site is HTTP only you'll need to rebuild with **Allow plaintext HTTP** enabled.
 
+**Something on the local network won't load on Android 17**
+: Android 17 stops apps reaching the local network unless they've been given access. The app asks the first time a page needs it, then reloads the page. Tap **Allow**, or grant `android.permission.ACCESS_LOCAL_NETWORK` from your EMM if nobody's there to tap it. Apps built before 2.12.0 never ask, so rebuild those with your update code first. Addresses on the internet, or reached over mobile data or a VPN, aren't affected.
+
 **App crashes on launch**
 : Rare. Usually caused by a malformed icon or an unsupported theme colour. Rebuild without the optional fields to confirm.
 
@@ -60,7 +63,7 @@ If you're having issues building, deploying or running a WEB APP GENERATOR build
 : The corresponding permission toggle was off at build time. Permissions are baked into the manifest and cannot be flipped on after the build. Rebuild with the toggle enabled. If the toggle was on and the call still fails, confirm the user granted the runtime permission when prompted (App info > Permissions on the device), and that the site is served over HTTPS (modern WebViews refuse `getUserMedia` over insecure origins).
 
 **External links are blocked**
-: This is the default. WAG keeps navigation pinned to the registered host unless **Allow external links** was enabled at build time. Rebuild with that toggle on if the wrapped site genuinely needs to navigate across domains inside the WebView. For links that should open a native app, use a main-frame user tap and a supported scheme such as `tel:`, `mailto:`, `sms:` or `geo:`.
+: This is the default. WAG keeps navigation pinned to the registered host unless **Allow external links** is on. If the wrapped site genuinely needs to navigate across domains inside the WebView, turn it on with `allow_external_links` in [managed configuration](/projects/web-app-generator/support/supported-configurations/#managed-configuration), or rebuild with the toggle on. For links that should open a native app, use a main-frame user tap and a supported scheme such as `tel:`, `mailto:`, `sms:` or `geo:`.
 
 **An `intent://` or custom-scheme link doesn't open**
 : `intent://` URIs and arbitrary custom schemes are blocked. This prevents a wrapped website from launching external apps or privileged flows unexpectedly. If the workflow depends on a native integration, WAG is likely not the right runtime for that site.
@@ -69,7 +72,7 @@ If you're having issues building, deploying or running a WEB APP GENERATOR build
 : The wrapper has its own cookie jar, isolated from Chrome's. If the site uses session cookies (no `Expires` or `Max-Age` set), they're lost when the app process is killed. Switch to persistent cookies or longer-lived auth tokens (OAuth refresh tokens, JWTs).
 
 **File downloads don't trigger**
-: WAG handles standard `<a download>` and `Content-Disposition: attachment` responses via Android's `DownloadManager`. Custom blob-URL downloads sometimes don't surface a download notification; supply a direct link instead. `data:` URI downloads are blocked by `DownloadManager` and the WebView cannot work around this.
+: WAG handles standard `<a download>` and `Content-Disposition: attachment` responses via Android's `DownloadManager`. `blob:` and `data:` downloads aren't supported, because `DownloadManager` can't fetch them. Link to the file directly instead.
 
 **File upload picker doesn't show the expected location**
 : File uploads are handed to Android's system document picker. WAG cannot force a particular file provider or profile location to appear. Confirm the file is visible to the user/profile running the wrapper and that the site uses a standard `<input type="file">`.
@@ -97,7 +100,7 @@ The Block screenshots option applies Android's `FLAG_SECURE`. It prevents OS-lev
 
 **Update code rejected when rebuilding**
 
-The update code is a one-time-issued, hashed-and-stored secret. Paste rather than retype to avoid whitespace contamination. Confirm you're using a WAG-minted code (KAG codes are intentionally rejected by WAG and vice versa). If the original package name has been removed from the registry, raise a support request with the job ID of the original build.
+The update code is a one-time-issued, hashed-and-stored secret. Paste rather than retype to avoid whitespace contamination. Confirm you're using a WAG-minted code (KAG codes are intentionally rejected by WAG and vice versa). If the original package name has been removed from the registry, raise a support request with the package name of the original build.
 
 **Source rebuilds may be unsigned**
 
@@ -107,8 +110,7 @@ The source archive intentionally excludes signing credentials. A local `assemble
 
 Include in your support request:
 
-- The **job ID** from the result page (the random ID in the URL).
-- The **builder version** shown on the result page (also baked into the APK manifest as a meta-data tag).
+- The **name of the file** you downloaded. It has the package name, the start of the job ID and the generator version in it. If the build failed, send the app name and the time instead.
 - A short reproduction: target URL, display mode, permissions enabled, Android version of the test device.
 
-Open issues at [github.com/baytonorg/wag/issues](https://github.com/baytonorg/wag/issues).
+Send it to [project-support@bayton.org](mailto:project-support@bayton.org).

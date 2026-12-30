@@ -30,11 +30,17 @@ DAG uses HTTPS by default. If the source URL is `http://`, the app must have bee
 
 URLs with embedded credentials are rejected. Use a managed network boundary or tokenised URL path instead.
 
+## Documents on the local network fail on Android 17
+
+Android 17 stops apps reaching the local network unless they've been given access. From 1.11.0 the app asks when it's opened, if one of its documents is there. Tap **Allow**, or grant `android.permission.ACCESS_LOCAL_NETWORK` from your EMM, which you'll want to do for unattended devices because a background sync can't ask. Until then, those documents fail with "Local network access has not been allowed for this app". Apps built before 1.11.0 never ask, so rebuild those with your update code.
+
+Addresses on the internet, or reached over mobile data or a VPN, aren't affected.
+
 ## A document opens with the wrong viewer or fails validation
 
 DAG derives the document type from the uploaded file or URL extension where possible. Extensionless URL sources are resolved at fetch time from the server `Content-Type`, then by file sniffing where supported.
 
-Supported formats include PDF, EPUB, PNG, JPEG, WebP, GIF, BMP, HEIC, HEIF, plain text, markdown, HTML, JSON, XML, CSV, and common source-code files.
+Supported formats include PDF, EPUB, MP4, WebM, PNG, JPEG, WebP, GIF, BMP, HEIC, HEIF, plain text, markdown, HTML, JSON, XML, CSV, and common source-code files.
 
 ## HEIC or HEIF files do not render
 
@@ -42,7 +48,7 @@ HEIC and HEIF support depends on the device's HEVC decoder. DAG accepts and stor
 
 ## Large documents fail
 
-PDF and EPUB sources can be up to 150 MiB. Other supported document types are capped at 32 MiB because their viewers read the content into memory.
+Documents built into the app share a limit of 90 MB between them. Put anything bigger behind a URL, where a video can be up to 2 GiB and a PDF or EPUB up to 150 MiB. Other types are capped at 32 MiB because their viewers read the content into memory.
 
 For URL documents, confirm the server supports stable delivery and does not return an HTML error page with a document-like URL.
 
@@ -56,7 +62,7 @@ The same applies to a custom app icon.
 
 ## Sync diagnostics
 
-The app shows sync health in the library status line and exposes a manual Sync action. Compatible EMMs can also receive keyed app-state feedback for sync and configuration status.
+The **Status** tab shows sync health, and has a button to sync by hand. Compatible EMMs can also receive keyed app-state feedback for sync and configuration status.
 
 For detailed logs, use:
 

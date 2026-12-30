@@ -26,16 +26,18 @@ These can all be changed from your EMM:
 
 | Key | Description |
 |-----|-------------|
-| `wallpaper_url` | Direct link to the image. Send it blank to use the built-in one |
+| `wallpaper_url` | Direct link to the image. Send it blank to use the one built in, if you added one |
 | `apply_to` | `home`, `lock` or `both` |
 | `check_interval_minutes` | How often to check for changes, from 15 to 1440 |
-| `allow_http` | Turns plain HTTP off in an app built with it on. It can't be turned on later |
+| `allow_http` | Turns plain HTTP off, or back on, in an app built with it on. It can't be turned on in an app built without it |
 
 The app also reports back through keyed app states, so you can see from your EMM whether the wallpaper was applied.
 
 ## Before you deploy
 
 - Android won't let a newly installed app run until it's been started once. A custom DPC EMM can do that for you. With AMAPI, build the app with role activation turned on and [assign it an application role](/blog/2026/09/waking-app-generator-apps-with-amapi-role-support/). Otherwise, open it once on each device.
+- If a download fails, the app uses the last copy it saved, then the built-in image. If the device is just offline, it leaves the wallpaper as it is.
+- For an image on your local network, Android 17 and later need `android.permission.ACCESS_LOCAL_NETWORK` granted. The app asks when it's opened, but grant it from your EMM if nobody's going to open it.
 - If your EMM blocks wallpaper changes with `DISALLOW_SET_WALLPAPER`, the app can't get around it.
 - Apps need Android 9 or later.
 

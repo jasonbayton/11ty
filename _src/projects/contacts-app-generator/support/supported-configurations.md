@@ -33,7 +33,7 @@ This page describes version 1.8.0 and later, which reads VCF, CSV and JSON files
 | Field | Description | Values / default |
 |-------|-------------|------------------|
 | App name | Android app label | Required |
-| App icon | Launcher icon | Optional |
+| App icon | Launcher icon | Optional. PNG or JPEG, up to 5 MiB and 4,096 x 4,096 pixels |
 | Theme colour | Splash/system-bar colour | `#ffffff` |
 | Accent colour | In-app list tint | `#E8552B` |
 | List layout | Contact list density | `cards` or `dense`; default `cards` |
@@ -58,7 +58,7 @@ Each source is one contact file. CAG supports:
 | Source name | Admin-visible source label | Required, unique |
 | Type | Built-in file or URL source | Built-in sources need an uploaded file; URL sources need a URL |
 | Format | Contact file format | `vcf`, `csv`, or `json` |
-| URL | Runtime source URL | HTTPS unless HTTP was enabled at build time |
+| URL | Runtime source URL | HTTPS unless HTTP was enabled at build time. A URL on the local network needs [local network access](/projects/contacts-app-generator/support/troubleshooting/#sources-on-the-local-network-fail-on-android-17) on Android 17 and later |
 | Source enabled | Whether the source participates in sync | Default true |
 | Source accent | Optional per-source tint | Inherits global accent when empty. A [built-in file picked by name](#use-a-builtin-file-from-your-emm) keeps its accent from the build |
 | CSV mapping | JSON object mapping CAG fields to CSV headers | Optional |
@@ -111,7 +111,7 @@ Built-in files are validated before build and are embedded under `assets/contact
 | Allow plain HTTP | Permit `http://` sources | Default false; build-time network-security setting |
 | Verbose logging | Extra sync logging | Default false |
 
-The generated app syncs with Android WorkManager and also re-checks config on resume. If a managed-config override is malformed, the app keeps the last valid configuration it received and reports the problem to the EMM.
+The generated app syncs with Android WorkManager and also re-checks config on resume. If your EMM sends something the app can't accept, it keeps the last configuration it did accept and reports the problem to the EMM. If it has never accepted one, it doesn't fall back to the settings it was built with: it stops syncing until you fix it.
 
 ## Managed configuration
 
@@ -126,7 +126,7 @@ Generated apps read baked defaults first, then Android managed configuration. If
 | `contacts_delete_missing` | Contact reconciliation policy |
 | `network_allow_http`, `network_timeout_seconds` | Network policy |
 | `logging_verbose` | Diagnostic logging |
-| `branding_accent` | In-app accent colour |
+| `branding_accent` | In-app accent colour, as `#rrggbb` |
 | `branding_theme_mode`, `branding_list_layout`, `branding_grouping`, `branding_avatar` | Lockable display options |
 
 Plain HTTP still requires a build that allowed cleartext traffic. Pushing `network_allow_http=true` later cannot enable HTTP on a build generated with cleartext disabled.
@@ -177,7 +177,7 @@ Contacts can be in CAG's own format, as above, or JSContact cards. Both [JSON sa
 
 Inline contacts don't wait for a network, or for Wi-Fi when **Wi-Fi only** is on. If the app is running when the configuration arrives, they're applied straight away. Android doesn't tell a closed app about a change, so in that case it's picked up at the next background sync or when the app is opened. If the app only had URL sources before, that sync still follows the old settings. With **Wi-Fi only** on, it waits for an unmetered network.
 
-`config_json` uses the exported `contacts_config.json` shape, including `branding.accent_hex`, per-source `accent_hex`, and the nested `sync`, `contacts`, `network`, and `branding` objects. An inline source's `content` can be a string, as it is in the source list, or the JSON itself. If it's the JSON itself, the whole of `config_json` has to be valid JSON from 1.10.2, or the app rejects it. Remove the `update_code` line before you paste it into your EMM. Files from builds before 1.9.0 can be [rejected as incomplete](/projects/contacts-app-generator/support/troubleshooting/#config_json-is-rejected).
+`config_json` uses the exported `contacts_config.json` shape, including `branding.accent_hex`, per-source `accent_hex`, and the nested `sync`, `contacts`, `network`, and `branding` objects. An inline source's `content` can be a string, as it is in the source list, or the JSON itself. If it's the JSON itself, the whole of `config_json` has to be valid JSON from 1.10.2, or the app rejects it. Remove the `update_code` line before you paste it into your EMM, along with the comma at the end of the line before it. Files from builds before 1.9.0 can be [rejected as incomplete](/projects/contacts-app-generator/support/troubleshooting/#config_json-is-rejected).
 
 ## Generated app behaviour
 
@@ -186,7 +186,7 @@ The generated app:
 - Creates an app-owned Android account for managed contacts.
 - Writes contacts into Android system contacts so native apps can use them where profile policy allows.
 - Provides an in-app Contacts, Status, Settings, Troubleshooting, and About experience.
-- Reports sync and configuration status through keyed app states where the EMM supports Android app feedback.
+- Reports whether its configuration was accepted, and whether role activation worked, through keyed app states where the EMM supports Android app feedback.
 - Targets API 37 and requires Android 9/API 28 or later to install.
 
 Changing `account_name` is a destructive account move. The app removes old app-owned contacts for the previous account and recreates the managed set under the new account on sync.
@@ -196,6 +196,6 @@ Changing `account_name` is a destructive account move. The app removes old app-o
 | Field | Description |
 |-------|-------------|
 | Output format | APK or AAB |
-| Sign mode | Debug, Bayton-signed, or release-signed |
-| Keystore inputs | Required only for release-signed builds |
-| Update code | Reuses the original Android package name on rebuild |
+| Sign mode | Debug, Release signed (Bayton's certificate), or Self signed (your own keystore) |
+| Keystore inputs | Only needed for Self signed |
+| Update code | Reuses the original Android package name on rebuild. The signing key has to stay the same as well |

@@ -26,7 +26,7 @@ The generated app stores documents in persistent private app storage. Built-in d
 | Field | Description | Values / default |
 |-------|-------------|------------------|
 | App name | Android app label | Required |
-| App icon | Launcher icon | Optional |
+| App icon | Launcher icon | Optional. PNG or JPEG, up to 5 MiB and 4,096 x 4,096 pixels |
 | Theme colour | Splash/system-bar colour | `#ffffff` |
 | Accent colour | Library tint | `#E8552B` |
 | Default view | Initial library layout | `list` or `gallery`; default `list` |
@@ -38,14 +38,14 @@ The user can change view/theme in-app. Managed configuration sets the managed de
 
 Each source is one managed document. DAG supports built-in documents and URL documents.
 
-Supported content includes PDF, EPUB, PNG, JPEG, WebP, GIF, BMP, HEIC, HEIF, plain text, markdown, HTML, JSON, XML, CSV, and common source-code files.
+Supported content includes PDF, EPUB, MP4, WebM, PNG, JPEG, WebP, GIF, BMP, HEIC, HEIF, plain text, markdown, HTML, JSON, XML, CSV, and common source-code files.
 
 | Field | Description | Notes |
 |-------|-------------|-------|
 | Document id | Stable source identifier | Optional but useful for managed config |
 | Name | Library display name | Required |
 | Type | Built-in file or URL | Required |
-| URL | Runtime document URL | URL sources only; HTTPS unless HTTP was enabled at build time |
+| URL | Runtime document URL | URL sources only; HTTPS unless HTTP was enabled at build time. A URL on the local network needs [local network access](/projects/document-app-generator/support/troubleshooting/#documents-on-the-local-network-fail-on-android-17) on Android 17 and later |
 | File | Embedded document | Built-in sources only |
 | Enabled | Whether the source participates in sync/display | Boolean |
 | Folder | Folder id this document belongs to | Optional |
@@ -73,17 +73,17 @@ There is no folder-side document list in the runtime model. A folder appears onl
 | Sync interval | Background refresh cadence | Minimum 15 minutes; default 60 |
 | Sync on config change | Best-effort sync after EMM config changes | Default true |
 | Sync on network available | Best-effort catch-up sync when connectivity returns | Default true |
-| Wi-Fi only | Require unmetered network for sync | Default false |
+| Wi-Fi only | Wait for an unmetered network before syncing in the background. The sync when the app is opened, and any you start by hand, use whatever network there is | Default false |
 | Fetch timeout | URL fetch timeout | Default 30 seconds |
 | Allow plain HTTP | Permit `http://` sources | Default false; build-time network-security setting |
 
-PDF and EPUB URL sources can be up to 150 MiB. Other supported types are capped at 32 MiB.
+From a URL, an MP4 or WebM video can be up to 2 GiB, a PDF or EPUB up to 150 MiB, and other types up to 32 MiB. Built-in documents share a limit of 90 MB between them.
 
 URL downloads stream to disk and can resume when the server validator confirms the resource is unchanged. Updates are written atomically so a failed or interrupted update does not destroy the previously cached offline copy.
 
 ## Managed configuration
 
-Generated apps read baked defaults first, then Android managed configuration. If `config_json` is non-empty, it is parsed as the full override. Otherwise, structured keys are applied over the baked config. The main keys are:
+Generated apps read baked defaults first, then Android managed configuration. If `config_json` is set, it is the full override. A blank one is rejected, so leave the setting out altogether if you aren't using it. Without it, structured keys are applied over the baked config. The main keys are:
 
 | Key | Description |
 |-----|-------------|
@@ -98,30 +98,30 @@ Generated apps read baked defaults first, then Android managed configuration. If
 
 Plain HTTP still requires a build that allowed cleartext traffic. Pushing `network_allow_http=true` later cannot enable HTTP on a build generated with cleartext disabled.
 
-The `documents_sources` bundle array replaces the source list when non-empty. Source entries support `id`, `name`, `type`, `url`, `asset`, `enabled`, and `folder`. The JSON shape also accepts `mime_type`; it is optional and derived when omitted.
+The `documents_sources` bundle array replaces the source list. An empty one is rejected, so leave it out to keep the list you have. Source entries support `id`, `name`, `type`, `url`, `asset`, `enabled`, and `folder`. The JSON shape also accepts `mime_type`; it is optional and derived when omitted.
 
-The `documents_folders` bundle array replaces folders when non-empty. Folder entries support `folder_id`, `folder_name`, and `colour`.
+The `documents_folders` bundle array replaces the folders. An empty one removes them all, and is rejected if a document is still in one. Folder entries support `folder_id`, `folder_name`, and `colour`.
 
 ## Generated app behaviour
 
 The generated app:
 
-- Opens PDFs, EPUBs, images, text, markdown, HTML, JSON, XML, CSV, and source-code files in-app.
+- Opens PDFs, EPUBs, videos, images, text, markdown, HTML, JSON, XML, CSV, and source-code files in-app.
 - Registers as a viewer for supported Android `ACTION_VIEW` document intents.
 - Stores synced URL documents in private app storage, not shared external storage.
-- Requests `INTERNET` and `ACCESS_NETWORK_STATE`; it does not need runtime file/storage permission.
+- Requests `INTERNET` and `ACCESS_NETWORK_STATE`, and `ACCESS_LOCAL_NETWORK` on Android 17 and later if a document is on the local network. It does not need runtime file/storage permission.
 - Reports sync and configuration status through keyed app states where the EMM supports Android app feedback.
 - Targets API 37 and requires Android 9/API 28 or later to install.
 
 ## Developer verification
 
-Managed-device deployments are exempt from Android developer verification enforcement. Bayton-signed builds suit Managed Google Play and direct EMM push. Self-signed builds are the route for organisations that need to own the signing and verification path outside managed-device distribution.
+Managed-device deployments are exempt from Android developer verification enforcement. Release signed builds, which use Bayton's certificate, suit Managed Google Play and direct EMM push. Self signed builds are the route for organisations that need to own the signing and verification path outside managed-device distribution.
 
 ## Signing and output
 
 | Field | Description |
 |-------|-------------|
 | Output format | APK or AAB |
-| Sign mode | Debug, Bayton-signed, or release-signed |
-| Keystore inputs | Required only for release-signed builds |
-| Update code | Reuses the original Android package name on rebuild |
+| Sign mode | Debug, Release signed (Bayton's certificate), or Self signed (your own keystore) |
+| Keystore inputs | Only needed for Self signed |
+| Update code | Reuses the original Android package name on rebuild. The signing key has to stay the same as well |
