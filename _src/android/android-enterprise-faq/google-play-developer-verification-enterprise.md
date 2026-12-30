@@ -18,9 +18,10 @@ sources:
   - https://developer.android.com/developer-verification
   - https://android-developers.googleblog.com/2026/06/android-developer-verification.html
   - https://support.google.com/android-developer-console/answer/16561738
+  - https://developer.android.com/developer-verification/guides/faq
 ---
 
-Since 30 September 2026, Google requires that apps installed on certified Android devices in **Brazil, Indonesia, Singapore, and Thailand** come from verified developers. This enforcement applies not only to Google Play but also to apps distributed through participating OEM stores (Samsung Galaxy Store, Xiaomi, OPPO, vivo, Honor, and Transsion). Additional regions are expected from 2027 onward, with global coverage planned over subsequent years.
+Since 30 September 2026, Google requires that apps installed on certified Android devices in **Brazil, Indonesia, Singapore, and Thailand** come from verified developers. This enforcement applies not only to Google Play but also to apps distributed through participating OEM stores (Samsung Galaxy Store, Xiaomi, OPPO, vivo, Honor, and Transsion). Global rollout begins in January 2027, with coverage expanding over subsequent months.
 
 For most enterprise deployments, the impact is minimal:
 
