@@ -17,6 +17,7 @@ sources:
   - https://developers.google.com/android/management/dpc-migration
   - https://bayton.org/blog/2024/01/amapi-migrations/
   - https://developers.google.com/android/management/reference/amapi/com/google/android/managementapi/dpcmigration/model/DpcMigrationRequest
+  - https://www.androidenterprise.community/product-updates/android-management-updates-dpc-migration-now-supports-google-workspace-accounts
 ---
 Yes, but with limitations.
 
@@ -25,8 +26,9 @@ Google supports migrating devices from a custom DPC (using the Play EMM API) to 
 **Prerequisites:**
 - The device must be managed by a custom DPC integrated with the AMAPI SDK
 - The device must be enrolled with the Google Play EMM API
-- The device must belong to a Managed Google Play Accounts enterprise
+- The device must belong to either a Managed Google Play Accounts enterprise or a Google Accounts enterprise
 - Android 9+ for fully managed devices; Android 11+ for work profiles on company-owned devices
+- AMAPI SDK 1.1.4+ is required. Migrating devices that belong to a Google Accounts enterprise requires SDK 1.10.0+
 
 **Key limitations:**
 - Migration is only supported within the same EMM vendor. It cannot be used to move devices between different EMM providers
