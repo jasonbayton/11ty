@@ -35,11 +35,11 @@ AMAPI now includes a [`backupService`](https://developers.google.com/android/man
 
 | Value | Effect |
 |-------|--------|
-| `BACKUP_SERVICE_STATE_UNSPECIFIED` | No value set (backup remains disabled by default on fully managed devices) |
-| `BACKUP_SERVICE_DISABLED` | Backup service is explicitly disabled |
-| `BACKUP_SERVICE_ENABLED` | Backup service is enabled |
+| `BACKUP_SERVICE_UNSPECIFIED` | Defaults to `BACKUP_SERVICE_DISABLED` |
+| `BACKUP_SERVICE_DISABLED` | Backup service is disabled; the user cannot change this setting |
+| `BACKUP_SERVICE_USER_CHOICE` | The user can enable or disable the backup service |
 
-Setting `BACKUP_SERVICE_ENABLED` allows users to back up and restore device data through the Android backup service, including app data, call history, contacts, device settings, SMS messages, and photos/videos (if opted in). This closes a long-standing functional gap between AMAPI and custom DPC.
+Setting `BACKUP_SERVICE_USER_CHOICE` allows users to back up and restore device data through the Android backup service, including app data, call history, contacts, device settings, SMS messages, and photos/videos (if opted in). This closes a long-standing functional gap between AMAPI and custom DPC.
 
 With backup enabled, users can also restore data from a previous device at any time after initial setup - not just during provisioning. This "Restore Anytime" capability means that if a user receives a new fully managed device and completes setup without transferring data, they can still restore from the old device later through Settings, as long as both devices use the same managed Google account and the same EMM.
 
