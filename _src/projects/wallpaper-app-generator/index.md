@@ -20,7 +20,7 @@ Deploy it with your EMM. The app sets the home screen, the lock screen or both. 
 
 ## Changing the wallpaper later
 
-Send a new `wallpaper_url` in managed configuration and the app picks it up at its next check, with no rebuild. Give the new image a new URL: if you replace the file behind the old one, the app won't notice until the device restarts.
+Send a new `wallpaper_url` in managed configuration and the app picks it up at its next check, with no rebuild. Give the new image a new URL: if you replace the file behind the old one, the app won't notice until the device restarts or somebody taps the status line.
 
 These can all be changed from your EMM:
 
@@ -32,6 +32,8 @@ These can all be changed from your EMM:
 | `allow_http` | Turns plain HTTP off, or back on, in an app built with it on. It can't be turned on in an app built without it |
 
 The app also reports back through keyed app states, so you can see from your EMM whether the wallpaper was applied.
+
+From 1.7.0, if your EMM sends something the app can't use, like an `apply_to` it doesn't recognise, it keeps the last good configuration, or tries the one it was built with if there isn't one. `configuration_status` tells you what was wrong. If your EMM sets `restrictions_pending`, the app keeps using the configuration it has until the rest arrives.
 
 ## Before you deploy
 

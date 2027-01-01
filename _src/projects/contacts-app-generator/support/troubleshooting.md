@@ -65,7 +65,7 @@ The same applies to a custom app icon.
 
 ## A new source doesn't appear after a rebuild
 
-If your EMM has ever sent the app a configuration, a rebuild doesn't add new sources to it. [Send the new source from your EMM](/projects/contacts-app-generator/support/supported-configurations/#rebuild-an-app-your-emm-already-configures) once devices have the updated app.
+If your EMM sends a source list, a rebuild doesn't add to it. Before 1.12.0, the same went for any app that had accepted a configuration from your EMM, with or without sources. [Send the new source from your EMM](/projects/contacts-app-generator/support/supported-configurations/#rebuild-an-app-your-emm-already-configures) once devices have the updated app.
 
 ## config_json is rejected
 
@@ -84,7 +84,9 @@ From 1.10.2, if you've written contacts directly in `config_json`, the whole of 
 
 `network_allow_http` is visible in managed configuration, but it can only work if the original build enabled cleartext support. If a build was created with HTTP disabled, rebuild with **Allow plain HTTP** enabled.
 
-The global accent colour is a flat managed-config key: use `branding_accent` with a six-digit `#rrggbb` value. Short colours like `#abc` aren't accepted here. This path was validated through Android's managed-configuration APIs in CAG 1.0.19. If an invalid value is pushed, the app rejects that configuration and carries on with the last one it accepted. If it has never accepted one, it doesn't sync until you fix it. The display options `branding_theme_mode`, `branding_list_layout`, `branding_grouping`, and `branding_avatar` are also flat keys and lock the corresponding user setting when pushed.
+You can turn HTTP off without a rebuild. Set `network_allow_http` to false, or `network.allow_http` if you send `config_json`. From 1.12.0, sources with an `http://` address fail at the next sync, and contacts already on the device stay there.
+
+The global accent colour is a flat managed-config key: use `branding_accent` with a six-digit `#rrggbb` value. Short colours like `#abc` aren't accepted here. This path was validated through Android's managed-configuration APIs in CAG 1.0.19. If an invalid value is pushed, the app rejects that configuration and carries on with the last one it accepted. If it has never accepted one, it uses the settings it was built with from 1.12.0, and doesn't sync until you fix it on anything earlier. The display options `branding_theme_mode`, `branding_list_layout`, `branding_grouping`, and `branding_avatar` are also flat keys and lock the corresponding user setting when pushed.
 
 ## Managed contacts remain after changing account name
 
@@ -99,6 +101,8 @@ adb logcat -s ManagedContactsSync
 ```
 
 Verbose logging is noisy; disable it after diagnosis.
+
+From 1.12.0, the **Status** tab turns red if a sync fails or the app rejects its configuration. It also says which configuration the app is using, and **Troubleshooting** has the reason it was rejected.
 
 The Status screen is the first place to check. It shows overall health, the result for each source, when the app last tried to sync, when it last succeeded, and how many contacts it manages.
 

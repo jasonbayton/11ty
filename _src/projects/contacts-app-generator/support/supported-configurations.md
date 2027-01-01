@@ -111,11 +111,11 @@ Built-in files are validated before build and are embedded under `assets/contact
 | Allow plain HTTP | Permit `http://` sources | Default false; build-time network-security setting |
 | Verbose logging | Extra sync logging | Default false |
 
-The generated app syncs with Android WorkManager and also re-checks config on resume. If your EMM sends something the app can't accept, it keeps the last configuration it did accept and reports the problem to the EMM. If it has never accepted one, it doesn't fall back to the settings it was built with: it stops syncing until you fix it.
+The generated app syncs with Android WorkManager and also re-checks config on resume. If your EMM sends something the app can't accept, it keeps the last configuration it did accept and reports the problem to the EMM. From 1.12.0, if it has never accepted one, it uses the settings it was built with. Earlier versions stop syncing until you fix it, and so can a device that updates to 1.12.0 while its configuration is being rejected.
 
 ## Managed configuration
 
-Generated apps read baked defaults first, then Android managed configuration. If `config_json` is set, it is the full override. A blank one is rejected, so leave the setting out altogether if you aren't using it. Without it, structured keys are applied over the last configuration the app accepted, or the one it was built with if your EMM has never sent one. From 1.9.1 the settings start with the values you built the app with. The main keys are:
+Generated apps read baked defaults first, then Android managed configuration. If `config_json` is set, it is the full override. A blank one is rejected, so leave the setting out altogether if you aren't using it. Without it, structured keys are applied over the configuration the app was built with. Stop sending a key and the app goes back to the built-in value at its next sync. Before 1.12.0, it kept the last configuration it accepted, so taking a key out did nothing. From 1.9.1 the settings start with the values you built the app with. The main keys are:
 
 | Key | Description |
 |-----|-------------|
@@ -129,9 +129,11 @@ Generated apps read baked defaults first, then Android managed configuration. If
 | `branding_accent` | In-app accent colour, as `#rrggbb` |
 | `branding_theme_mode`, `branding_list_layout`, `branding_grouping`, `branding_avatar` | Lockable display options |
 
+From 1.12.0, if your EMM sets `restrictions_pending`, the app keeps using the configuration it has until the rest arrives.
+
 Plain HTTP still requires a build that allowed cleartext traffic. Pushing `network_allow_http=true` later cannot enable HTTP on a build generated with cleartext disabled.
 
-The `sources` bundle array replaces the generated source list. An empty array removes every contact the app has added, so leave `sources` out if you want to keep the generated list. Source entries support `name`, `type`, `url`, `content`, `enabled`, `asset`, `format`, `accent_hex`, and `csv_mapping`. It replaces the whole list, so a file built into the app needs an entry of its own to stay.
+The `sources` bundle array replaces the generated source list. An empty array removes every contact the app has added (it's rejected if `contacts_delete_missing` is off), so leave `sources` out if you want to keep the generated list. Source entries support `name`, `type`, `url`, `content`, `enabled`, `asset`, `format`, `accent_hex`, and `csv_mapping`. It replaces the whole list, so a file built into the app needs an entry of its own to stay.
 
 ### Use a built-in file from your EMM
 
@@ -141,10 +143,10 @@ To use a different name, or for apps built before 1.10.0, also set `asset` to th
 
 ### Rebuild an app your EMM already configures
 
-Once your EMM has sent the app any configuration, even just the accent colour, a source you add in a rebuild won't appear on its own. What to do depends on what your EMM sends:
+If you add a source in a rebuild, what happens next depends on what your EMM sends:
 
 - **It sends a source list.** Add the new source to that list. A built-in file only needs its name. Files the list already picks by name follow the rebuild, even if you've swapped the file for one with a different filename or format.
-- **It sends other settings, but no source list.** The app keeps its own copy of the list it was using, so it won't pick up new or changed sources. Send the full source list from your EMM to replace it. If you're only updating the contents of a built-in file, upload it with the same filename and format as before and you don't need to send anything.
+- **It sends other settings, but no source list.** From 1.12.0, the app uses the sources in the new build. Earlier versions keep the list they were using, so they won't pick up new or changed sources. Send the full source list from your EMM to replace it. If you're only updating the contents of a built-in file, upload it with the same filename and format as before and you don't need to send anything.
 
 Devices that haven't updated yet don't have a new built-in file, so they'll reject a configuration that names it and carry on with the one they have until they update.
 

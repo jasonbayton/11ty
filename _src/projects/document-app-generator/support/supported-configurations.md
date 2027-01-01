@@ -96,9 +96,13 @@ Generated apps read baked defaults first, then Android managed configuration. If
 | `branding_theme_mode` | `light`, `dark`, or `auto` |
 | `branding_accent` | Library accent colour |
 
+If your EMM sends something the app can't accept, it reports the problem to the EMM. From 1.12.0, it keeps syncing with the last one it did accept. If there hasn't been one, it uses the configuration it was built with. Earlier versions stop syncing until you fix it, and so does a device that already has documents and updates to 1.12.0 with a broken configuration.
+
+From 1.12.0, if your EMM sets `restrictions_pending`, the app keeps using the configuration it has until the rest arrives.
+
 Plain HTTP still requires a build that allowed cleartext traffic. Pushing `network_allow_http=true` later cannot enable HTTP on a build generated with cleartext disabled.
 
-The `documents_sources` bundle array replaces the source list. An empty one is rejected, so leave it out to keep the list you have. Source entries support `id`, `name`, `type`, `url`, `asset`, `enabled`, and `folder`. The JSON shape also accepts `mime_type`; it is optional and derived when omitted.
+The `documents_sources` bundle array replaces the source list. An empty one is rejected, so leave it out to use the list in the build. Source entries support `id`, `name`, `type`, `url`, `asset`, `enabled`, and `folder`. The JSON shape also accepts `mime_type`; it is optional and derived when omitted.
 
 The `documents_folders` bundle array replaces the folders. An empty one removes them all, and is rejected if a document is still in one. Folder entries support `folder_id`, `folder_name`, and `colour`.
 

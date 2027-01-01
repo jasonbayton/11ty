@@ -64,6 +64,8 @@ The same applies to a custom app icon.
 
 The **Status** tab shows sync health, and has a button to sync by hand. Compatible EMMs can also receive keyed app-state feedback for sync and configuration status.
 
+From 1.12.0, the **Status** tab turns red if a sync fails or the app rejects its configuration. It also says which configuration the app is using, and **Diagnostics** has the reason it was rejected.
+
 For detailed logs, use:
 
 ```sh
@@ -75,6 +77,8 @@ The app also reports PII-free sync and configuration status through keyed app st
 ## Managed config does not change HTTP behaviour
 
 `network_allow_http` is visible in managed configuration, but it can only work if the original build enabled cleartext support. If a build was created with HTTP disabled, rebuild with **Allow plain HTTP** enabled.
+
+You can turn HTTP off without a rebuild. Set `network_allow_http` to false, or `network.allow_http` if you send `config_json`. From 1.12.0, sources with an `http://` address fail at the next sync, and documents already on the device stay there.
 
 ## A folder exists in config but is not visible
 

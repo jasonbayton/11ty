@@ -26,7 +26,7 @@ That matters because the contacts are not trapped inside a directory viewer. Whe
 
 You build through [gen.bayton.org/contacts](https://gen.bayton.org/contacts/) using either the guided Studio flow or the classic single-page form. Both submit to the same generator pipeline: the server validates your contact configuration, substitutes it into an Android template, compiles, signs and returns the artefact.
 
-Each build includes the signed app, a source archive of the generated Android project, a re-importable `contacts_config.json`, and an update code. The app reads baked defaults from the generated config first, then honours EMM managed configuration at runtime. That includes the global accent colour through `branding_accent`, so a deployed app can be re-tinted without a rebuild. A malformed managed-config push falls back to the baked known-good config rather than blanking the directory.
+Each build includes the signed app, a source archive of the generated Android project, a re-importable `contacts_config.json`, and an update code. The app reads baked defaults from the generated config first, then honours EMM managed configuration at runtime. That includes the global accent colour through `branding_accent`, so a deployed app can be re-tinted without a rebuild. If your EMM sends a config the app can't use, it carries on with the last good one. If there's never been one, a new install uses the config it was built with.
 
 ## Who is CONTACTS APP GENERATOR for?
 
